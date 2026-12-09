@@ -1,44 +1,74 @@
 <?php
 
+declare(strict_types=1);
+
 use yii\helpers\Html;
 use yii\widgets\DetailView;
 
 /** @var yii\web\View $this */
 /** @var common\models\JadwalDokter $model */
 
-$this->title = $model->id_jadwal;
-$this->params['breadcrumbs'][] = ['label' => 'Jadwal Dokters', 'url' => ['index']];
-$this->params['breadcrumbs'][] = $this->title;
+$this->title = ($model->dokter->pengguna->nama ?? 'Dokter') . ' (' . $model->getNamaHari() . ' · ' . $model->jam_slot . ')';
+$this->params['breadcrumbs'][] = ['label' => 'Kelola Jadwal Dokter', 'url' => ['index2']];
+$this->params['breadcrumbs'][] = 'Detail #' . $model->id;
 \yii\web\YiiAsset::register($this);
 ?>
 <div class="jadwal-dokter-view">
 
-    <h1><?= Html::encode($this->title) ?></h1>
+    <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-3">
+        <h1 class="h3 fw-bold mb-0"><?= Html::encode($this->title) ?></h1>
+        <div class="d-flex gap-2">
+            <?= Html::a('Ubah', ['update', 'id' => $model->id], ['class' => 'btn btn-primary']) ?>
+            <?= Html::a(
+                $model->aktif ? 'Nonaktifkan' : 'Aktifkan',
+                ['toggle-aktif', 'id' => $model->id],
+                [
+                    'class' => $model->aktif ? 'btn btn-warning' : 'btn btn-success',
+                    'data' => ['method' => 'post'],
+                ],
+            ) ?>
+            <?= Html::a('Hapus', ['delete', 'id' => $model->id], [
+                'class' => 'btn btn-danger',
+                'data' => [
+                    'confirm' => 'Apakah Anda yakin ingin menghapus jadwal ini?',
+                    'method' => 'post',
+                ],
+            ]) ?>
+        </div>
+    </div>
 
-    <p>
-        <?= Html::a('Update', ['update', 'id_jadwal' => $model->id_jadwal], ['class' => 'btn btn-primary']) ?>
-        <?= Html::a('Delete', ['delete', 'id_jadwal' => $model->id_jadwal], [
-            'class' => 'btn btn-danger',
-            'data' => [
-                'confirm' => 'Are you sure you want to delete this item?',
-                'method' => 'post',
+    <div class="yai-card p-4">
+        <?= DetailView::widget([
+            'model' => $model,
+            'attributes' => [
+                'id',
+                [
+                    'label' => 'Nama Dokter',
+                    'value' => $model->dokter->pengguna->nama ?? '-',
+                ],
+                [
+                    'label' => 'Poli',
+                    'value' => $model->dokter->poli ?? '-',
+                ],
+                [
+                    'label' => 'Spesialisasi',
+                    'value' => $model->dokter->spesialisasi ?? '-',
+                ],
+                [
+                    'label' => 'Hari Praktik',
+                    'value' => $model->getNamaHari(),
+                ],
+                'jam_slot',
+                [
+                    'label' => 'Kuota Pasien / Slot',
+                    'value' => $model->kuota . ' pasien',
+                ],
+                [
+                    'label' => 'Status Slot',
+                    'value' => $model->aktif ? 'Aktif' : 'Nonaktif',
+                ],
             ],
         ]) ?>
-    </p>
-
-    <?= DetailView::widget([
-        'model' => $model,
-        'attributes' => [
-            'id_jadwal',
-            'id_dokter',
-            'id_layanan',
-            'tanggal',
-            'jam_mulai',
-            'jam_selesai',
-            'kuota',
-            'aktif',
-            'dibuat_pada',
-        ],
-    ]) ?>
+    </div>
 
 </div>
