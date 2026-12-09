@@ -24,7 +24,7 @@ class JadwalDokterController extends Controller
      */
     public function behaviors(): array
     {
-        return [
+        return array_merge(parent::behaviors(), [
             'access' => [
                 'class' => AccessControl::class,
                 'rules' => [
@@ -46,7 +46,7 @@ class JadwalDokterController extends Controller
                     'toggle-aktif' => ['POST'],
                 ],
             ],
-        ];
+        ]);
     }
 
     /**
