@@ -2,7 +2,7 @@
 
 namespace backend\controllers;
 
-use backend\models\TiketCustomerService;
+use common\models\TiketCustomerService;
 use yii\data\ActiveDataProvider;
 use yii\web\Controller;
 use yii\web\NotFoundHttpException;

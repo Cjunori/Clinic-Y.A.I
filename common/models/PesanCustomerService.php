@@ -1,6 +1,6 @@
 <?php
 
-namespace backend\models;
+namespace common\models;
 
 use Yii;
 
@@ -13,7 +13,7 @@ use Yii;
  * @property string $pesan
  * @property string $dibuat_pada
  *
- * @property Pengguna $pengguna
+ * @property User $pengguna
  * @property TiketCustomerService $tiket
  */
 class PesanCustomerService extends \yii\db\ActiveRecord
@@ -38,7 +38,7 @@ class PesanCustomerService extends \yii\db\ActiveRecord
             [['id_tiket', 'id_pengguna'], 'integer'],
             [['pesan'], 'string'],
             [['dibuat_pada'], 'safe'],
-            [['id_pengguna'], 'exist', 'skipOnError' => true, 'targetClass' => Pengguna::class, 'targetAttribute' => ['id_pengguna' => 'id_pengguna']],
+            [['id_pengguna'], 'exist', 'skipOnError' => true, 'targetClass' => User::class, 'targetAttribute' => ['id_pengguna' => 'id']],
             [['id_tiket'], 'exist', 'skipOnError' => true, 'targetClass' => TiketCustomerService::class, 'targetAttribute' => ['id_tiket' => 'id_tiket']],
         ];
     }
@@ -64,7 +64,7 @@ class PesanCustomerService extends \yii\db\ActiveRecord
      */
     public function getPengguna()
     {
-        return $this->hasOne(Pengguna::class, ['id_pengguna' => 'id_pengguna']);
+        return $this->hasOne(User::class, ['id' => 'id_pengguna']);
     }
 
     /**

@@ -1,6 +1,6 @@
 <?php
 
-namespace backend\models;
+namespace common\models;
 
 use Yii;
 
@@ -8,9 +8,9 @@ use Yii;
  * This is the model class for table "admin_klinik".
  *
  * @property int $id_admin
- * @property int|null $id_pengguna
+ * @property int $id_user
  *
- * @property Pengguna $pengguna
+ * @property User $user
  */
 class AdminKlinik extends \yii\db\ActiveRecord
 {
@@ -30,9 +30,9 @@ class AdminKlinik extends \yii\db\ActiveRecord
     public function rules()
     {
         return [
-            [['id_pengguna'], 'default', 'value' => null],
-            [['id_pengguna'], 'integer'],
-            [['id_pengguna'], 'exist', 'skipOnError' => true, 'targetClass' => Pengguna::class, 'targetAttribute' => ['id_pengguna' => 'id_pengguna']],
+            [['id_user'], 'required'],
+            [['id_user'], 'integer'],
+            [['id_user'], 'exist', 'skipOnError' => true, 'targetClass' => User::class, 'targetAttribute' => ['id_user' => 'id']],
         ];
     }
 
@@ -43,18 +43,18 @@ class AdminKlinik extends \yii\db\ActiveRecord
     {
         return [
             'id_admin' => 'Id Admin',
-            'id_pengguna' => 'Id Pengguna',
+            'id_user' => 'Id User',
         ];
     }
 
     /**
-     * Gets query for [[Pengguna]].
+     * Gets query for [[User]].
      *
      * @return \yii\db\ActiveQuery
      */
-    public function getPengguna()
+    public function getUser()
     {
-        return $this->hasOne(Pengguna::class, ['id_pengguna' => 'id_pengguna']);
+        return $this->hasOne(User::class, ['id' => 'id_user']);
     }
 
 }

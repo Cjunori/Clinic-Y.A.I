@@ -147,7 +147,7 @@ CREATE TABLE `pasien` (
 CREATE TABLE `pesan_customer_service` (
   `id_pesan` int(8) NOT NULL,
   `id_tiket` int(8) NOT NULL,
-  `id_pengguna` int(8) NOT NULL,
+  `id_user` int(8) NOT NULL,
   `pesan` text NOT NULL,
   `dibuat_pada` timestamp NOT NULL DEFAULT current_timestamp()
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
@@ -334,7 +334,7 @@ ALTER TABLE `pasien`
 --
 ALTER TABLE `pesan_customer_service`
   ADD PRIMARY KEY (`id_pesan`),
-  ADD KEY `fk_pesan_pengguna` (`id_pengguna`),
+  ADD KEY `fk_pesan_user` (`id_user`),
   ADD KEY `fk_pesan_tiket` (`id_tiket`);
 
 --
@@ -493,7 +493,7 @@ ALTER TABLE `pasien`
 -- Constraints for table `pesan_customer_service`
 --
 ALTER TABLE `pesan_customer_service`
-  ADD CONSTRAINT `fk_pesan_pengguna` FOREIGN KEY (`id_pengguna`) REFERENCES `user` (`id`) ON UPDATE CASCADE,
+  ADD CONSTRAINT `fk_pesan_user` FOREIGN KEY (`id_user`) REFERENCES `user` (`id`) ON UPDATE CASCADE,
   ADD CONSTRAINT `fk_pesan_tiket` FOREIGN KEY (`id_tiket`) REFERENCES `tiket_customer_service` (`id_tiket`) ON DELETE CASCADE ON UPDATE CASCADE;
 
 --
