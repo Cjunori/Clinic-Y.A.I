@@ -6,30 +6,32 @@ namespace common\models;
 
 use Yii;
 use yii\base\NotSupportedException;
-use yii\behaviors\TimestampBehavior;
+use yii\db\ActiveQuery;
 use yii\db\ActiveRecord;
 use yii\web\IdentityInterface;
 
 /**
- * User model
+ * This is the model class for table "user".
  *
  * @property int $id
- * @property string $username
- * @property string $password_hash
- * @property string|null $password_reset_token
- * @property string $verification_token
+ * @property string $nama
  * @property string $email
+ * @property string $no_hp
+ * @property string $password_hash
+ * @property string $peran
  * @property string $auth_key
- * @property int $status
- * @property int $created_at
- * @property int $updated_at
- * @property string $password write-only password
+ * @property string $created_at
+ *
+ * @property Dokter|null $dokter
  */
 class User extends ActiveRecord implements IdentityInterface
 {
-    public const STATUS_DELETED = 0;
-    public const STATUS_INACTIVE = 9;
-    public const STATUS_ACTIVE = 10;
+    public const ROLE_PASIEN = 'pasien';
+    public const ROLE_DOKTER = 'dokter';
+    public const ROLE_ADMIN = 'admin';
+    public const ROLE_PETUGAS = 'petugas';
+    public const ROLE_DEVELOPER = 'developer';
+
     /**
      * {@inheritdoc}
      */
@@ -41,30 +43,45 @@ class User extends ActiveRecord implements IdentityInterface
     /**
      * {@inheritdoc}
      */
-    public function behaviors(): array
-    {
-        return [
-            TimestampBehavior::class,
-        ];
-    }
-
-    /**
-     * {@inheritdoc}
-     */
     public function rules(): array
     {
         return [
-            ['status', 'default', 'value' => self::STATUS_INACTIVE],
-            ['status', 'in', 'range' => [self::STATUS_ACTIVE, self::STATUS_INACTIVE, self::STATUS_DELETED]],
+            [['nama', 'email', 'password_hash', 'peran'], 'required'],
+            [['nama', 'email'], 'string', 'max' => 120],
+            [['no_hp'], 'string', 'max' => 32],
+            [['email'], 'email'],
+            [['email'], 'unique', 'message' => 'Email sudah terdaftar. Silakan masuk menggunakan akun Anda.'],
+            [['peran'], 'in', 'range' => [
+                self::ROLE_PASIEN,
+                self::ROLE_DOKTER,
+                self::ROLE_ADMIN,
+                self::ROLE_PETUGAS,
+                self::ROLE_DEVELOPER,
+            ]],
         ];
     }
 
     /**
      * {@inheritdoc}
      */
-    public static function findIdentity($id): User|null
+    public function attributeLabels(): array
     {
-        return static::findOne(['id' => $id, 'status' => self::STATUS_ACTIVE]);
+        return [
+            'id' => 'ID',
+            'nama' => 'Nama Lengkap',
+            'email' => 'Email',
+            'no_hp' => 'No. HP',
+            'peran' => 'Peran',
+            'created_at' => 'Dibuat Pada',
+        ];
+    }
+
+    /**
+     * {@inheritdoc}
+     */
+    public static function findIdentity($id): ?User
+    {
+        return static::findOne(['id' => $id]);
     }
 
     /**
@@ -72,71 +89,19 @@ class User extends ActiveRecord implements IdentityInterface
      */
     public static function findIdentityByAccessToken($token, $type = null): never
     {
-        throw new NotSupportedException('"findIdentityByAccessToken" is not implemented.');
+        throw new NotSupportedException('"findIdentityByAccessToken" tidak didukung.');
     }
 
     /**
-     * Finds user by username
-     *
-     * @param string $username
-     * @return static|null
+     * Mencari user berdasarkan alamat email (opsional filter peran).
      */
-    public static function findByUsername(string $username): User|null
+    public static function findByEmail(string $email, ?string $role = null): ?User
     {
-        return static::findOne(['username' => $username, 'status' => self::STATUS_ACTIVE]);
-    }
-
-    /**
-     * Finds user by password reset token
-     *
-     * @param string $token password reset token
-     * @return static|null
-     */
-    public static function findByPasswordResetToken(string $token): User|null
-    {
-        if (!static::isPasswordResetTokenValid($token)) {
-            return null;
+        $condition = ['email' => strtolower(trim($email))];
+        if ($role !== null) {
+            $condition['peran'] = $role;
         }
-
-        return static::findOne([
-            'password_reset_token' => $token,
-            'status' => self::STATUS_ACTIVE,
-        ]);
-    }
-
-    /**
-     * Finds user by verification email token
-     *
-     * @param string $token verify email token
-     * @return static|null
-     */
-    public static function findByVerificationToken(string $token): User|null
-    {
-        return static::findOne(
-            [
-                'verification_token' => $token,
-                'status' => self::STATUS_INACTIVE,
-            ],
-        );
-    }
-
-    /**
-     * Finds out if password reset token is valid
-     *
-     * @param string|null $token password reset token
-     * @return bool
-     */
-    public static function isPasswordResetTokenValid(string|null $token): bool
-    {
-        if ($token === null || $token === '') {
-            return false;
-        }
-
-        $timestamp = (int) substr($token, strrpos($token, '_') + 1);
-
-        $expire = Yii::$app->params['user.passwordResetTokenExpire'];
-
-        return $timestamp + $expire >= time();
+        return static::findOne($condition);
     }
 
     /**
@@ -144,7 +109,7 @@ class User extends ActiveRecord implements IdentityInterface
      */
     public function getId(): int
     {
-        return $this->getPrimaryKey();
+        return (int) $this->getPrimaryKey();
     }
 
     /**
@@ -152,7 +117,7 @@ class User extends ActiveRecord implements IdentityInterface
      */
     public function getAuthKey(): string
     {
-        return $this->auth_key;
+        return (string) $this->auth_key;
     }
 
     /**
@@ -164,10 +129,7 @@ class User extends ActiveRecord implements IdentityInterface
     }
 
     /**
-     * Validates password
-     *
-     * @param string $password password to validate
-     * @return bool if password provided is valid for current user
+     * Memvalidasi kata sandi terhadap hash tersimpan.
      */
     public function validatePassword(string $password): bool
     {
@@ -175,9 +137,7 @@ class User extends ActiveRecord implements IdentityInterface
     }
 
     /**
-     * Generates password hash from password and sets it to the model
-     *
-     * @param string $password
+     * Mengatur hash kata sandi baru.
      */
     public function setPassword(string $password): void
     {
@@ -185,7 +145,7 @@ class User extends ActiveRecord implements IdentityInterface
     }
 
     /**
-     * Generates "remember me" authentication key
+     * Menghasilkan auth key acak untuk rememberMe.
      */
     public function generateAuthKey(): void
     {
@@ -193,26 +153,10 @@ class User extends ActiveRecord implements IdentityInterface
     }
 
     /**
-     * Generates new password reset token
+     * Gets query for [[Dokter]].
      */
-    public function generatePasswordResetToken(): void
+    public function getDokter(): ActiveQuery
     {
-        $this->password_reset_token = Yii::$app->security->generateRandomString() . '_' . time();
-    }
-
-    /**
-     * Generates new token for email verification
-     */
-    public function generateEmailVerificationToken(): void
-    {
-        $this->verification_token = Yii::$app->security->generateRandomString() . '_' . time();
-    }
-
-    /**
-     * Removes password reset token
-     */
-    public function removePasswordResetToken(): void
-    {
-        $this->password_reset_token = null;
+        return $this->hasOne(Dokter::class, ['user_id' => 'id']);
     }
 }

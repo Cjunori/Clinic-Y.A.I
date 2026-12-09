@@ -89,7 +89,7 @@ $this->params['breadcrumbs'][] = $this->title;
                             <tr>
                                 <td><?= $jadwal->id ?></td>
                                 <td class="fw-semibold"><?= Html::encode($jadwal->getNamaHari()) ?></td>
-                                <td><?= Html::encode($jadwal->dokter->pengguna->nama ?? 'N/A') ?></td>
+                                <td><?= Html::encode($jadwal->dokter->user->nama ?? 'N/A') ?></td>
                                 <td class="text-body-secondary"><?= Html::encode($jadwal->dokter->poli ?? 'N/A') ?></td>
                                 <td><code><?= Html::encode($jadwal->jam_slot) ?></code></td>
                                 <td><?= $jadwal->kuota ?> pasien</td>

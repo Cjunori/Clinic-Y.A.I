@@ -7,7 +7,7 @@ namespace backend\controllers;
 use common\models\Dokter;
 use common\models\JadwalDokter;
 use common\models\LoginForm;
-use common\models\Pengguna;
+use common\models\User;
 use common\models\TiketCs;
 use common\services\LaporanService;
 use Yii;
@@ -40,9 +40,9 @@ class SiteController extends Controller
                         'allow' => true,
                         'roles' => ['@'],
                         'matchCallback' => static function (): bool {
-                            /** @var Pengguna|null $identity */
+                            /** @var User|null $identity */
                             $identity = Yii::$app->user->identity;
-                            return $identity !== null && $identity->peran === Pengguna::ROLE_ADMIN;
+                            return $identity !== null && $identity->peran === User::ROLE_ADMIN;
                         },
                     ],
                 ],

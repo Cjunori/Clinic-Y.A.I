@@ -54,7 +54,7 @@ class LaporanService
                 COUNT(r.id) AS jumlah_kunjungan,
                 SUM(CASE WHEN r.status = 'Selesai' THEN 1 ELSE 0 END) AS selesai
              FROM {{%dokter}} d
-             INNER JOIN {{%pengguna}} u ON u.id = d.pengguna_id
+             INNER JOIN {{%user}} u ON u.id = d.user_id
              LEFT JOIN {{%reservasi}} r ON r.dokter_id = d.id AND r.tanggal BETWEEN :start AND :end
              GROUP BY d.id, u.nama, d.poli, d.spesialisasi
              ORDER BY jumlah_kunjungan DESC, u.nama ASC",

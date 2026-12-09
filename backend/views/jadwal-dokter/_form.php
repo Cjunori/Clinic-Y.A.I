@@ -13,7 +13,7 @@ use yii\widgets\ActiveForm;
 /** @var yii\widgets\ActiveForm $form */
 
 $dokterItems = ArrayHelper::map(
-    Dokter::find()->joinWith('pengguna')->orderBy(['pengguna.nama' => SORT_ASC])->all(),
+    Dokter::find()->joinWith('user')->orderBy(['user.nama' => SORT_ASC])->all(),
     'id',
     'labelLengkap'
 );

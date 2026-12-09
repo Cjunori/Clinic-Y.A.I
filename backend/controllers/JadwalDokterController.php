@@ -6,7 +6,7 @@ namespace backend\controllers;
 
 use common\models\Dokter;
 use common\models\JadwalDokter;
-use common\models\Pengguna;
+use common\models\User;
 use Yii;
 use yii\filters\AccessControl;
 use yii\filters\VerbFilter;
@@ -32,9 +32,9 @@ class JadwalDokterController extends Controller
                         'allow' => true,
                         'roles' => ['@'],
                         'matchCallback' => static function (): bool {
-                            /** @var Pengguna|null $identity */
+                            /** @var User|null $identity */
                             $identity = Yii::$app->user->identity;
-                            return $identity !== null && $identity->peran === Pengguna::ROLE_ADMIN;
+                            return $identity !== null && $identity->peran === User::ROLE_ADMIN;
                         },
                     ],
                 ],
@@ -63,7 +63,7 @@ class JadwalDokterController extends Controller
     public function actionIndex2(?string $dokter_id = null, ?string $hari = null): string
     {
         $query = JadwalDokter::find()
-            ->joinWith(['dokter.pengguna'])
+            ->joinWith(['dokter.user'])
             ->orderBy([
                 'jadwal_dokter.hari' => SORT_ASC,
                 'jadwal_dokter.dokter_id' => SORT_ASC,
@@ -78,7 +78,7 @@ class JadwalDokterController extends Controller
         }
 
         $data = $query->all();
-        $dokterList = Dokter::find()->joinWith('pengguna')->orderBy(['pengguna.nama' => SORT_ASC])->all();
+        $dokterList = Dokter::find()->joinWith('user')->orderBy(['user.nama' => SORT_ASC])->all();
 
         return $this->render('index2', [
             'data' => $data,
@@ -100,7 +100,7 @@ class JadwalDokterController extends Controller
         $hari = (int) date('w', strtotime($tanggal));
 
         $query = JadwalDokter::find()
-            ->joinWith(['dokter.pengguna'])
+            ->joinWith(['dokter.user'])
             ->where(['jadwal_dokter.hari' => $hari])
             ->orderBy([
                 'jadwal_dokter.dokter_id' => SORT_ASC,
@@ -112,7 +112,7 @@ class JadwalDokterController extends Controller
         }
 
         $data = $query->all();
-        $dokterList = Dokter::find()->joinWith('pengguna')->orderBy(['pengguna.nama' => SORT_ASC])->all();
+        $dokterList = Dokter::find()->joinWith('user')->orderBy(['user.nama' => SORT_ASC])->all();
 
         return $this->render('lihat', [
             'data' => $data,

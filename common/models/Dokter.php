@@ -11,7 +11,7 @@ use yii\db\ActiveRecord;
  * This is the model class for table "dokter".
  *
  * @property int $id
- * @property int $pengguna_id
+ * @property int $user_id
  * @property string $spesialisasi
  * @property string $poli
  * @property string $layanan_utama
@@ -19,7 +19,7 @@ use yii\db\ActiveRecord;
  * @property int $pengalaman_tahun
  * @property string $bio
  *
- * @property Pengguna $pengguna
+ * @property User $user
  * @property JadwalDokter[] $jadwalDokters
  */
 class Dokter extends ActiveRecord
@@ -38,14 +38,14 @@ class Dokter extends ActiveRecord
     public function rules(): array
     {
         return [
-            [['pengguna_id', 'spesialisasi', 'poli', 'layanan_utama', 'no_str'], 'required'],
-            [['pengguna_id', 'pengalaman_tahun'], 'integer'],
+            [['user_id', 'spesialisasi', 'poli', 'layanan_utama', 'no_str'], 'required'],
+            [['user_id', 'pengalaman_tahun'], 'integer'],
             [['bio'], 'string'],
             [['spesialisasi', 'poli'], 'string', 'max' => 120],
             [['layanan_utama'], 'string', 'max' => 80],
             [['no_str'], 'string', 'max' => 64],
-            [['pengguna_id'], 'unique'],
-            [['pengguna_id'], 'exist', 'skipOnError' => true, 'targetClass' => Pengguna::class, 'targetAttribute' => ['pengguna_id' => 'id']],
+            [['user_id'], 'unique'],
+            [['user_id'], 'exist', 'skipOnError' => true, 'targetClass' => User::class, 'targetAttribute' => ['user_id' => 'id']],
         ];
     }
 
@@ -56,7 +56,7 @@ class Dokter extends ActiveRecord
     {
         return [
             'id' => 'ID',
-            'pengguna_id' => 'Akun Pengguna',
+            'user_id' => 'Akun User',
             'spesialisasi' => 'Spesialisasi',
             'poli' => 'Poli',
             'layanan_utama' => 'Layanan Utama',
@@ -71,16 +71,16 @@ class Dokter extends ActiveRecord
      */
     public function getLabelLengkap(): string
     {
-        $nama = $this->pengguna->nama ?? 'Dokter #' . $this->id;
+        $nama = $this->user->nama ?? 'Dokter #' . $this->id;
         return $nama . ' — ' . $this->poli;
     }
 
     /**
-     * Gets query for [[Pengguna]].
+     * Gets query for [[User]].
      */
-    public function getPengguna(): ActiveQuery
+    public function getUser(): ActiveQuery
     {
-        return $this->hasOne(Pengguna::class, ['id' => 'pengguna_id']);
+        return $this->hasOne(User::class, ['id' => 'user_id']);
     }
 
     /**

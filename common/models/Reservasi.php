@@ -23,7 +23,7 @@ use yii\db\ActiveRecord;
  * @property string $sumber
  * @property string $created_at
  *
- * @property Pengguna $pasien
+ * @property User $pasien
  * @property Dokter $dokter
  * @property JadwalDokter $jadwal
  */
@@ -80,7 +80,7 @@ class Reservasi extends ActiveRecord
      */
     public function getPasien(): ActiveQuery
     {
-        return $this->hasOne(Pengguna::class, ['id' => 'pasien_id']);
+        return $this->hasOne(User::class, ['id' => 'pasien_id']);
     }
 
     /**

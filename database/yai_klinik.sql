@@ -5,7 +5,7 @@
 CREATE DATABASE IF NOT EXISTS `yai_klinik` CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 USE `yai_klinik`;
 
-CREATE TABLE IF NOT EXISTS `pengguna` (
+CREATE TABLE IF NOT EXISTS `user` (
   `id` INT AUTO_INCREMENT PRIMARY KEY,
   `nama` VARCHAR(120) NOT NULL,
   `email` VARCHAR(120) NOT NULL UNIQUE,
@@ -18,14 +18,14 @@ CREATE TABLE IF NOT EXISTS `pengguna` (
 
 CREATE TABLE IF NOT EXISTS `dokter` (
   `id` INT AUTO_INCREMENT PRIMARY KEY,
-  `pengguna_id` INT NOT NULL UNIQUE,
+  `user_id` INT NOT NULL UNIQUE,
   `spesialisasi` VARCHAR(120) NOT NULL,
   `poli` VARCHAR(120) NOT NULL,
   `layanan_utama` VARCHAR(80) NOT NULL,
   `no_str` VARCHAR(64) NOT NULL,
   `pengalaman_tahun` INT NOT NULL DEFAULT 5,
   `bio` TEXT NOT NULL,
-  CONSTRAINT `fk_dokter_pengguna` FOREIGN KEY (`pengguna_id`) REFERENCES `pengguna`(`id`) ON DELETE CASCADE ON UPDATE CASCADE
+  CONSTRAINT `fk_dokter_user` FOREIGN KEY (`user_id`) REFERENCES `user`(`id`) ON DELETE CASCADE ON UPDATE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 CREATE TABLE IF NOT EXISTS `jadwal_dokter` (
@@ -51,7 +51,7 @@ CREATE TABLE IF NOT EXISTS `reservasi` (
   `status` VARCHAR(24) NOT NULL DEFAULT 'Terjadwal',
   `sumber` VARCHAR(24) NOT NULL DEFAULT 'Online',
   `created_at` DATETIME NOT NULL,
-  CONSTRAINT `fk_reservasi_pasien` FOREIGN KEY (`pasien_id`) REFERENCES `pengguna`(`id`) ON DELETE CASCADE ON UPDATE CASCADE,
+  CONSTRAINT `fk_reservasi_pasien` FOREIGN KEY (`pasien_id`) REFERENCES `user`(`id`) ON DELETE CASCADE ON UPDATE CASCADE,
   CONSTRAINT `fk_reservasi_dokter` FOREIGN KEY (`dokter_id`) REFERENCES `dokter`(`id`) ON DELETE CASCADE ON UPDATE CASCADE,
   CONSTRAINT `fk_reservasi_jadwal` FOREIGN KEY (`jadwal_id`) REFERENCES `jadwal_dokter`(`id`) ON DELETE CASCADE ON UPDATE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
@@ -82,7 +82,7 @@ CREATE TABLE IF NOT EXISTS `pemeriksaan` (
   `tanggal_periksa` DATETIME NOT NULL,
   CONSTRAINT `fk_pemeriksaan_reservasi` FOREIGN KEY (`reservasi_id`) REFERENCES `reservasi`(`id`) ON DELETE CASCADE ON UPDATE CASCADE,
   CONSTRAINT `fk_pemeriksaan_dokter` FOREIGN KEY (`dokter_id`) REFERENCES `dokter`(`id`) ON DELETE CASCADE ON UPDATE CASCADE,
-  CONSTRAINT `fk_pemeriksaan_pasien` FOREIGN KEY (`pasien_id`) REFERENCES `pengguna`(`id`) ON DELETE CASCADE ON UPDATE CASCADE
+  CONSTRAINT `fk_pemeriksaan_pasien` FOREIGN KEY (`pasien_id`) REFERENCES `user`(`id`) ON DELETE CASCADE ON UPDATE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 CREATE TABLE IF NOT EXISTS `tiket_cs` (

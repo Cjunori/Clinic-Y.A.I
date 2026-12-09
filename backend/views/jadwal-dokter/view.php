@@ -8,7 +8,7 @@ use yii\widgets\DetailView;
 /** @var yii\web\View $this */
 /** @var common\models\JadwalDokter $model */
 
-$this->title = ($model->dokter->pengguna->nama ?? 'Dokter') . ' (' . $model->getNamaHari() . ' · ' . $model->jam_slot . ')';
+$this->title = ($model->dokter->user->nama ?? 'Dokter') . ' (' . $model->getNamaHari() . ' · ' . $model->jam_slot . ')';
 $this->params['breadcrumbs'][] = ['label' => 'Kelola Jadwal Dokter', 'url' => ['index2']];
 $this->params['breadcrumbs'][] = 'Detail #' . $model->id;
 \yii\web\YiiAsset::register($this);
@@ -44,7 +44,7 @@ $this->params['breadcrumbs'][] = 'Detail #' . $model->id;
                 'id',
                 [
                     'label' => 'Nama Dokter',
-                    'value' => $model->dokter->pengguna->nama ?? '-',
+                    'value' => $model->dokter->user->nama ?? '-',
                 ],
                 [
                     'label' => 'Poli',

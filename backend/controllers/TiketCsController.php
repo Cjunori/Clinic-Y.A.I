@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace backend\controllers;
 
-use common\models\Pengguna;
+use common\models\User;
 use common\models\TiketCs;
 use Yii;
 use yii\filters\AccessControl;
@@ -31,9 +31,9 @@ class TiketCsController extends Controller
                         'allow' => true,
                         'roles' => ['@'],
                         'matchCallback' => static function (): bool {
-                            /** @var Pengguna|null $identity */
+                            /** @var User|null $identity */
                             $identity = Yii::$app->user->identity;
-                            return $identity !== null && $identity->peran === Pengguna::ROLE_ADMIN;
+                            return $identity !== null && $identity->peran === User::ROLE_ADMIN;
                         },
                     ],
                 ],

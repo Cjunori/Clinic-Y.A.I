@@ -16,7 +16,7 @@ class m261209_000001_init_yai_klinik extends Migration
             ? 'CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci ENGINE=InnoDB'
             : null;
 
-        $this->createTable('{{%pengguna}}', [
+        $this->createTable('{{%user}}', [
             'id' => $this->primaryKey(),
             'nama' => $this->string(120)->notNull(),
             'email' => $this->string(120)->notNull()->unique(),
@@ -29,7 +29,7 @@ class m261209_000001_init_yai_klinik extends Migration
 
         $dokterCols = [
             'id' => $this->primaryKey(),
-            'pengguna_id' => $this->integer()->notNull()->unique(),
+            'user_id' => $this->integer()->notNull()->unique(),
             'spesialisasi' => $this->string(120)->notNull(),
             'poli' => $this->string(120)->notNull(),
             'layanan_utama' => $this->string(80)->notNull(),
@@ -38,15 +38,15 @@ class m261209_000001_init_yai_klinik extends Migration
             'bio' => $this->text()->notNull(),
         ];
         if ($isSqlite) {
-            $dokterCols[] = 'FOREIGN KEY ([[pengguna_id]]) REFERENCES {{%pengguna}} ([[id]]) ON DELETE CASCADE ON UPDATE CASCADE';
+            $dokterCols[] = 'FOREIGN KEY ([[user_id]]) REFERENCES {{%user}} ([[id]]) ON DELETE CASCADE ON UPDATE CASCADE';
         }
         $this->createTable('{{%dokter}}', $dokterCols, $tableOptions);
         if (!$isSqlite) {
             $this->addForeignKey(
-                'fk_dokter_pengguna',
+                'fk_dokter_user',
                 '{{%dokter}}',
-                'pengguna_id',
-                '{{%pengguna}}',
+                'user_id',
+                '{{%user}}',
                 'id',
                 'CASCADE',
                 'CASCADE'
@@ -92,7 +92,7 @@ class m261209_000001_init_yai_klinik extends Migration
             'created_at' => $this->dateTime()->notNull(),
         ];
         if ($isSqlite) {
-            $reservasiCols[] = 'FOREIGN KEY ([[pasien_id]]) REFERENCES {{%pengguna}} ([[id]]) ON DELETE CASCADE ON UPDATE CASCADE';
+            $reservasiCols[] = 'FOREIGN KEY ([[pasien_id]]) REFERENCES {{%user}} ([[id]]) ON DELETE CASCADE ON UPDATE CASCADE';
             $reservasiCols[] = 'FOREIGN KEY ([[dokter_id]]) REFERENCES {{%dokter}} ([[id]]) ON DELETE CASCADE ON UPDATE CASCADE';
             $reservasiCols[] = 'FOREIGN KEY ([[jadwal_id]]) REFERENCES {{%jadwal_dokter}} ([[id]]) ON DELETE CASCADE ON UPDATE CASCADE';
         }
@@ -102,7 +102,7 @@ class m261209_000001_init_yai_klinik extends Migration
                 'fk_reservasi_pasien',
                 '{{%reservasi}}',
                 'pasien_id',
-                '{{%pengguna}}',
+                '{{%user}}',
                 'id',
                 'CASCADE',
                 'CASCADE'
@@ -169,7 +169,7 @@ class m261209_000001_init_yai_klinik extends Migration
         if ($isSqlite) {
             $pemeriksaanCols[] = 'FOREIGN KEY ([[reservasi_id]]) REFERENCES {{%reservasi}} ([[id]]) ON DELETE CASCADE ON UPDATE CASCADE';
             $pemeriksaanCols[] = 'FOREIGN KEY ([[dokter_id]]) REFERENCES {{%dokter}} ([[id]]) ON DELETE CASCADE ON UPDATE CASCADE';
-            $pemeriksaanCols[] = 'FOREIGN KEY ([[pasien_id]]) REFERENCES {{%pengguna}} ([[id]]) ON DELETE CASCADE ON UPDATE CASCADE';
+            $pemeriksaanCols[] = 'FOREIGN KEY ([[pasien_id]]) REFERENCES {{%user}} ([[id]]) ON DELETE CASCADE ON UPDATE CASCADE';
         }
         $this->createTable('{{%pemeriksaan}}', $pemeriksaanCols, $tableOptions);
         if (!$isSqlite) {
@@ -195,7 +195,7 @@ class m261209_000001_init_yai_klinik extends Migration
                 'fk_pemeriksaan_pasien',
                 '{{%pemeriksaan}}',
                 'pasien_id',
-                '{{%pengguna}}',
+                '{{%user}}',
                 'id',
                 'CASCADE',
                 'CASCADE'
@@ -225,7 +225,7 @@ class m261209_000001_init_yai_klinik extends Migration
         $this->dropTable('{{%reservasi}}');
         $this->dropTable('{{%jadwal_dokter}}');
         $this->dropTable('{{%dokter}}');
-        $this->dropTable('{{%pengguna}}');
+        $this->dropTable('{{%user}}');
     }
 
     private function seedData(): void
@@ -245,7 +245,7 @@ class m261209_000001_init_yai_klinik extends Migration
             [9, 'Tim Developer Y.A.I', 'dev@yaiklinik.id', '0812-9000-8000', $security->generatePasswordHash('dev123'), 'developer', $security->generateRandomString(), $now],
         ];
 
-        $this->batchInsert('{{%pengguna}}', ['id', 'nama', 'email', 'no_hp', 'password_hash', 'peran', 'auth_key', 'created_at'], $users);
+        $this->batchInsert('{{%user}}', ['id', 'nama', 'email', 'no_hp', 'password_hash', 'peran', 'auth_key', 'created_at'], $users);
 
         $dokters = [
             [1, 3, 'Spesialis Penyakit Dalam', 'Poli Penyakit Dalam & MCU', 'Medical Check-Up', 'STR-3121100422091821', 11, 'Berpengalaman dalam evaluasi kesehatan menyeluruh (Medical Check-Up), pencegahan penyakit metabolik, dan konsultasi penyakit dalam.'],
@@ -254,7 +254,7 @@ class m261209_000001_init_yai_klinik extends Migration
             [4, 6, 'Spesialis Anak', 'Poli Anak & Imunisasi', 'Vaksinasi', 'STR-3121100421065521', 10, 'Melayani imunisasi dasar & lanjutan anak, pemantauan tumbuh kembang, serta konsultasi kesehatan balita dan remaja.'],
         ];
 
-        $this->batchInsert('{{%dokter}}', ['id', 'pengguna_id', 'spesialisasi', 'poli', 'layanan_utama', 'no_str', 'pengalaman_tahun', 'bio'], $dokters);
+        $this->batchInsert('{{%dokter}}', ['id', 'user_id', 'spesialisasi', 'poli', 'layanan_utama', 'no_str', 'pengalaman_tahun', 'bio'], $dokters);
 
         $slotsByDokter = [
             1 => [

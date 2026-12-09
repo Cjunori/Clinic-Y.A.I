@@ -87,7 +87,7 @@ $this->params['breadcrumbs'][] = $this->title;
                             $penuh = $sisa <= 0;
                             ?>
                             <tr>
-                                <td class="fw-semibold"><?= Html::encode($jadwal->dokter->pengguna->nama ?? 'N/A') ?></td>
+                                <td class="fw-semibold"><?= Html::encode($jadwal->dokter->user->nama ?? 'N/A') ?></td>
                                 <td>
                                     <div class="small fw-medium"><?= Html::encode($jadwal->dokter->poli ?? 'N/A') ?></div>
                                     <div class="small text-body-secondary"><?= Html::encode($jadwal->dokter->spesialisasi ?? '') ?></div>

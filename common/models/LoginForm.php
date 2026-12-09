@@ -16,7 +16,7 @@ class LoginForm extends Model
     public string $password = '';
     public bool $rememberMe = true;
 
-    private ?Pengguna $_user = null;
+    private ?User $_user = null;
 
     /**
      * {@inheritdoc}
@@ -58,7 +58,7 @@ class LoginForm extends Model
     }
 
     /**
-     * Melakukan login pengguna Admin Klinik.
+     * Melakukan login user Admin Klinik.
      */
     public function login(): bool
     {
@@ -70,12 +70,12 @@ class LoginForm extends Model
     }
 
     /**
-     * Mengambil akun pengguna Admin Klinik berdasarkan [[email]].
+     * Mengambil akun user Admin Klinik berdasarkan [[email]].
      */
-    protected function getUser(): ?Pengguna
+    protected function getUser(): ?User
     {
         if ($this->_user === null) {
-            $this->_user = Pengguna::findByEmail($this->email, Pengguna::ROLE_ADMIN);
+            $this->_user = User::findByEmail($this->email, User::ROLE_ADMIN);
         }
 
         return $this->_user;
