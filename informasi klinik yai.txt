@@ -1,0 +1,26 @@
+--rapa--
+user -> pada nav jadwal & dokter bisa melakukan:
+1. reservasi semua layanan dimana memlilih dokter praktik, menentukan jadwal(tanggal), memilih jam slot yang tersedia dengan masing2 dokter diberikan jam nya. Lalu memberikan ringkasan informasi dimana berisi data informasi pasien, jadwal tanggal, dokter yang dipilih, poli dan layanan, jam praktik dan status kuota yang tersedia (jika sudah melebihi slot maka user tidak dapat memilih jam tersebut). Lalu ada keluhan dengan input teks
+2. pada customer service, terdapat kirim pesan ke cutomer service berisi nama lengkap, nomor pasien, email, kategori bantuan dan pesan atau pertanyaan, dimana nama, email, nomor tlp itu auto isi dengan data pribadi. Kategori bantuan berupa drop down pilihan (form yii), dan pesan berupa input teks.
+3. Di dalam portal pribadi terdapat:
+a. antrean dan reservasi yang sudah dilakukan dengan status (selesai, terjadwal, menunggu dan sedang di tahap pemeriksaan)
+b. Riwayat pemeriksaan
+
+--rapa--
+dokter -> pada beranda Utama hanya memiliki
+1. konsultasi hari ini, berupa daftar konsultasi pasien yang terjadwal (antrean, nama pasien dan keluhan, jam slot dan status), dan yang sudah selesai terjadwal. Dimana tiap pasien terdapat kolom, status (terjadwal, menunggu dan selesai) dan ada Btn aksi dokter untuk memilih, panggil periksa (jika akan lanjut ke pasien berikut) dan catat pemeriksaan untuk dokter
+
+-- cha-- 
+admin klinik -> pada nav khusus
+1. antrean & check in terdapat locket check in dan manajemen antrean. Admin bisa mencari kode antrean. Melihat list antrean dengan nomor antrean, pasien, dokter dan slot, status dan aksi loket (check in(meunggu), panggil atau batal)
+2. jadwal praktik dokter dimana dokter memberikan kuota berapa banyak pasien yang akan di tangani hari ini. Berisi tambah dan kelola jadwal dokter
+3. Laporan kunjungan pasien berisi tanggal, total reservasi, nama dokter, poli (poli umum &vaksin, penyakit dalam, med check, gigi dan anak & imunisasi) dengan total kunjungan dan berapa yang selesai. Dan dapat di download laporan data nya
+4. Tiker customer service -> dimana ada list pasien yang mengisi customer service, ada informasi seprti nama, pertanyaan, pada bagian bawah ada text box untuk memberikan jawaban (reply) dan btn untuk send (simpan dan tandai selesai) dan pasien dapat menerima pesan tersebut.
+
+--cenceng--
+Petugas antrean -> pada beranda utama
+1. Membuat sebuah pendaftaran untuk pasien yang walk in dan ada list antrean & check in terdapat locket check in dan manajemen antrean. Admin bisa mencari kode antrean. Melihat list antrean dengan nomor antrean, pasien, dokter dan slot, status dan aksi loket (check in(meunggu), panggil atau batal). 
+Ketika daftar pasien ada form pop up berisi nama lengkap pasien, email, no hp, dokter dan jam yang tersedia (dropdown), dan keluhan
+
+ --cenceng--
+login & sign up
