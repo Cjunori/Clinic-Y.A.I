@@ -2,7 +2,7 @@
 
 namespace backend\controllers;
 
-use backend\models\JadwalDokter;
+use common\models\JadwalDokter;
 use yii\data\ActiveDataProvider;
 use yii\web\Controller;
 use yii\web\NotFoundHttpException;

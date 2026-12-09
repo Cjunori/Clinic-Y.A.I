@@ -1,8 +1,11 @@
 <?php
 
-namespace backend\models;
+namespace common\models;
 
 use Yii;
+use backend\models\Dokter;
+use backend\models\Layanan;
+use backend\models\Reservasi;
 
 /**
  * This is the model class for table "jadwal_dokter".

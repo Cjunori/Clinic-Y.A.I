@@ -4,7 +4,7 @@ use yii\helpers\Html;
 use yii\widgets\DetailView;
 
 /** @var yii\web\View $this */
-/** @var backend\models\JadwalDokter $model */
+/** @var common\models\JadwalDokter $model */
 
 $this->title = $model->id_jadwal;
 $this->params['breadcrumbs'][] = ['label' => 'Jadwal Dokters', 'url' => ['index']];
