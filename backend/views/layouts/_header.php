@@ -13,6 +13,10 @@ $items = [
         'label' => 'Home',
         'url' => ['/site/index'],
     ],
+        [
+        'label' => 'Jadwal Dokter',
+        'url' => ['/jadwalDokter/index']
+    ],
     [
         'label' => 'Login',
         'url' => ['/site/login'],

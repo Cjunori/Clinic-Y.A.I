@@ -1,5 +1,5 @@
 --rapa--
-user -> pada nav jadwal & dokter bisa melakukan:
+pasien -> pada nav jadwal & dokter bisa melakukan:
 1. reservasi semua layanan dimana memlilih dokter praktik, menentukan jadwal(tanggal), memilih jam slot yang tersedia dengan masing2 dokter diberikan jam nya. Lalu memberikan ringkasan informasi dimana berisi data informasi pasien, jadwal tanggal, dokter yang dipilih, poli dan layanan, jam praktik dan status kuota yang tersedia (jika sudah melebihi slot maka user tidak dapat memilih jam tersebut). Lalu ada keluhan dengan input teks
 2. pada customer service, terdapat kirim pesan ke cutomer service berisi nama lengkap, nomor pasien, email, kategori bantuan dan pesan atau pertanyaan, dimana nama, email, nomor tlp itu auto isi dengan data pribadi. Kategori bantuan berupa drop down pilihan (form yii), dan pesan berupa input teks.
 3. Di dalam portal pribadi terdapat:
