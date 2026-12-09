@@ -6,38 +6,32 @@ namespace backend\controllers;
 
 use common\models\Dokter;
 use common\models\JadwalDokter;
+use common\models\Layanan;
 use common\models\User;
 use Yii;
 use yii\filters\AccessControl;
 use yii\filters\VerbFilter;
+use yii\helpers\ArrayHelper;
 use yii\web\Controller;
 use yii\web\NotFoundHttpException;
 use yii\web\Response;
 
-/**
- * JadwalDokterController mengelola kelola jadwal dan lihat jadwal dokter klinik.
- */
+/** Kelola jadwal praktik berdasarkan tanggal, dokter, dan layanan. */
 class JadwalDokterController extends Controller
 {
-    /**
-     * {@inheritdoc}
-     */
     public function behaviors(): array
     {
         return array_merge(parent::behaviors(), [
             'access' => [
                 'class' => AccessControl::class,
-                'rules' => [
-                    [
-                        'allow' => true,
-                        'roles' => ['@'],
-                        'matchCallback' => static function (): bool {
-                            /** @var User|null $identity */
-                            $identity = Yii::$app->user->identity;
-                            return $identity !== null && $identity->peran === User::ROLE_ADMIN;
-                        },
-                    ],
-                ],
+                'rules' => [[
+                    'allow' => true,
+                    'roles' => ['@'],
+                    'matchCallback' => static function (): bool {
+                        $identity = Yii::$app->user->identity;
+                        return $identity !== null && $identity->role === User::ROLE_ADMIN;
+                    },
+                ]],
             ],
             'verbs' => [
                 'class' => VerbFilter::class,
@@ -49,170 +43,149 @@ class JadwalDokterController extends Controller
         ]);
     }
 
-    /**
-     * Mengarahkan rute default ke halaman kelola jadwal.
-     */
     public function actionIndex(): Response
     {
         return $this->redirect(['index2']);
     }
 
-    /**
-     * Halaman Kelola Jadwal Dokter (CRUD + aktif/nonaktif slot).
-     */
-    public function actionIndex2(?string $dokter_id = null, ?string $hari = null): string
+    public function actionIndex2(?string $tanggal = null, ?string $dokter_id = null): string
     {
+        $tanggal = $this->normalizeDate($tanggal);
         $query = JadwalDokter::find()
-            ->joinWith(['dokter.user'])
-            ->orderBy([
-                'jadwal_dokter.hari' => SORT_ASC,
-                'jadwal_dokter.dokter_id' => SORT_ASC,
-                'jadwal_dokter.jam_slot' => SORT_ASC,
-            ]);
+            ->alias('jd')
+            ->joinWith(['dokter.user', 'layanan.poli'])
+            ->where(['jd.tanggal' => $tanggal])
+            ->orderBy(['jd.jam_mulai' => SORT_ASC]);
 
         if ($dokter_id !== null && $dokter_id !== '') {
-            $query->andWhere(['jadwal_dokter.dokter_id' => (int) $dokter_id]);
+            $query->andWhere(['jd.id_dokter' => (int) $dokter_id]);
         }
-        if ($hari !== null && $hari !== '') {
-            $query->andWhere(['jadwal_dokter.hari' => (int) $hari]);
-        }
-
-        $data = $query->all();
-        $dokterList = Dokter::find()->joinWith('user')->orderBy(['user.nama' => SORT_ASC])->all();
 
         return $this->render('index2', [
-            'data' => $data,
-            'dokterList' => $dokterList,
+            'data' => $query->all(),
+            'dokterList' => $this->getDokterList(),
+            'tanggal' => $tanggal,
             'selectedDokterId' => $dokter_id ?? '',
-            'selectedHari' => $hari ?? '',
         ]);
     }
 
-    /**
-     * Halaman Lihat Jadwal Dokter beserta sisa kuota pada tanggal terpilih.
-     */
     public function actionLihat(?string $tanggal = null, ?string $dokter_id = null): string
     {
-        $tanggal = ($tanggal !== null && preg_match('/^\d{4}-\d{2}-\d{2}$/', $tanggal))
-            ? $tanggal
-            : date('Y-m-d');
-
-        $hari = (int) date('w', strtotime($tanggal));
-
+        $tanggal = $this->normalizeDate($tanggal);
         $query = JadwalDokter::find()
-            ->joinWith(['dokter.user'])
-            ->where(['jadwal_dokter.hari' => $hari])
-            ->orderBy([
-                'jadwal_dokter.dokter_id' => SORT_ASC,
-                'jadwal_dokter.jam_slot' => SORT_ASC,
-            ]);
+            ->alias('jd')
+            ->joinWith(['dokter.user', 'layanan.poli'])
+            ->where(['jd.tanggal' => $tanggal, 'jd.aktif' => 1])
+            ->orderBy(['jd.jam_mulai' => SORT_ASC]);
 
         if ($dokter_id !== null && $dokter_id !== '') {
-            $query->andWhere(['jadwal_dokter.dokter_id' => (int) $dokter_id]);
+            $query->andWhere(['jd.id_dokter' => (int) $dokter_id]);
         }
 
-        $data = $query->all();
-        $dokterList = Dokter::find()->joinWith('user')->orderBy(['user.nama' => SORT_ASC])->all();
-
         return $this->render('lihat', [
-            'data' => $data,
+            'data' => $query->all(),
             'tanggal' => $tanggal,
-            'hari' => $hari,
-            'namaHari' => JadwalDokter::HARI_LIST[$hari] ?? '-',
-            'dokterList' => $dokterList,
+            'dokterList' => $this->getDokterList(),
             'selectedDokterId' => $dokter_id ?? '',
         ]);
     }
 
-    /**
-     * Menampilkan detail satu jadwal praktik dokter.
-     */
-    public function actionView(int $id): string
-    {
-        return $this->render('view', [
-            'model' => $this->findModel($id),
-        ]);
-    }
-
-    /**
-     * Menambahkan jadwal praktik dokter baru.
-     */
     public function actionCreate(): string|Response
     {
         $model = new JadwalDokter();
-
-        if ($this->request->isPost) {
-            if ($model->load($this->request->post()) && $model->save()) {
-                Yii::$app->session->setFlash('success', 'Jadwal praktik dokter berhasil ditambahkan.');
-                return $this->redirect(['view', 'id' => $model->id]);
-            }
-        } else {
-            $model->loadDefaultValues();
+        $model->aktif = 1;
+        if ($model->load($this->request->post()) && $model->save()) {
+            Yii::$app->session->setFlash('success', 'Jadwal dokter berhasil ditambahkan.');
+            return $this->redirect(['index2', 'tanggal' => $model->tanggal]);
         }
 
         return $this->render('create', [
             'model' => $model,
+            'dokterItems' => $this->getDokterItems(),
+            'layananItems' => $this->getLayananItems(),
         ]);
     }
 
-    /**
-     * Memperbarui data jadwal praktik dokter.
-     */
     public function actionUpdate(int $id): string|Response
     {
         $model = $this->findModel($id);
-
-        if ($this->request->isPost && $model->load($this->request->post()) && $model->save()) {
-            Yii::$app->session->setFlash('success', 'Jadwal praktik dokter berhasil diperbarui.');
-            return $this->redirect(['view', 'id' => $model->id]);
+        if ($model->load($this->request->post()) && $model->save()) {
+            Yii::$app->session->setFlash('success', 'Jadwal dokter berhasil diperbarui.');
+            return $this->redirect(['index2', 'tanggal' => $model->tanggal]);
         }
 
         return $this->render('update', [
             'model' => $model,
+            'dokterItems' => $this->getDokterItems(),
+            'layananItems' => $this->getLayananItems(),
         ]);
     }
 
-    /**
-     * Mengaktifkan atau menonaktifkan slot jadwal praktik dokter.
-     */
+    public function actionView(int $id): string
+    {
+        return $this->render('view', ['model' => $this->findModel($id)]);
+    }
+
     public function actionToggleAktif(int $id): Response
     {
         $model = $this->findModel($id);
-        $model->aktif = $model->aktif ? 0 : 1;
-        if ($model->save(false, ['aktif'])) {
-            $statusLabel = $model->aktif ? 'diaktifkan' : 'dinonaktifkan';
-            Yii::$app->session->setFlash('success', "Slot jadwal berhasil {$statusLabel}.");
-        }
+        $model->aktif = (int) !$model->aktif;
+        $model->save(false, ['aktif']);
+        Yii::$app->session->setFlash('success', 'Status jadwal berhasil diperbarui.');
 
-        return $this->redirect(['index2']);
+        return $this->redirect(['index2', 'tanggal' => $model->tanggal]);
     }
 
-    /**
-     * Menghapus jadwal praktik dokter.
-     */
     public function actionDelete(int $id): Response
     {
+        $model = $this->findModel($id);
+        $tanggal = $model->tanggal;
         try {
-            $this->findModel($id)->delete();
+            $model->delete();
             Yii::$app->session->setFlash('success', 'Jadwal dokter berhasil dihapus.');
-        } catch (\yii\db\IntegrityException $e) {
-            Yii::$app->session->setFlash('error', 'Jadwal tidak dapat dihapus karena masih memiliki data reservasi terkait.');
+        } catch (\yii\db\IntegrityException $exception) {
+            Yii::$app->session->setFlash('error', 'Jadwal tidak dapat dihapus karena sudah dipakai dalam reservasi.');
         }
 
-        return $this->redirect(['index2']);
+        return $this->redirect(['index2', 'tanggal' => $tanggal]);
     }
 
-    /**
-     * Mencari model JadwalDokter berdasarkan primary key.
-     *
-     * @throws NotFoundHttpException jika data tidak ditemukan
-     */
-    protected function findModel(int $id): JadwalDokter
+    private function findModel(int $id): JadwalDokter
     {
-        if (($model = JadwalDokter::findOne(['id' => $id])) !== null) {
-            return $model;
+        $model = JadwalDokter::findOne(['id_jadwal' => $id]);
+        if ($model === null) {
+            throw new NotFoundHttpException('Jadwal dokter tidak ditemukan.');
         }
 
-        throw new NotFoundHttpException('Data jadwal dokter tidak ditemukan.');
+        return $model;
+    }
+
+    private function normalizeDate(?string $tanggal): string
+    {
+        if ($tanggal === null || !preg_match('/^\d{4}-\d{2}-\d{2}$/', $tanggal)) {
+            return date('Y-m-d');
+        }
+
+        $date = \DateTimeImmutable::createFromFormat('!Y-m-d', $tanggal);
+        return $date !== false && $date->format('Y-m-d') === $tanggal ? $tanggal : date('Y-m-d');
+    }
+
+    private function getDokterList(): array
+    {
+        return Dokter::find()->joinWith('user')->orderBy(['user.username' => SORT_ASC])->all();
+    }
+
+    private function getDokterItems(): array
+    {
+        return ArrayHelper::map($this->getDokterList(), 'id_dokter', 'labelLengkap');
+    }
+
+    private function getLayananItems(): array
+    {
+        return ArrayHelper::map(
+            Layanan::find()->alias('l')->joinWith('poli')->where(['l.aktif' => 1])->orderBy(['poli.nama_poli' => SORT_ASC])->all(),
+            'id_layanan',
+            static fn (Layanan $item): string => ($item->poli->nama_poli ?? 'Poli') . ' — ' . $item->nama_layanan,
+        );
     }
 }

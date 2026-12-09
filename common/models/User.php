@@ -10,153 +10,104 @@ use yii\db\ActiveQuery;
 use yii\db\ActiveRecord;
 use yii\web\IdentityInterface;
 
-/**
- * This is the model class for table "user".
- *
- * @property int $id
- * @property string $nama
- * @property string $email
- * @property string $no_hp
- * @property string $password_hash
- * @property string $peran
- * @property string $auth_key
- * @property string $created_at
- *
- * @property Dokter|null $dokter
- */
+/** Identity akun yang disimpan di tabel user XAMPP. */
 class User extends ActiveRecord implements IdentityInterface
 {
     public const ROLE_PASIEN = 'pasien';
     public const ROLE_DOKTER = 'dokter';
     public const ROLE_ADMIN = 'admin';
     public const ROLE_PETUGAS = 'petugas';
-    public const ROLE_DEVELOPER = 'developer';
 
-    /**
-     * {@inheritdoc}
-     */
     public static function tableName(): string
     {
         return '{{%user}}';
     }
 
-    /**
-     * {@inheritdoc}
-     */
     public function rules(): array
     {
         return [
-            [['nama', 'email', 'password_hash', 'peran'], 'required'],
-            [['nama', 'email'], 'string', 'max' => 120],
-            [['no_hp'], 'string', 'max' => 32],
-            [['email'], 'email'],
-            [['email'], 'unique', 'message' => 'Email sudah terdaftar. Silakan masuk menggunakan akun Anda.'],
-            [['peran'], 'in', 'range' => [
-                self::ROLE_PASIEN,
-                self::ROLE_DOKTER,
-                self::ROLE_ADMIN,
-                self::ROLE_PETUGAS,
-                self::ROLE_DEVELOPER,
-            ]],
+            [['username', 'email', 'password_hash', 'role'], 'required'],
+            [['username', 'email'], 'string', 'max' => 255],
+            ['email', 'email'],
+            ['email', 'unique'],
+            ['role', 'in', 'range' => [self::ROLE_PASIEN, self::ROLE_DOKTER, self::ROLE_ADMIN, self::ROLE_PETUGAS]],
         ];
     }
 
-    /**
-     * {@inheritdoc}
-     */
-    public function attributeLabels(): array
+    public static function findIdentity($id): ?self
     {
-        return [
-            'id' => 'ID',
-            'nama' => 'Nama Lengkap',
-            'email' => 'Email',
-            'no_hp' => 'No. HP',
-            'peran' => 'Peran',
-            'created_at' => 'Dibuat Pada',
-        ];
+        return static::findOne(['id' => $id, 'status' => 10]);
     }
 
-    /**
-     * {@inheritdoc}
-     */
-    public static function findIdentity($id): ?User
-    {
-        return static::findOne(['id' => $id]);
-    }
-
-    /**
-     * {@inheritdoc}
-     */
     public static function findIdentityByAccessToken($token, $type = null): never
     {
-        throw new NotSupportedException('"findIdentityByAccessToken" tidak didukung.');
+        throw new NotSupportedException('Autentikasi token tidak didukung.');
     }
 
-    /**
-     * Mencari user berdasarkan alamat email (opsional filter peran).
-     */
-    public static function findByEmail(string $email, ?string $role = null): ?User
+    public static function findByEmail(string $email, ?string $role = null): ?self
     {
-        $condition = ['email' => strtolower(trim($email))];
+        $condition = ['email' => strtolower(trim($email)), 'status' => 10];
         if ($role !== null) {
-            $condition['peran'] = $role;
+            $condition['role'] = $role;
         }
+
         return static::findOne($condition);
     }
 
-    /**
-     * {@inheritdoc}
-     */
     public function getId(): int
     {
         return (int) $this->getPrimaryKey();
     }
 
-    /**
-     * {@inheritdoc}
-     */
     public function getAuthKey(): string
     {
         return (string) $this->auth_key;
     }
 
-    /**
-     * {@inheritdoc}
-     */
     public function validateAuthKey($authKey): bool
     {
         return $this->getAuthKey() === $authKey;
     }
 
-    /**
-     * Memvalidasi kata sandi terhadap hash tersimpan.
-     */
     public function validatePassword(string $password): bool
     {
-        return Yii::$app->security->validatePassword($password, $this->password_hash);
+        return Yii::$app->security->validatePassword($password, (string) $this->password_hash);
     }
 
-    /**
-     * Mengatur hash kata sandi baru.
-     */
     public function setPassword(string $password): void
     {
         $this->password_hash = Yii::$app->security->generatePasswordHash($password);
     }
 
-    /**
-     * Menghasilkan auth key acak untuk rememberMe.
-     */
-    public function generateAuthKey(): void
+    /** Alias nama yang dipakai view lama ke kolom username pada database. */
+    public function getNama(): string
     {
-        $this->auth_key = Yii::$app->security->generateRandomString();
+        return (string) $this->username;
     }
 
-    /**
-     * Gets query for [[Dokter]].
-     */
+    public function setNama(string $nama): void
+    {
+        $this->username = $nama;
+    }
+
+    /** Alias peran untuk kode lama; kolom database yang sebenarnya bernama role. */
+    public function getPeran(): string
+    {
+        return (string) $this->role;
+    }
+
+    public function setPeran(string $peran): void
+    {
+        $this->role = $peran;
+    }
+
+    public function getNoHp(): string
+    {
+        return '';
+    }
+
     public function getDokter(): ActiveQuery
     {
-        return $this->hasOne(Dokter::class, ['user_id' => 'id']);
+        return $this->hasOne(Dokter::class, ['id_user' => 'id']);
     }
 }

@@ -3,72 +3,11 @@
 declare(strict_types=1);
 
 use yii\helpers\Html;
-use yii\widgets\DetailView;
 
 /** @var yii\web\View $this */
-/** @var common\models\JadwalDokter $model */
 
-$this->title = ($model->dokter->user->nama ?? 'Dokter') . ' (' . $model->getNamaHari() . ' · ' . $model->jam_slot . ')';
-$this->params['breadcrumbs'][] = ['label' => 'Kelola Jadwal Dokter', 'url' => ['index2']];
-$this->params['breadcrumbs'][] = 'Detail #' . $model->id;
-\yii\web\YiiAsset::register($this);
+$this->title = 'Detail Jadwal Dokter';
+$this->params['breadcrumbs'][] = ['label' => 'Jadwal Dokter', 'url' => ['index2', 'tanggal' => $model->tanggal]];
+$this->params['breadcrumbs'][] = $this->title;
 ?>
-<div class="jadwal-dokter-view">
-
-    <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-3">
-        <h1 class="h3 fw-bold mb-0"><?= Html::encode($this->title) ?></h1>
-        <div class="d-flex gap-2">
-            <?= Html::a('Ubah', ['update', 'id' => $model->id], ['class' => 'btn btn-primary']) ?>
-            <?= Html::a(
-                $model->aktif ? 'Nonaktifkan' : 'Aktifkan',
-                ['toggle-aktif', 'id' => $model->id],
-                [
-                    'class' => $model->aktif ? 'btn btn-warning' : 'btn btn-success',
-                    'data' => ['method' => 'post'],
-                ],
-            ) ?>
-            <?= Html::a('Hapus', ['delete', 'id' => $model->id], [
-                'class' => 'btn btn-danger',
-                'data' => [
-                    'confirm' => 'Apakah Anda yakin ingin menghapus jadwal ini?',
-                    'method' => 'post',
-                ],
-            ]) ?>
-        </div>
-    </div>
-
-    <div class="yai-card p-4">
-        <?= DetailView::widget([
-            'model' => $model,
-            'attributes' => [
-                'id',
-                [
-                    'label' => 'Nama Dokter',
-                    'value' => $model->dokter->user->nama ?? '-',
-                ],
-                [
-                    'label' => 'Poli',
-                    'value' => $model->dokter->poli ?? '-',
-                ],
-                [
-                    'label' => 'Spesialisasi',
-                    'value' => $model->dokter->spesialisasi ?? '-',
-                ],
-                [
-                    'label' => 'Hari Praktik',
-                    'value' => $model->getNamaHari(),
-                ],
-                'jam_slot',
-                [
-                    'label' => 'Kuota Pasien / Slot',
-                    'value' => $model->kuota . ' pasien',
-                ],
-                [
-                    'label' => 'Status Slot',
-                    'value' => $model->aktif ? 'Aktif' : 'Nonaktif',
-                ],
-            ],
-        ]) ?>
-    </div>
-
-</div>
+<div class="yai-card p-4"><h1 class="h3 fw-bold"><?= Html::encode($this->title) ?></h1><dl class="row mt-4"><dt class="col-sm-3">Dokter</dt><dd class="col-sm-9"><?= Html::encode($model->dokter->user->username ?? 'Dokter') ?></dd><dt class="col-sm-3">Poli / layanan</dt><dd class="col-sm-9"><?= Html::encode($model->layanan->poli->nama_poli ?? 'Poli') ?> — <?= Html::encode($model->layanan->nama_layanan ?? '') ?></dd><dt class="col-sm-3">Tanggal</dt><dd class="col-sm-9"><?= Yii::$app->formatter->asDate($model->tanggal, 'php:d M Y') ?></dd><dt class="col-sm-3">Jam</dt><dd class="col-sm-9"><?= Html::encode(substr($model->jam_mulai, 0, 5)) ?>–<?= Html::encode(substr($model->jam_selesai, 0, 5)) ?></dd><dt class="col-sm-3">Kuota tersisa</dt><dd class="col-sm-9"><?= $model->getSisaKuota() ?> / <?= (int) $model->kuota ?></dd></dl><?= Html::a('Kembali', ['index2', 'tanggal' => $model->tanggal], ['class' => 'btn btn-outline-secondary']) ?></div>

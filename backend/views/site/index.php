@@ -111,7 +111,7 @@ $summary = $laporan['summary'];
                         </div>
                     </div>
                     <p class="text-body-secondary small mb-3">
-                        Rekapitulasi kunjungan berdasarkan rentang tanggal, performa per dokter/poli, layanan, dan ekspor CSV.
+                        Rekapitulasi kunjungan berdasarkan rentang hari, performa per dokter/poli, layanan, dan ekspor CSV.
                     </p>
                 </div>
                 <div>

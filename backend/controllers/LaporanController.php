@@ -31,7 +31,7 @@ class LaporanController extends Controller
                         'matchCallback' => static function (): bool {
                             /** @var User|null $identity */
                             $identity = Yii::$app->user->identity;
-                            return $identity !== null && $identity->peran === User::ROLE_ADMIN;
+                            return $identity !== null && $identity->role === User::ROLE_ADMIN;
                         },
                     ],
                 ],
@@ -94,7 +94,7 @@ class LaporanController extends Controller
     }
 
     /**
-     * Memvalidasi dan menentukan rentang tanggal laporan.
+     * Memvalidasi dan menentukan rentang hari laporan.
      *
      * @return array{0: string, 1: string}
      */

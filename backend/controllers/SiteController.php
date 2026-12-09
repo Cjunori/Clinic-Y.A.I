@@ -42,7 +42,7 @@ class SiteController extends Controller
                         'matchCallback' => static function (): bool {
                             /** @var User|null $identity */
                             $identity = Yii::$app->user->identity;
-                            return $identity !== null && $identity->peran === User::ROLE_ADMIN;
+                            return $identity !== null && $identity->role === User::ROLE_ADMIN;
                         },
                     ],
                 ],

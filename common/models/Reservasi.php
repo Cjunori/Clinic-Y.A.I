@@ -13,7 +13,7 @@ use yii\db\ActiveRecord;
  * @property int $id
  * @property string $kode_booking
  * @property int $pasien_id
- * @property int $dokter_id
+ * @property int $id_dokter
  * @property int $jadwal_id
  * @property string $layanan
  * @property string $tanggal
@@ -43,8 +43,8 @@ class Reservasi extends ActiveRecord
     public function rules(): array
     {
         return [
-            [['kode_booking', 'pasien_id', 'dokter_id', 'jadwal_id', 'layanan', 'tanggal', 'jam_slot', 'keluhan'], 'required'],
-            [['pasien_id', 'dokter_id', 'jadwal_id'], 'integer'],
+            [['kode_booking', 'pasien_id', 'id_dokter', 'jadwal_id', 'layanan', 'tanggal', 'jam_slot', 'keluhan'], 'required'],
+            [['pasien_id', 'id_dokter', 'jadwal_id'], 'integer'],
             [['tanggal'], 'date', 'format' => 'php:Y-m-d'],
             [['keluhan'], 'string'],
             [['kode_booking', 'jam_slot'], 'string', 'max' => 32],
@@ -63,7 +63,7 @@ class Reservasi extends ActiveRecord
             'id' => 'ID',
             'kode_booking' => 'Kode Booking',
             'pasien_id' => 'Pasien',
-            'dokter_id' => 'Dokter',
+            'id_dokter' => 'Dokter',
             'jadwal_id' => 'Jadwal',
             'layanan' => 'Layanan',
             'tanggal' => 'Tanggal',
@@ -88,7 +88,7 @@ class Reservasi extends ActiveRecord
      */
     public function getDokter(): ActiveQuery
     {
-        return $this->hasOne(Dokter::class, ['id' => 'dokter_id']);
+        return $this->hasOne(Dokter::class, ['id' => 'id_dokter']);
     }
 
     /**

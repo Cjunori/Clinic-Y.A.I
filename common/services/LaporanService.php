@@ -6,21 +6,11 @@ namespace common\services;
 
 use Yii;
 
-/**
- * Layanan rekapitulasi laporan kunjungan pasien per periode.
- */
+/** Rekap reservasi berdasarkan tanggal jadwal praktik pada database klinik. */
 class LaporanService
 {
     /**
-     * Mengambil ringkasan kunjungan, rekap per dokter/poli, dan rekap per layanan.
-     *
-     * @return array{
-     *     start: string,
-     *     end: string,
-     *     summary: array<string, int>,
-     *     byDoctor: array<int, array<string, mixed>>,
-     *     byService: array<int, array<string, mixed>>
-     * }
+     * @return array{start:string,end:string,summary:array<string,int>,byDoctor:array<int,array<string,mixed>>,byService:array<int,array<string,mixed>>}
      */
     public function getLaporanKunjungan(string $start, string $end): array
     {
@@ -28,13 +18,14 @@ class LaporanService
 
         $summaryRow = $db->createCommand(
             "SELECT
-                COUNT(*) AS total,
-                SUM(CASE WHEN status = 'Selesai' THEN 1 ELSE 0 END) AS selesai,
-                SUM(CASE WHEN status IN ('Menunggu', 'Diperiksa') THEN 1 ELSE 0 END) AS aktif,
-                SUM(CASE WHEN status = 'Terjadwal' THEN 1 ELSE 0 END) AS terjadwal,
-                SUM(CASE WHEN status = 'Dibatalkan' THEN 1 ELSE 0 END) AS dibatalkan
-             FROM {{%reservasi}}
-             WHERE tanggal BETWEEN :start AND :end",
+                COUNT(r.id_reservasi) AS total,
+                COALESCE(SUM(CASE WHEN r.status = 'selesai' THEN 1 ELSE 0 END), 0) AS selesai,
+                COALESCE(SUM(CASE WHEN r.status IN ('menunggu', 'pemeriksaan') THEN 1 ELSE 0 END), 0) AS aktif,
+                COALESCE(SUM(CASE WHEN r.status = 'terjadwal' THEN 1 ELSE 0 END), 0) AS terjadwal,
+                COALESCE(SUM(CASE WHEN r.status = 'batal' THEN 1 ELSE 0 END), 0) AS dibatalkan
+             FROM {{%reservasi}} r
+             INNER JOIN {{%jadwal_dokter}} jd ON jd.id_jadwal = r.id_jadwal
+             WHERE jd.tanggal BETWEEN :start AND :end",
             [':start' => $start, ':end' => $end]
         )->queryOne();
 
@@ -48,27 +39,34 @@ class LaporanService
 
         $byDoctor = $db->createCommand(
             "SELECT
-                u.nama AS nama_dokter,
-                d.poli,
+                COALESCE(u.username, CONCAT('Dokter #', d.id_dokter)) AS nama_dokter,
+                p.nama_poli AS poli,
                 d.spesialisasi,
-                COUNT(r.id) AS jumlah_kunjungan,
-                SUM(CASE WHEN r.status = 'Selesai' THEN 1 ELSE 0 END) AS selesai
-             FROM {{%dokter}} d
-             INNER JOIN {{%user}} u ON u.id = d.user_id
-             LEFT JOIN {{%reservasi}} r ON r.dokter_id = d.id AND r.tanggal BETWEEN :start AND :end
-             GROUP BY d.id, u.nama, d.poli, d.spesialisasi
-             ORDER BY jumlah_kunjungan DESC, u.nama ASC",
+                COUNT(r.id_reservasi) AS jumlah_kunjungan,
+                COALESCE(SUM(CASE WHEN r.status = 'selesai' THEN 1 ELSE 0 END), 0) AS selesai
+             FROM {{%reservasi}} r
+             INNER JOIN {{%jadwal_dokter}} jd ON jd.id_jadwal = r.id_jadwal
+             INNER JOIN {{%dokter}} d ON d.id_dokter = jd.id_dokter
+             LEFT JOIN {{%user}} u ON u.id = d.id_user
+             INNER JOIN {{%layanan}} l ON l.id_layanan = jd.id_layanan
+             INNER JOIN {{%poli}} p ON p.id_poli = l.id_poli
+             WHERE jd.tanggal BETWEEN :start AND :end
+             GROUP BY d.id_dokter, u.username, p.id_poli, p.nama_poli, d.spesialisasi
+             ORDER BY jumlah_kunjungan DESC, nama_dokter ASC",
             [':start' => $start, ':end' => $end]
         )->queryAll();
 
         $byService = $db->createCommand(
             "SELECT
-                layanan,
-                COUNT(*) AS jumlah
-             FROM {{%reservasi}}
-             WHERE tanggal BETWEEN :start AND :end AND status != 'Dibatalkan'
-             GROUP BY layanan
-             ORDER BY jumlah DESC",
+                l.nama_layanan AS layanan,
+                COUNT(r.id_reservasi) AS jumlah
+             FROM {{%reservasi}} r
+             INNER JOIN {{%jadwal_dokter}} jd ON jd.id_jadwal = r.id_jadwal
+             INNER JOIN {{%layanan}} l ON l.id_layanan = jd.id_layanan
+             WHERE jd.tanggal BETWEEN :start AND :end
+               AND r.status <> 'batal'
+             GROUP BY l.id_layanan, l.nama_layanan
+             ORDER BY jumlah DESC, l.nama_layanan ASC",
             [':start' => $start, ':end' => $end]
         )->queryAll();
 

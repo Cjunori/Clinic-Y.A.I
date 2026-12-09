@@ -7,122 +7,73 @@ namespace common\models;
 use yii\db\ActiveQuery;
 use yii\db\ActiveRecord;
 
-/**
- * This is the model class for table "jadwal_dokter".
- *
- * @property int $id
- * @property int $dokter_id
- * @property int $hari
- * @property string $jam_slot
- * @property int $kuota
- * @property int $aktif
- *
- * @property Dokter $dokter
- * @property Reservasi[] $reservasis
- */
+/** ActiveRecord untuk jadwal dokter sesuai skema MySQL klinik. */
 class JadwalDokter extends ActiveRecord
 {
-    public const HARI_LIST = [
-        0 => 'Minggu',
-        1 => 'Senin',
-        2 => 'Selasa',
-        3 => 'Rabu',
-        4 => 'Kamis',
-        5 => 'Jumat',
-        6 => 'Sabtu',
-    ];
-
-    /**
-     * {@inheritdoc}
-     */
     public static function tableName(): string
     {
         return '{{%jadwal_dokter}}';
     }
 
-    /**
-     * {@inheritdoc}
-     */
     public function rules(): array
     {
         return [
-            [['dokter_id', 'hari', 'jam_slot', 'kuota'], 'required', 'message' => '{attribute} wajib diisi.'],
-            [['dokter_id', 'hari', 'kuota', 'aktif'], 'integer'],
-            [['hari'], 'integer', 'min' => 0, 'max' => 6],
-            [['kuota'], 'integer', 'min' => 1, 'max' => 30],
-            [['aktif'], 'default', 'value' => 1],
-            [['aktif'], 'in', 'range' => [0, 1]],
-            [['jam_slot'], 'string', 'max' => 32],
-            [['jam_slot'], 'trim'],
-            [['dokter_id'], 'exist', 'skipOnError' => true, 'targetClass' => Dokter::class, 'targetAttribute' => ['dokter_id' => 'id']],
+            [['id_dokter', 'id_layanan', 'tanggal', 'jam_mulai', 'jam_selesai', 'kuota'], 'required'],
+            [['id_dokter', 'id_layanan', 'kuota', 'aktif'], 'integer'],
+            ['kuota', 'integer', 'min' => 1, 'max' => 999],
+            ['tanggal', 'date', 'format' => 'php:Y-m-d'],
+            [['jam_mulai', 'jam_selesai'], 'match', 'pattern' => '/^([01]\d|2[0-3]):[0-5]\d(:[0-5]\d)?$/'],
+            ['jam_selesai', 'validateJamSelesai'],
+            ['aktif', 'default', 'value' => 1],
+            ['aktif', 'in', 'range' => [0, 1]],
         ];
     }
 
-    /**
-     * {@inheritdoc}
-     */
     public function attributeLabels(): array
     {
         return [
-            'id' => 'ID',
-            'dokter_id' => 'Dokter',
-            'hari' => 'Hari Praktik',
-            'jam_slot' => 'Slot Jam (WIB)',
-            'kuota' => 'Kuota Pasien',
-            'aktif' => 'Status Aktif',
+            'id_dokter' => 'Dokter',
+            'id_layanan' => 'Poli / layanan',
+            'tanggal' => 'Tanggal praktik',
+            'jam_mulai' => 'Jam mulai',
+            'jam_selesai' => 'Jam selesai',
+            'kuota' => 'Kuota pasien',
+            'aktif' => 'Status aktif',
         ];
     }
 
-    /**
-     * Daftar nama hari dalam bahasa Indonesia (0 = Minggu .. 6 = Sabtu).
-     *
-     * @return array<int, string>
-     */
-    public static function hariList(): array
+    public function validateJamSelesai(string $attribute): void
     {
-        return self::HARI_LIST;
+        if (!$this->hasErrors('jam_mulai') && !$this->hasErrors($attribute)
+            && strtotime((string) $this->jam_selesai) <= strtotime((string) $this->jam_mulai)) {
+            $this->addError($attribute, 'Jam selesai harus setelah jam mulai.');
+        }
     }
 
-    /**
-     * Mengembalikan nama hari praktik berdasarkan kode angka.
-     */
-    public function getNamaHari(): string
+    public function getDokter(): ActiveQuery
     {
-        return self::HARI_LIST[(int) $this->hari] ?? '-';
+        return $this->hasOne(Dokter::class, ['id_dokter' => 'id_dokter']);
     }
 
-    /**
-     * Menghitung jumlah reservasi aktif pada tanggal tertentu untuk slot ini.
-     */
-    public function getTerisi(string $tanggal): int
+    public function getLayanan(): ActiveQuery
     {
-        return (int) Reservasi::find()
-            ->where(['jadwal_id' => $this->id, 'tanggal' => $tanggal])
-            ->andWhere(['!=', 'status', 'Dibatalkan'])
+        return $this->hasOne(Layanan::class, ['id_layanan' => 'id_layanan']);
+    }
+
+    public function getReservasis(): ActiveQuery
+    {
+        return $this->hasMany(Reservasi::class, ['id_jadwal' => 'id_jadwal']);
+    }
+
+    public function getTerisi(): int
+    {
+        return (int) $this->getReservasis()
+            ->andWhere(['not in', 'status', ['batal', 'tidak_hadir']])
             ->count();
     }
 
-    /**
-     * Menghitung sisa kuota yang tersedia pada tanggal tertentu.
-     */
-    public function getSisaKuota(string $tanggal): int
+    public function getSisaKuota(): int
     {
-        return max(0, (int) $this->kuota - $this->getTerisi($tanggal));
-    }
-
-    /**
-     * Gets query for [[Dokter]].
-     */
-    public function getDokter(): ActiveQuery
-    {
-        return $this->hasOne(Dokter::class, ['id' => 'dokter_id']);
-    }
-
-    /**
-     * Gets query for [[Reservasis]].
-     */
-    public function getReservasis(): ActiveQuery
-    {
-        return $this->hasMany(Reservasi::class, ['jadwal_id' => 'id']);
+        return max(0, (int) $this->kuota - $this->getTerisi());
     }
 }
