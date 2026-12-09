@@ -1,6 +1,6 @@
 <?php
 
-namespace backend\models;
+namespace common\models;
 
 use Yii;
 
@@ -22,7 +22,7 @@ use Yii;
  * @property string $dibuat_pada
  * @property string $diubah_pada
  *
- * @property Pengguna $dibuatOleh
+ * @property User $dibuatOleh
  * @property JadwalDokter $jadwal
  * @property Pasien $nik0
  * @property RekamMedis[] $rekamMedis
@@ -68,7 +68,7 @@ class Reservasi extends \yii\db\ActiveRecord
             ['status', 'in', 'range' => array_keys(self::optsStatus())],
             [['id_jadwal'], 'exist', 'skipOnError' => true, 'targetClass' => JadwalDokter::class, 'targetAttribute' => ['id_jadwal' => 'id_jadwal']],
             [['nik'], 'exist', 'skipOnError' => true, 'targetClass' => Pasien::class, 'targetAttribute' => ['nik' => 'nik']],
-            [['dibuat_oleh'], 'exist', 'skipOnError' => true, 'targetClass' => Pengguna::class, 'targetAttribute' => ['dibuat_oleh' => 'id_pengguna']],
+            [['dibuat_oleh'], 'exist', 'skipOnError' => true, 'targetClass' => User::class, 'targetAttribute' => ['dibuat_oleh' => 'id']],
         ];
     }
 
@@ -102,7 +102,7 @@ class Reservasi extends \yii\db\ActiveRecord
      */
     public function getDibuatOleh()
     {
-        return $this->hasOne(Pengguna::class, ['id_pengguna' => 'dibuat_oleh']);
+        return $this->hasOne(User::class, ['id' => 'dibuat_oleh']);
     }
 
     /**

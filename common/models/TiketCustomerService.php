@@ -1,6 +1,6 @@
 <?php
 
-namespace backend\models;
+namespace common\models;
 
 use Yii;
 
@@ -18,7 +18,7 @@ use Yii;
  * @property string $diubah_pada
  * @property string|null $waktu_selesai
  *
- * @property Pengguna $ditanganiOleh
+ * @property User $ditanganiOleh
  * @property Pasien $nik0
  * @property PesanCustomerService[] $pesanCustomerServices
  */
@@ -57,7 +57,7 @@ class TiketCustomerService extends \yii\db\ActiveRecord
             [['subjek'], 'string', 'max' => 180],
             ['status', 'in', 'range' => array_keys(self::optsStatus())],
             [['nik'], 'exist', 'skipOnError' => true, 'targetClass' => Pasien::class, 'targetAttribute' => ['nik' => 'nik']],
-            [['ditangani_oleh'], 'exist', 'skipOnError' => true, 'targetClass' => Pengguna::class, 'targetAttribute' => ['ditangani_oleh' => 'id_pengguna']],
+            [['ditangani_oleh'], 'exist', 'skipOnError' => true, 'targetClass' => User::class, 'targetAttribute' => ['ditangani_oleh' => 'id']],
         ];
     }
 
@@ -87,7 +87,7 @@ class TiketCustomerService extends \yii\db\ActiveRecord
      */
     public function getDitanganiOleh()
     {
-        return $this->hasOne(Pengguna::class, ['id_pengguna' => 'ditangani_oleh']);
+        return $this->hasOne(User::class, ['id' => 'ditangani_oleh']);
     }
 
     /**
