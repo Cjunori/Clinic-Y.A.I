@@ -3,7 +3,7 @@
 use yii\helpers\Html;
 
 /** @var yii\web\View $this */
-/** @var backend\models\JadwalDokter $model */
+/** @var common\models\JadwalDokter $model */
 
 $this->title = 'Update Jadwal Dokter: ' . $model->id_jadwal;
 $this->params['breadcrumbs'][] = ['label' => 'Jadwal Dokters', 'url' => ['index']];
