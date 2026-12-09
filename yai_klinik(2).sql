@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Generation Time: Dec 09, 2026 at 02:47 PM
+-- Generation Time: Dec 09, 2026 at 03:20 PM
 -- Server version: 10.4.32-MariaDB
 -- PHP Version: 8.2.12
 
@@ -70,6 +70,13 @@ CREATE TABLE `jadwal_dokter` (
 -- (See below for the actual view)
 --
 CREATE TABLE `laporan_kunjungan_harian` (
+`tanggal` date
+,`id_poli` int(8)
+,`nama_poli` varchar(100)
+,`id_dokter` int(8)
+,`nama_dokter` varchar(255)
+,`total_reservasi` bigint(21)
+,`total_selesai` decimal(22,0)
 );
 
 -- --------------------------------------------------------
@@ -274,7 +281,7 @@ INSERT INTO `user` (`id`, `username`, `auth_key`, `password_hash`, `password_res
 --
 DROP TABLE IF EXISTS `laporan_kunjungan_harian`;
 
-CREATE ALGORITHM=UNDEFINED DEFINER=`root`@`localhost` SQL SECURITY DEFINER VIEW `laporan_kunjungan_harian`  AS SELECT `jd`.`tanggal` AS `tanggal`, `p`.`id_poli` AS `id_poli`, `p`.`nama_poli` AS `nama_poli`, `d`.`id_dokter` AS `id_dokter`, `pg`.`nama` AS `nama_dokter`, count(`r`.`id_reservasi`) AS `total_reservasi`, coalesce(sum(case when `r`.`status` = 'selesai' then 1 else 0 end),0) AS `total_selesai` FROM (((((`jadwal_dokter` `jd` join `dokter` `d` on(`d`.`id_dokter` = `jd`.`id_dokter`)) join `pengguna` `pg` on(`pg`.`id_pengguna` = `d`.`id_pengguna`)) join `layanan` `l` on(`l`.`id_layanan` = `jd`.`id_layanan`)) join `poli` `p` on(`p`.`id_poli` = `l`.`id_poli`)) left join `reservasi` `r` on(`r`.`id_jadwal` = `jd`.`id_jadwal`)) GROUP BY `jd`.`tanggal`, `p`.`id_poli`, `p`.`nama_poli`, `d`.`id_dokter`, `pg`.`nama` ;
+CREATE ALGORITHM=UNDEFINED DEFINER=`root`@`localhost` SQL SECURITY DEFINER VIEW `laporan_kunjungan_harian`  AS SELECT `jd`.`tanggal` AS `tanggal`, `p`.`id_poli` AS `id_poli`, `p`.`nama_poli` AS `nama_poli`, `d`.`id_dokter` AS `id_dokter`, `pg`.`username` AS `nama_dokter`, count(`r`.`id_reservasi`) AS `total_reservasi`, coalesce(sum(case when `r`.`status` = 'selesai' then 1 else 0 end),0) AS `total_selesai` FROM (((((`jadwal_dokter` `jd` join `dokter` `d` on(`d`.`id_dokter` = `jd`.`id_dokter`)) join `user` `pg` on(`pg`.`id` = `d`.`id_user`)) join `layanan` `l` on(`l`.`id_layanan` = `jd`.`id_layanan`)) join `poli` `p` on(`p`.`id_poli` = `l`.`id_poli`)) left join `reservasi` `r` on(`r`.`id_jadwal` = `jd`.`id_jadwal`)) GROUP BY `jd`.`tanggal`, `p`.`id_poli`, `p`.`nama_poli`, `d`.`id_dokter`, `pg`.`username` ;
 
 --
 -- Indexes for dumped tables
@@ -284,7 +291,8 @@ CREATE ALGORITHM=UNDEFINED DEFINER=`root`@`localhost` SQL SECURITY DEFINER VIEW 
 -- Indexes for table `admin_klinik`
 --
 ALTER TABLE `admin_klinik`
-  ADD PRIMARY KEY (`id_admin`);
+  ADD PRIMARY KEY (`id_admin`),
+  ADD KEY `fk_admin` (`id_user`);
 
 --
 -- Indexes for table `dokter`
@@ -326,13 +334,15 @@ ALTER TABLE `pasien`
 --
 ALTER TABLE `pesan_customer_service`
   ADD PRIMARY KEY (`id_pesan`),
+  ADD KEY `fk_pesan_pengguna` (`id_pengguna`),
   ADD KEY `fk_pesan_tiket` (`id_tiket`);
 
 --
 -- Indexes for table `petugas_pendaftaran`
 --
 ALTER TABLE `petugas_pendaftaran`
-  ADD PRIMARY KEY (`id_petugas`);
+  ADD PRIMARY KEY (`id_petugas`),
+  ADD KEY `fk_petugas_user` (`id_user`);
 
 --
 -- Indexes for table `poli`
@@ -353,8 +363,8 @@ ALTER TABLE `rekam_medis`
 --
 ALTER TABLE `reservasi`
   ADD PRIMARY KEY (`id_reservasi`),
-  ADD KEY `fk_reservasi_pasien` (`nik`),
   ADD KEY `fk_reservasi_jadwal` (`id_jadwal`),
+  ADD KEY `fk_reservasi_pasien` (`nik`),
   ADD KEY `fk_reservasi_pembuat` (`dibuat_oleh`);
 
 --
@@ -449,6 +459,12 @@ ALTER TABLE `user`
 --
 
 --
+-- Constraints for table `admin_klinik`
+--
+ALTER TABLE `admin_klinik`
+  ADD CONSTRAINT `fk_admin` FOREIGN KEY (`id_user`) REFERENCES `user` (`id`);
+
+--
 -- Constraints for table `dokter`
 --
 ALTER TABLE `dokter`
@@ -477,8 +493,14 @@ ALTER TABLE `pasien`
 -- Constraints for table `pesan_customer_service`
 --
 ALTER TABLE `pesan_customer_service`
-  ADD CONSTRAINT `fk_pesan_pengguna` FOREIGN KEY (`id_pengguna`) REFERENCES `pengguna` (`id_pengguna`) ON UPDATE CASCADE,
+  ADD CONSTRAINT `fk_pesan_pengguna` FOREIGN KEY (`id_pengguna`) REFERENCES `user` (`id`) ON UPDATE CASCADE,
   ADD CONSTRAINT `fk_pesan_tiket` FOREIGN KEY (`id_tiket`) REFERENCES `tiket_customer_service` (`id_tiket`) ON DELETE CASCADE ON UPDATE CASCADE;
+
+--
+-- Constraints for table `petugas_pendaftaran`
+--
+ALTER TABLE `petugas_pendaftaran`
+  ADD CONSTRAINT `fk_petugas_user` FOREIGN KEY (`id_user`) REFERENCES `user` (`id`) ON UPDATE CASCADE;
 
 --
 -- Constraints for table `rekam_medis`
@@ -493,14 +515,14 @@ ALTER TABLE `rekam_medis`
 ALTER TABLE `reservasi`
   ADD CONSTRAINT `fk_reservasi_jadwal` FOREIGN KEY (`id_jadwal`) REFERENCES `jadwal_dokter` (`id_jadwal`),
   ADD CONSTRAINT `fk_reservasi_pasien` FOREIGN KEY (`nik`) REFERENCES `pasien` (`nik`),
-  ADD CONSTRAINT `fk_reservasi_pembuat` FOREIGN KEY (`dibuat_oleh`) REFERENCES `pengguna` (`id_pengguna`);
+  ADD CONSTRAINT `fk_reservasi_pembuat` FOREIGN KEY (`dibuat_oleh`) REFERENCES `user` (`id`);
 
 --
 -- Constraints for table `tiket_customer_service`
 --
 ALTER TABLE `tiket_customer_service`
   ADD CONSTRAINT `fk_tiket_pasien` FOREIGN KEY (`nik`) REFERENCES `pasien` (`nik`) ON UPDATE CASCADE,
-  ADD CONSTRAINT `fk_tiket_petugas` FOREIGN KEY (`ditangani_oleh`) REFERENCES `pengguna` (`id_pengguna`);
+  ADD CONSTRAINT `fk_tiket_petugas` FOREIGN KEY (`ditangani_oleh`) REFERENCES `user` (`id`);
 COMMIT;
 
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
