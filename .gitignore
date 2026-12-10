@@ -42,7 +42,6 @@ phpunit.phar
 
 # vagrant runtime
 /.vagrant
-/runtime
 
 # ignore generated files
 
