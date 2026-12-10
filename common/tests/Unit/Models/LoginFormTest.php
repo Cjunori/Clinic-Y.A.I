@@ -6,7 +6,7 @@ namespace common\tests\Unit\Models;
 
 use Codeception\Test\Unit;
 use common\fixtures\UserFixture;
-use common\models\LoginForm;
+use common\adminKlinikModels\LoginForm;
 use common\tests\Support\UnitTester;
 use Yii;
 

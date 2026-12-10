@@ -2,7 +2,7 @@
 include:
     - common
     - frontend
-    - backend
+    - adminKlinik
 paths:
     output: console/runtime/output
 settings:

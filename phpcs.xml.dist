@@ -6,10 +6,10 @@
     <arg name="basepath" value="."/>
 
     <!-- directories to check -->
-    <file>backend/assets</file>
-    <file>backend/controllers</file>
-    <file>backend/models</file>
-    <file>backend/views</file>
+    <file>adminKlinik/assets</file>
+    <file>adminKlinik/controllers</file>
+    <file>adminKlinik/models</file>
+    <file>adminKlinik/views</file>
     <file>common/fixtures</file>
     <file>common/mail</file>
     <file>common/models</file>

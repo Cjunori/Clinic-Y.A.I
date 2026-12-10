@@ -2,12 +2,12 @@ parameters:
     level: 5
 
     paths:
-        - backend/assets
-        - backend/controllers
-        - backend/models
-        - backend/views
-        - backend/tests/Functional
-        - backend/tests/Unit
+        - adminKlinik/assets
+        - adminKlinik/controllers
+        - adminKlinik/models
+        - adminKlinik/views
+        - adminKlinik/tests/Functional
+        - adminKlinik/tests/Unit
         - common/mail
         - common/models
         - common/widgets
@@ -23,7 +23,7 @@ parameters:
         - frontend/tests/Unit
 
     scanDirectories:
-        - backend/tests/Support
+        - adminKlinik/tests/Support
         - common/tests/Support
         - frontend/tests/Support
 

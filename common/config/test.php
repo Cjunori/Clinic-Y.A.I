@@ -8,7 +8,7 @@ return [
     'components' => [
         'user' => [
             'class' => \yii\web\User::class,
-            'identityClass' => \common\models\User::class,
+            'identityClass' => \common\adminKlinikModels\User::class,
         ],
     ],
 ];
