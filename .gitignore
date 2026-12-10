@@ -49,3 +49,5 @@ phpunit.phar
 /frontend/web/robots.txt
 /backend/web/index-test.php
 /backend/web/robots.txt
+
+/runtime/
