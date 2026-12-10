@@ -52,3 +52,11 @@ phpunit.phar
 
 /pasien/runtime
 /adminKlinik/runtime
+
+/frontend/web/index-test.php
+/frontend/web/robots.txt
+/backend/web/index-test.php
+/backend/web/robots.txt
+
+/frontend/runtime
+/backend/runtime

@@ -28,7 +28,7 @@ $items = [
                 'active' => $controllerId === 'layanan' && $actionId === 'vaksin',
             ],
             [
-                'label' => 'Medcheck',
+                'label' => 'Medical Check-Up',
                 'url' => ['/layanan/medcheck'],
                 'active' => $controllerId === 'layanan' && $actionId === 'medcheck',
             ],
