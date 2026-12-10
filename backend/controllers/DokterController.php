@@ -1,87 +1,123 @@
 <?php
 
+declare(strict_types=1);
+
 namespace backend\controllers;
 
 use common\models\Dokter;
-use yii\data\ActiveDataProvider;
+use common\models\User;
+use Yii;
+use yii\filters\AccessControl;
+use yii\filters\VerbFilter;
 use yii\web\Controller;
 use yii\web\NotFoundHttpException;
-use yii\filters\VerbFilter;
+use yii\web\Response;
 
 /**
- * DokterController implements the CRUD actions for Dokter model.
+ * DokterController mengelola data dokter klinik oleh Admin Klinik.
  */
 class DokterController extends Controller
 {
     /**
-     * @inheritDoc
+     * {@inheritdoc}
      */
-    public function behaviors()
+    public function behaviors(): array
     {
-        return array_merge(
-            parent::behaviors(),
-            [
-                'verbs' => [
-                    'class' => VerbFilter::className(),
-                    'actions' => [
-                        'delete' => ['POST'],
+        return [
+            'access' => [
+                'class' => AccessControl::class,
+                'rules' => [
+                    [
+                        'allow' => true,
+                        'roles' => ['@'],
+                        'matchCallback' => static function (): bool {
+                            /** @var User|null $identity */
+                            $identity = Yii::$app->user->identity;
+                            return $identity !== null && $identity->role === User::ROLE_ADMIN;
+                        },
                     ],
                 ],
-            ]
-        );
+            ],
+            'verbs' => [
+                'class' => VerbFilter::class,
+                'actions' => [
+                    'delete' => ['POST'],
+                ],
+            ],
+        ];
     }
 
     /**
-     * Lists all Dokter models.
-     *
-     * @return string
+     * Mengarahkan rute default ke halaman daftar dokter.
      */
-    public function actionIndex()
+    public function actionIndex(): Response
     {
-        $dataProvider = new ActiveDataProvider([
-            'query' => Dokter::find(),
-            /*
-            'pagination' => [
-                'pageSize' => 50
-            ],
-            'sort' => [
-                'defaultOrder' => [
-                    'id_dokter' => SORT_DESC,
-                ]
-            ],
-            */
-        ]);
+        return $this->redirect(['index2']);
+    }
 
-        return $this->render('index', [
-            'dataProvider' => $dataProvider,
+    /**
+     * Menampilkan daftar dokter klinik.
+     */
+    public function actionIndex2(): string
+    {
+        $data = Dokter::find()
+            ->with('user')
+            ->orderBy(['id_dokter' => SORT_DESC])
+            ->all();
+
+        return $this->render('index2', [
+            'data' => $data,
         ]);
     }
 
     /**
-     * Displays a single Dokter model.
-     * @param int $id_dokter Id Dokter
-     * @return string
-     * @throws NotFoundHttpException if the model cannot be found
+     * Menampilkan detail satu dokter.
      */
-    public function actionView($id_dokter)
+    public function actionView(int $id): string
     {
         return $this->render('view', [
-            'model' => $this->findModel($id_dokter),
+            'model' => $this->findModel($id),
         ]);
     }
 
     /**
-     * Creates a new Dokter model.
-     * If creation is successful, the browser will be redirected to the 'view' page.
-     * @return string|\yii\web\Response
+     * Menambahkan data dokter baru dengan ID manual dan otomatis membuat akun user dari nama dokter.
      */
-    public function actionCreate()
+    public function actionCreate(): string|Response
     {
         $model = new Dokter();
 
-        if ($this->request->isPost) {
-            if ($model->load($this->request->post()) && $model->save()) {
-                return $this->redirect(['view', 'id_dokter' => $model->id_dokter]);
+        if ($this->request->isPost && $model->load($this->request->post()) && $model->validate()) {
+            $transaction = Yii::$app->db->beginTransaction();
+            try {
+                $slug = strtolower((string) preg_replace('/[^a-z0-9]+/i', '.', $model->nama));
+                $slug = trim($slug, '.') ?: 'dokter';
+
+                $user = new User();
+                $user->username = $model->nama;
+                $user->email = $slug . '.' . time() . '@yaiklinik.id';
+                $user->role = User::ROLE_DOKTER;
+                $user->status = 10;
+                $user->auth_key = Yii::$app->security->generateRandomString();
+                $user->setPassword('dokter123');
+                $user->created_at = time();
+                $user->updated_at = time();
+
+                if (!$user->save()) {
+                    throw new \RuntimeException('Gagal membuat akun user dokter.');
+                }
+
+                $model->id_user = $user->id;
+                if (!$model->save(false)) {
+                    throw new \RuntimeException('Gagal menyimpan data dokter.');
+                }
+
+                $transaction->commit();
+                Yii::$app->session->setFlash('success', 'Data dokter berhasil ditambahkan.');
+                return $this->redirect(['view', 'id' => $model->id_dokter]);
+            } catch (\Throwable $e) {
+                $transaction->rollBack();
+                Yii::$app->session->setFlash('error', $e->getMessage());
             }
         } else {
             $model->loadDefaultValues();
@@ -93,18 +129,35 @@ class DokterController extends Controller
     }
 
     /**
-     * Updates an existing Dokter model.
-     * If update is successful, the browser will be redirected to the 'view' page.
-     * @param int $id_dokter Id Dokter
-     * @return string|\yii\web\Response
-     * @throws NotFoundHttpException if the model cannot be found
+     * Memperbarui data dokter.
      */
-    public function actionUpdate($id_dokter)
+    public function actionUpdate(int $id): string|Response
     {
-        $model = $this->findModel($id_dokter);
+        $model = $this->findModel($id);
+        $model->nama = $model->user->username ?? '';
 
-        if ($this->request->isPost && $model->load($this->request->post()) && $model->save()) {
-            return $this->redirect(['view', 'id_dokter' => $model->id_dokter]);
+        if ($this->request->isPost && $model->load($this->request->post()) && $model->validate()) {
+            $transaction = Yii::$app->db->beginTransaction();
+            try {
+                if ($model->user !== null) {
+                    $model->user->username = $model->nama;
+                    $model->user->updated_at = time();
+                    if (!$model->user->save(false, ['username', 'updated_at'])) {
+                        throw new \RuntimeException('Gagal memperbarui nama dokter.');
+                    }
+                }
+
+                if (!$model->save(false)) {
+                    throw new \RuntimeException('Gagal memperbarui data dokter.');
+                }
+
+                $transaction->commit();
+                Yii::$app->session->setFlash('success', 'Data dokter berhasil diperbarui.');
+                return $this->redirect(['view', 'id' => $model->id_dokter]);
+            } catch (\Throwable $e) {
+                $transaction->rollBack();
+                Yii::$app->session->setFlash('error', $e->getMessage());
+            }
         }
 
         return $this->render('update', [
@@ -113,32 +166,31 @@ class DokterController extends Controller
     }
 
     /**
-     * Deletes an existing Dokter model.
-     * If deletion is successful, the browser will be redirected to the 'index' page.
-     * @param int $id_dokter Id Dokter
-     * @return \yii\web\Response
-     * @throws NotFoundHttpException if the model cannot be found
+     * Menghapus data dokter.
      */
-    public function actionDelete($id_dokter)
+    public function actionDelete(int $id): Response
     {
-        $this->findModel($id_dokter)->delete();
+        try {
+            $this->findModel($id)->delete();
+            Yii::$app->session->setFlash('success', 'Data dokter berhasil dihapus.');
+        } catch (\yii\db\IntegrityException $e) {
+            Yii::$app->session->setFlash('error', 'Data dokter tidak dapat dihapus karena masih memiliki jadwal praktik terkait.');
+        }
 
-        return $this->redirect(['index']);
+        return $this->redirect(['index2']);
     }
 
     /**
-     * Finds the Dokter model based on its primary key value.
-     * If the model is not found, a 404 HTTP exception will be thrown.
-     * @param int $id_dokter Id Dokter
-     * @return Dokter the loaded model
-     * @throws NotFoundHttpException if the model cannot be found
+     * Mencari model Dokter berdasarkan primary key `id_dokter`.
+     *
+     * @throws NotFoundHttpException jika data tidak ditemukan
      */
-    protected function findModel($id_dokter)
+    protected function findModel(int $id): Dokter
     {
-        if (($model = Dokter::findOne(['id_dokter' => $id_dokter])) !== null) {
+        if (($model = Dokter::findOne(['id_dokter' => $id])) !== null) {
             return $model;
         }
 
-        throw new NotFoundHttpException('The requested page does not exist.');
+        throw new NotFoundHttpException('Data dokter tidak ditemukan.');
     }
 }

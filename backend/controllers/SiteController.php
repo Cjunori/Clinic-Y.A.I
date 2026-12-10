@@ -4,7 +4,12 @@ declare(strict_types=1);
 
 namespace backend\controllers;
 
+use common\models\Dokter;
+use common\models\JadwalDokter;
 use common\models\LoginForm;
+use common\models\User;
+use common\models\TiketCs;
+use common\services\LaporanService;
 use Yii;
 use yii\filters\AccessControl;
 use yii\filters\VerbFilter;
@@ -13,7 +18,7 @@ use yii\web\ErrorAction;
 use yii\web\Response;
 
 /**
- * Site controller
+ * SiteController untuk Portal Admin Klinik Y.A.I KLINIK.
  */
 class SiteController extends Controller
 {
@@ -34,6 +39,11 @@ class SiteController extends Controller
                         'actions' => ['logout', 'index'],
                         'allow' => true,
                         'roles' => ['@'],
+                        'matchCallback' => static function (): bool {
+                            /** @var User|null $identity */
+                            $identity = Yii::$app->user->identity;
+                            return $identity !== null && $identity->role === User::ROLE_ADMIN;
+                        },
                     ],
                 ],
             ],
@@ -59,19 +69,37 @@ class SiteController extends Controller
     }
 
     /**
-     * Displays homepage.
-     *
-     * @return string
+     * Menampilkan Beranda Admin Klinik sesuai tugasnya
+     * (Jadwal Dokter, Laporan Kunjungan, dan Tiket Customer Service).
      */
     public function actionIndex(): string
     {
-        return $this->render('index');
+        $totalDokter = (int) Dokter::find()->count();
+        $totalJadwal = (int) JadwalDokter::find()->count();
+        $totalJadwalAktif = (int) JadwalDokter::find()->where(['aktif' => 1])->count();
+
+        $start = date('Y-m-d', strtotime('-14 days'));
+        $end = date('Y-m-d', strtotime('+7 days'));
+        $laporanService = new LaporanService();
+        $laporan = $laporanService->getLaporanKunjungan($start, $end);
+
+        $tiketBaru = (int) TiketCs::find()->where(['status' => TiketCs::STATUS_BARU])->count();
+        $tiketDiproses = (int) TiketCs::find()->where(['status' => TiketCs::STATUS_DIPROSES])->count();
+        $tiketTotal = (int) TiketCs::find()->count();
+
+        return $this->render('index', [
+            'totalDokter' => $totalDokter,
+            'totalJadwal' => $totalJadwal,
+            'totalJadwalAktif' => $totalJadwalAktif,
+            'laporan' => $laporan,
+            'tiketBaru' => $tiketBaru,
+            'tiketDiproses' => $tiketDiproses,
+            'tiketTotal' => $tiketTotal,
+        ]);
     }
 
     /**
-     * Login action.
-     *
-     * @return string|Response
+     * Login Admin Klinik.
      */
     public function actionLogin(): string|Response
     {
@@ -94,9 +122,7 @@ class SiteController extends Controller
     }
 
     /**
-     * Logout action.
-     *
-     * @return Response
+     * Logout Admin Klinik.
      */
     public function actionLogout(): Response
     {

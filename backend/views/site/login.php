@@ -9,7 +9,7 @@ declare(strict_types=1);
 use yii\bootstrap5\ActiveForm;
 use yii\bootstrap5\Html;
 
-$this->title = 'Sign in to your account';
+$this->title = 'Masuk Portal Admin Klinik';
 $htmlIcon = <<<HTML
 {label}<div class="input-group"><span class="input-group-text" aria-hidden="true">%s</span>{input}</div>{error}{hint}
 HTML;
@@ -20,23 +20,24 @@ $labelOptions = ['class' => 'form-label fw-semibold small'];
 
         <!-- Brand panel -->
         <div class="col-md-5 d-none d-md-flex login-brand-panel text-white">
-            <div class="d-flex flex-column justify-content-between p-4 p-lg-5 w-100">
-                <div>
+            <div class="d-flex flex-column justify-content-between p-4 p-lg-5 w-100 position-relative">
+                <div class="d-flex align-items-center gap-2">
                     <?= Html::img(
-                        Yii::getAlias('@web/images/yii3_full_white_for_dark.svg'),
+                        Yii::getAlias('@web/images/logo-yai-klinik.svg'),
                         [
-                            'alt' => 'Yii Framework',
-                            'class' => 'mb-4',
+                            'alt' => 'Y.A.I KLINIK',
+                            'class' => 'rounded-2',
                             'height' => 40,
                         ],
                     ) ?>
+                    <span class="fw-bold fs-5">Y.A.I KLINIK</span>
                 </div>
                 <div>
                     <h2 class="fw-bold mb-3 login-brand-title">
-                        Backend<br>Administration
+                        Portal<br>Admin Klinik
                     </h2>
                     <p class="opacity-75 mb-0 login-brand-text">
-                        Manage your Yii2 application with the advanced admin dashboard.
+                        Kelola jadwal praktik dokter, laporan kunjungan pasien, dan tiket layanan pelanggan Y.A.I KLINIK.
                     </p>
                 </div>
             </div>
@@ -46,44 +47,42 @@ $labelOptions = ['class' => 'form-label fw-semibold small'];
         <div class="col-md-7">
             <div class="p-4 p-lg-5">
                 <div class="text-center mb-4">
-                    <!-- Mobile-only logo -->
                     <div class="d-md-none mb-3">
                         <?= Html::img(
-                            Yii::getAlias('@web/images/yii3_full_black_for_light.svg'),
+                            Yii::getAlias('@web/images/logo-yai-klinik.svg'),
                             [
-                                'alt' => 'Yii Framework',
-                                'class' => 'login-mobile-logo',
+                                'alt' => 'Y.A.I KLINIK',
                                 'height' => 36,
                             ],
                         ) ?>
                     </div>
                     <h1 class="h3 fw-bold mb-1"><?= Html::encode($this->title) ?></h1>
-                    <p class="text-body-secondary small">Enter your credentials to access the admin panel</p>
+                    <p class="text-body-secondary small">Masukkan akun Admin Klinik Anda untuk melanjutkan</p>
                 </div>
 
                 <?php $form = ActiveForm::begin(['id' => 'login-form']); ?>
 
                 <div class="mb-3">
-                    <?= $form->field($model, 'username', [
+                    <?= $form->field($model, 'email', [
                         'options' => ['class' => 'mb-0'],
-                        'template' => sprintf($htmlIcon, '&#128100;'),
+                        'template' => sprintf($htmlIcon, '<i class="fa-regular fa-envelope"></i>'),
                         'inputOptions' => [
                             'class' => 'form-control',
-                            'placeholder' => 'username',
+                            'placeholder' => 'admin@yaiklinik.id',
                             'autofocus' => true,
                         ],
-                    ])->textInput()->label('Your Username', $labelOptions) ?>
+                    ])->input('email')->label('Alamat Email Admin', $labelOptions) ?>
                 </div>
 
                 <div class="mb-3">
                     <?= $form->field($model, 'password', [
                         'options' => ['class' => 'mb-0'],
-                        'template' => sprintf($htmlIcon, '&#128274;'),
+                        'template' => sprintf($htmlIcon, '<i class="fa-solid fa-lock"></i>'),
                         'inputOptions' => [
                             'class' => 'form-control',
-                            'placeholder' => 'Password',
+                            'placeholder' => 'Kata sandi',
                         ],
-                    ])->passwordInput()->label('Your Password', $labelOptions) ?>
+                    ])->passwordInput()->label('Kata Sandi', $labelOptions) ?>
                 </div>
 
                 <div class="mb-4">
@@ -92,7 +91,7 @@ $labelOptions = ['class' => 'form-label fw-semibold small'];
 
                 <div class="d-grid">
                     <?= Html::submitButton(
-                        'Sign in',
+                        'Masuk ke Portal Admin',
                         [
                             'class' => 'btn login-btn btn-lg rounded-3 text-white',
                             'name' => 'login-button',

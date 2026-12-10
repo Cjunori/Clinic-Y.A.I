@@ -1,80 +1,36 @@
 <?php
 
+declare(strict_types=1);
+
 namespace common\models;
 
-use Yii;
+use yii\db\ActiveQuery;
+use yii\db\ActiveRecord;
 
-/**
- * This is the model class for table "pesan_customer_service".
- *
- * @property int $id_pesan
- * @property int $id_tiket
- * @property int $id_pengguna
- * @property string $pesan
- * @property string $dibuat_pada
- *
- * @property User $pengguna
- * @property TiketCustomerService $tiket
- */
-class PesanCustomerService extends \yii\db\ActiveRecord
+/** Pesan percakapan dalam tiket customer service. */
+class PesanCustomerService extends ActiveRecord
 {
-
-
-    /**
-     * {@inheritdoc}
-     */
-    public static function tableName()
+    public static function tableName(): string
     {
-        return 'pesan_customer_service';
+        return '{{%pesan_customer_service}}';
     }
 
-    /**
-     * {@inheritdoc}
-     */
-    public function rules()
+    public function rules(): array
     {
         return [
             [['id_tiket', 'id_pengguna', 'pesan'], 'required'],
             [['id_tiket', 'id_pengguna'], 'integer'],
-            [['pesan'], 'string'],
-            [['dibuat_pada'], 'safe'],
-            [['id_pengguna'], 'exist', 'skipOnError' => true, 'targetClass' => User::class, 'targetAttribute' => ['id_pengguna' => 'id']],
-            [['id_tiket'], 'exist', 'skipOnError' => true, 'targetClass' => TiketCustomerService::class, 'targetAttribute' => ['id_tiket' => 'id_tiket']],
+            ['pesan', 'string'],
         ];
     }
 
-    /**
-     * {@inheritdoc}
-     */
-    public function attributeLabels()
+    public function attributeLabels(): array
     {
-        return [
-            'id_pesan' => 'Id Pesan',
-            'id_tiket' => 'Id Tiket',
-            'id_pengguna' => 'Id Pengguna',
-            'pesan' => 'Pesan',
-            'dibuat_pada' => 'Dibuat Pada',
-        ];
+        return ['pesan' => 'Pesan'];
     }
 
-    /**
-     * Gets query for [[Pengguna]].
-     *
-     * @return \yii\db\ActiveQuery
-     */
-    public function getPengguna()
+    public function getUser(): ActiveQuery
     {
         return $this->hasOne(User::class, ['id' => 'id_pengguna']);
     }
-
-    /**
-     * Gets query for [[Tiket]].
-     *
-     * @return \yii\db\ActiveQuery
-     */
-    public function getTiket()
-    {
-        return $this->hasOne(TiketCustomerService::class, ['id_tiket' => 'id_tiket']);
-    }
-
 }

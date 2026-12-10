@@ -1,39 +1,51 @@
 <?php
 
+declare(strict_types=1);
+
 use yii\helpers\Html;
 use yii\widgets\DetailView;
 
 /** @var yii\web\View $this */
 /** @var common\models\Dokter $model */
 
-$this->title = $model->id_dokter;
-$this->params['breadcrumbs'][] = ['label' => 'Dokters', 'url' => ['index']];
-$this->params['breadcrumbs'][] = $this->title;
+$this->title = ($model->user->username ?? 'Dokter #' . $model->id_dokter);
+$this->params['breadcrumbs'][] = ['label' => 'Dokter', 'url' => ['index2']];
+$this->params['breadcrumbs'][] = 'Detail #' . $model->id_dokter;
 \yii\web\YiiAsset::register($this);
 ?>
 <div class="dokter-view">
 
-    <h1><?= Html::encode($this->title) ?></h1>
+    <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-3">
+        <h1 class="h3 fw-bold mb-0"><?= Html::encode($this->title) ?></h1>
+        <div class="d-flex gap-2">
+            <?= Html::a('Ubah', ['update', 'id' => $model->id_dokter], ['class' => 'btn btn-primary']) ?>
+            <?= Html::a('Hapus', ['delete', 'id' => $model->id_dokter], [
+                'class' => 'btn btn-danger',
+                'data' => [
+                    'confirm' => 'Apakah Anda yakin ingin menghapus data dokter ini?',
+                    'method' => 'post',
+                ],
+            ]) ?>
+        </div>
+    </div>
 
-    <p>
-        <?= Html::a('Update', ['update', 'id_dokter' => $model->id_dokter], ['class' => 'btn btn-primary']) ?>
-        <?= Html::a('Delete', ['delete', 'id_dokter' => $model->id_dokter], [
-            'class' => 'btn btn-danger',
-            'data' => [
-                'confirm' => 'Are you sure you want to delete this item?',
-                'method' => 'post',
+    <div class="yai-card p-4">
+        <?= DetailView::widget([
+            'model' => $model,
+            'attributes' => [
+                'id_dokter',
+                [
+                    'label' => 'Nama Dokter (Username)',
+                    'value' => $model->user->username ?? '-',
+                ],
+                [
+                    'label' => 'Email',
+                    'value' => $model->user->email ?? '-',
+                ],
+                'no_str',
+                'spesialisasi',
             ],
         ]) ?>
-    </p>
-
-    <?= DetailView::widget([
-        'model' => $model,
-        'attributes' => [
-            'id_dokter',
-            'no_str',
-            'spesialisasi',
-            'id_user',
-        ],
-    ]) ?>
+    </div>
 
 </div>
