@@ -1,99 +1,79 @@
 <?php
 
+declare(strict_types=1);
+
 namespace common\models;
 
-use Yii;
+use yii\db\ActiveQuery;
+use yii\db\ActiveRecord;
 
-/**
- * This is the model class for table "jadwal_dokter".
- *
- * @property int $id_jadwal
- * @property int $id_dokter
- * @property int $id_layanan
- * @property string $tanggal
- * @property string $jam_mulai
- * @property string $jam_selesai
- * @property int $kuota
- * @property int $aktif
- * @property string $dibuat_pada
- *
- * @property Dokter $dokter
- * @property Layanan $layanan
- * @property Reservasi[] $reservasis
- */
-class JadwalDokter extends \yii\db\ActiveRecord
+/** ActiveRecord untuk jadwal dokter sesuai skema MySQL klinik. */
+class JadwalDokter extends ActiveRecord
 {
-
-
-    /**
-     * {@inheritdoc}
-     */
-    public static function tableName()
+    public static function tableName(): string
     {
-        return 'jadwal_dokter';
+        return '{{%jadwal_dokter}}';
     }
 
-    /**
-     * {@inheritdoc}
-     */
-    public function rules()
+    public function rules(): array
     {
         return [
-            [['aktif'], 'default', 'value' => 1],
             [['id_dokter', 'id_layanan', 'tanggal', 'jam_mulai', 'jam_selesai', 'kuota'], 'required'],
             [['id_dokter', 'id_layanan', 'kuota', 'aktif'], 'integer'],
-            [['tanggal', 'jam_mulai', 'jam_selesai', 'dibuat_pada'], 'safe'],
-            [['id_dokter'], 'exist', 'skipOnError' => true, 'targetClass' => Dokter::class, 'targetAttribute' => ['id_dokter' => 'id_dokter']],
-            [['id_layanan'], 'exist', 'skipOnError' => true, 'targetClass' => Layanan::class, 'targetAttribute' => ['id_layanan' => 'id_layanan']],
+            ['kuota', 'integer', 'min' => 1, 'max' => 999],
+            ['tanggal', 'date', 'format' => 'php:Y-m-d'],
+            [['jam_mulai', 'jam_selesai'], 'match', 'pattern' => '/^([01]\d|2[0-3]):[0-5]\d(:[0-5]\d)?$/'],
+            ['jam_selesai', 'validateJamSelesai'],
+            ['aktif', 'default', 'value' => 1],
+            ['aktif', 'in', 'range' => [0, 1]],
         ];
     }
 
-    /**
-     * {@inheritdoc}
-     */
-    public function attributeLabels()
+    public function attributeLabels(): array
     {
         return [
-            'id_jadwal' => 'Id Jadwal',
-            'id_dokter' => 'Id Dokter',
-            'id_layanan' => 'Id Layanan',
-            'tanggal' => 'Tanggal',
-            'jam_mulai' => 'Jam Mulai',
-            'jam_selesai' => 'Jam Selesai',
-            'kuota' => 'Kuota',
-            'aktif' => 'Aktif',
-            'dibuat_pada' => 'Dibuat Pada',
+            'id_dokter' => 'Dokter',
+            'id_layanan' => 'Poli / layanan',
+            'tanggal' => 'Tanggal praktik',
+            'jam_mulai' => 'Jam mulai',
+            'jam_selesai' => 'Jam selesai',
+            'kuota' => 'Kuota pasien',
+            'aktif' => 'Status aktif',
         ];
     }
 
-    /**
-     * Gets query for [[Dokter]].
-     *
-     * @return \yii\db\ActiveQuery
-     */
-    public function getDokter()
+    public function validateJamSelesai(string $attribute): void
+    {
+        if (!$this->hasErrors('jam_mulai') && !$this->hasErrors($attribute)
+            && strtotime((string) $this->jam_selesai) <= strtotime((string) $this->jam_mulai)) {
+            $this->addError($attribute, 'Jam selesai harus setelah jam mulai.');
+        }
+    }
+
+    public function getDokter(): ActiveQuery
     {
         return $this->hasOne(Dokter::class, ['id_dokter' => 'id_dokter']);
     }
 
-    /**
-     * Gets query for [[Layanan]].
-     *
-     * @return \yii\db\ActiveQuery
-     */
-    public function getLayanan()
+    public function getLayanan(): ActiveQuery
     {
         return $this->hasOne(Layanan::class, ['id_layanan' => 'id_layanan']);
     }
 
-    /**
-     * Gets query for [[Reservasis]].
-     *
-     * @return \yii\db\ActiveQuery
-     */
-    public function getReservasis()
+    public function getReservasis(): ActiveQuery
     {
         return $this->hasMany(Reservasi::class, ['id_jadwal' => 'id_jadwal']);
     }
 
+    public function getTerisi(): int
+    {
+        return (int) $this->getReservasis()
+            ->andWhere(['not in', 'status', ['batal', 'tidak_hadir']])
+            ->count();
+    }
+
+    public function getSisaKuota(): int
+    {
+        return max(0, (int) $this->kuota - $this->getTerisi());
+    }
 }

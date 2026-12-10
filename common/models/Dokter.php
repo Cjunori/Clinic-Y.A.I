@@ -1,43 +1,49 @@
 <?php
 
+declare(strict_types=1);
+
 namespace common\models;
 
-use Yii;
+use yii\db\ActiveQuery;
+use yii\db\ActiveRecord;
 
 /**
- * This is the model class for table "dokter".
+ * Model untuk tabel `dokter` pada database `yai_klinik`.
  *
  * @property int $id_dokter
  * @property string|null $no_str
  * @property string|null $spesialisasi
  * @property int|null $id_user
  *
+ * @property User|null $user
  * @property JadwalDokter[] $jadwalDokters
- * @property RekamMedis[] $rekamMedis
- * @property User $user
  */
-class Dokter extends \yii\db\ActiveRecord
+class Dokter extends ActiveRecord
 {
-
+    public string $nama = '';
 
     /**
      * {@inheritdoc}
      */
-    public static function tableName()
+    public static function tableName(): string
     {
-        return 'dokter';
+        return '{{%dokter}}';
     }
 
     /**
      * {@inheritdoc}
      */
-    public function rules()
+    public function rules(): array
     {
         return [
-            [['no_str', 'spesialisasi', 'id_user'], 'default', 'value' => null],
-            [['id_user'], 'integer'],
+            [['id_dokter', 'nama'], 'required', 'message' => '{attribute} wajib diisi.'],
+            [['id_dokter', 'id_user'], 'integer'],
+            [['id_dokter'], 'unique', 'message' => 'ID Dokter sudah digunakan.'],
+            [['nama'], 'string', 'max' => 255],
             [['no_str'], 'string', 'max' => 20],
             [['spesialisasi'], 'string', 'max' => 16],
+            [['nama', 'no_str', 'spesialisasi'], 'trim'],
+            [['no_str', 'spesialisasi'], 'default', 'value' => null],
             [['id_user'], 'exist', 'skipOnError' => true, 'targetClass' => User::class, 'targetAttribute' => ['id_user' => 'id']],
         ];
     }
@@ -45,44 +51,39 @@ class Dokter extends \yii\db\ActiveRecord
     /**
      * {@inheritdoc}
      */
-    public function attributeLabels()
+    public function attributeLabels(): array
     {
         return [
-            'id_dokter' => 'Id Dokter',
-            'no_str' => 'No Str',
+            'id_dokter' => 'ID Dokter',
+            'nama' => 'Nama Dokter',
+            'no_str' => 'No. STR',
             'spesialisasi' => 'Spesialisasi',
-            'id_user' => 'Id User',
+            'id_user' => 'Akun User Dokter',
         ];
     }
 
     /**
-     * Gets query for [[JadwalDokters]].
-     *
-     * @return \yii\db\ActiveQuery
+     * Gets query for [[User]].
      */
-    public function getJadwalDokters()
+    public function getUser(): ActiveQuery
+    {
+        return $this->hasOne(User::class, ['id' => 'id_user']);
+    }
+
+    /**
+     * Gets query for [[JadwalDokters]].
+     */
+    public function getJadwalDokters(): ActiveQuery
     {
         return $this->hasMany(JadwalDokter::class, ['id_dokter' => 'id_dokter']);
     }
 
     /**
-     * Gets query for [[RekamMedis]].
-     *
-     * @return \yii\db\ActiveQuery
+     * Label lengkap dokter untuk dropdown.
      */
-    public function getRekamMedis()
+    public function getLabelLengkap(): string
     {
-        return $this->hasMany(RekamMedis::class, ['id_dokter' => 'id_dokter']);
+        return ($this->user->username ?? 'Dokter #' . $this->id_dokter)
+            . ' — ' . ($this->spesialisasi ?? 'Dokter');
     }
-
-    /**
-     * Gets query for [[User]].
-     *
-     * @return \yii\db\ActiveQuery
-     */
-    public function getUser()
-    {
-        return $this->hasOne(User::class, ['id' => 'id_user']);
-    }
-
 }

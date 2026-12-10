@@ -1,44 +1,13 @@
 <?php
 
+declare(strict_types=1);
+
 use yii\helpers\Html;
-use yii\widgets\DetailView;
 
 /** @var yii\web\View $this */
-/** @var common\models\JadwalDokter $model */
 
-$this->title = $model->id_jadwal;
-$this->params['breadcrumbs'][] = ['label' => 'Jadwal Dokters', 'url' => ['index']];
+$this->title = 'Detail Jadwal Dokter';
+$this->params['breadcrumbs'][] = ['label' => 'Jadwal Dokter', 'url' => ['index2', 'tanggal' => $model->tanggal]];
 $this->params['breadcrumbs'][] = $this->title;
-\yii\web\YiiAsset::register($this);
 ?>
-<div class="jadwal-dokter-view">
-
-    <h1><?= Html::encode($this->title) ?></h1>
-
-    <p>
-        <?= Html::a('Update', ['update', 'id_jadwal' => $model->id_jadwal], ['class' => 'btn btn-primary']) ?>
-        <?= Html::a('Delete', ['delete', 'id_jadwal' => $model->id_jadwal], [
-            'class' => 'btn btn-danger',
-            'data' => [
-                'confirm' => 'Are you sure you want to delete this item?',
-                'method' => 'post',
-            ],
-        ]) ?>
-    </p>
-
-    <?= DetailView::widget([
-        'model' => $model,
-        'attributes' => [
-            'id_jadwal',
-            'id_dokter',
-            'id_layanan',
-            'tanggal',
-            'jam_mulai',
-            'jam_selesai',
-            'kuota',
-            'aktif',
-            'dibuat_pada',
-        ],
-    ]) ?>
-
-</div>
+<div class="yai-card p-4"><h1 class="h3 fw-bold"><?= Html::encode($this->title) ?></h1><dl class="row mt-4"><dt class="col-sm-3">Dokter</dt><dd class="col-sm-9"><?= Html::encode($model->dokter->user->username ?? 'Dokter') ?></dd><dt class="col-sm-3">Poli / layanan</dt><dd class="col-sm-9"><?= Html::encode($model->layanan->poli->nama_poli ?? 'Poli') ?> — <?= Html::encode($model->layanan->nama_layanan ?? '') ?></dd><dt class="col-sm-3">Tanggal</dt><dd class="col-sm-9"><?= Yii::$app->formatter->asDate($model->tanggal, 'php:d M Y') ?></dd><dt class="col-sm-3">Jam</dt><dd class="col-sm-9"><?= Html::encode(substr($model->jam_mulai, 0, 5)) ?>–<?= Html::encode(substr($model->jam_selesai, 0, 5)) ?></dd><dt class="col-sm-3">Kuota tersisa</dt><dd class="col-sm-9"><?= $model->getSisaKuota() ?> / <?= (int) $model->kuota ?></dd></dl><?= Html::a('Kembali', ['index2', 'tanggal' => $model->tanggal], ['class' => 'btn btn-outline-secondary']) ?></div>
