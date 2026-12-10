@@ -44,8 +44,8 @@ $this->params['breadcrumbs'][] = $this->title;
                             <?= Html::encode($activeQueue->jadwal->dokter->user->username ?? 'Dokter') ?>
                         </h2>
                         <div class="small opacity-75">
-                            <?= Html::encode($activeQueue->jadwal->layanan->poli->nama_poli ?? 'Poli') ?>
-                            · <?= Html::encode($activeQueue->jadwal->layanan->nama_layanan ?? '') ?>
+                            <?= Html::encode($activeQueue->jadwal->layanan->poli->username_poli ?? 'Poli') ?>
+                            · <?= Html::encode($activeQueue->jadwal->layanan->username_layanan ?? '') ?>
                             · <?= Html::encode(Yii::$app->formatter->asDate($activeQueue->jadwal->tanggal ?? '', 'php:d M Y')) ?>
                             · <?= Html::encode(substr((string) ($activeQueue->jadwal->jam_mulai ?? ''), 0, 5)) ?>–<?= Html::encode(substr((string) ($activeQueue->jadwal->jam_selesai ?? ''), 0, 5)) ?> WIB
                         </div>
@@ -104,7 +104,7 @@ $this->params['breadcrumbs'][] = $this->title;
                                 <td>
                                     <div class="fw-semibold"><?= Html::encode($r->jadwal->dokter->user->username ?? 'Dokter') ?></div>
                                     <div class="small text-body-secondary">
-                                        <?= Html::encode(($r->jadwal->layanan->poli->nama_poli ?? '-') . ' — ' . ($r->jadwal->layanan->nama_layanan ?? '-')) ?>
+                                        <?= Html::encode(($r->jadwal->layanan->poli->username_poli ?? '-') . ' — ' . ($r->jadwal->layanan->username_layanan ?? '-')) ?>
                                     </div>
                                 </td>
                                 <td>

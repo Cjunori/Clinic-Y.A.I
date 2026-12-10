@@ -50,7 +50,7 @@ $this->title = 'Daftar Akun Pasien Baru';
 
                 <div class="row g-2">
                     <div class="col-md-6">
-                        <?= $form->field($model, 'nama')->textInput(['placeholder' => 'Nama lengkap']) ?>
+                        <?= $form->field($model, 'username')->textInput(['placeholder' => 'Nama lengkap']) ?>
                     </div>
                     <div class="col-md-6">
                         <?= $form->field($model, 'nik')->input('number', ['min' => 1, 'max' => 2147483647, 'placeholder' => 'Contoh: 100001']) ?>
@@ -59,7 +59,7 @@ $this->title = 'Daftar Akun Pasien Baru';
 
                 <div class="row g-2">
                     <div class="col-md-6">
-                        <?= $form->field($model, 'email')->input('email', ['placeholder' => 'nama@email.id']) ?>
+                        <?= $form->field($model, 'email')->input('email', ['placeholder' => 'username@email.id']) ?>
                     </div>
                     <div class="col-md-6">
                         <?= $form->field($model, 'no_telp')->textInput(['placeholder' => '081234567']) ?>

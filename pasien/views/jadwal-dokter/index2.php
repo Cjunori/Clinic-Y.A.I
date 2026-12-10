@@ -71,7 +71,7 @@ $dayAfter = date('Y-m-d', strtotime('+2 days'));
                         <option value="">Semua Layanan</option>
                         <?php foreach ($layananList as $layanan): ?>
                             <option value="<?= (int) $layanan->id_layanan ?>" <?= (string) $layanan->id_layanan === (string) $selectedLayananId ? 'selected' : '' ?>>
-                                <?= Html::encode(($layanan->poli->nama_poli ?? 'Poli') . ' — ' . $layanan->nama_layanan) ?>
+                                <?= Html::encode(($layanan->poli->username_poli ?? 'Poli') . ' — ' . $layanan->username_layanan) ?>
                             </option>
                         <?php endforeach; ?>
                     </select>
@@ -129,8 +129,8 @@ $dayAfter = date('Y-m-d', strtotime('+2 days'));
                                 <div class="small text-body-secondary"><?= Html::encode($jadwal->dokter->spesialisasi ?: 'Dokter Umum') ?></div>
                             </td>
                             <td>
-                                <div><?= Html::encode($jadwal->layanan->poli->nama_poli ?? 'Poli') ?></div>
-                                <div class="small text-body-secondary"><?= Html::encode($jadwal->layanan->nama_layanan ?? '') ?></div>
+                                <div><?= Html::encode($jadwal->layanan->poli->username_poli ?? 'Poli') ?></div>
+                                <div class="small text-body-secondary"><?= Html::encode($jadwal->layanan->username_layanan ?? '') ?></div>
                             </td>
                             <td><?= Html::encode(Yii::$app->formatter->asDate($jadwal->tanggal, 'php:d M Y')) ?></td>
                             <td><code><?= Html::encode(substr($jadwal->jam_mulai, 0, 5)) ?>–<?= Html::encode(substr($jadwal->jam_selesai, 0, 5)) ?> WIB</code></td>

@@ -91,7 +91,7 @@ $byService = $report['byService'];
                     <?php else: ?>
                         <?php foreach ($byDoctor as $row): ?>
                             <tr>
-                                <td class="fw-semibold"><?= Html::encode($row['nama_dokter']) ?></td>
+                                <td class="fw-semibold"><?= Html::encode($row['username_dokter']) ?></td>
                                 <td class="text-body-secondary"><?= Html::encode($row['poli']) ?></td>
                                 <td class="text-body-secondary small"><?= Html::encode($row['spesialisasi']) ?></td>
                                 <td class="text-end fw-medium"><?= (int) $row['jumlah_kunjungan'] ?></td>

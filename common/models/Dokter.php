@@ -20,7 +20,7 @@ use yii\db\ActiveRecord;
  */
 class Dokter extends ActiveRecord
 {
-    public string $nama = '';
+    public string $username = '';
 
     /**
      * {@inheritdoc}
@@ -36,13 +36,13 @@ class Dokter extends ActiveRecord
     public function rules(): array
     {
         return [
-            [['id_dokter', 'nama'], 'required', 'message' => '{attribute} wajib diisi.'],
+            [['id_dokter', 'username'], 'required', 'message' => '{attribute} wajib diisi.'],
             [['id_dokter', 'id_user'], 'integer'],
             [['id_dokter'], 'unique', 'message' => 'ID Dokter sudah digunakan.'],
-            [['nama'], 'string', 'max' => 255],
+            [['username'], 'string', 'max' => 255],
             [['no_str'], 'string', 'max' => 20],
             [['spesialisasi'], 'string', 'max' => 16],
-            [['nama', 'no_str', 'spesialisasi'], 'trim'],
+            [['username', 'no_str', 'spesialisasi'], 'trim'],
             [['no_str', 'spesialisasi'], 'default', 'value' => null],
             [['id_user'], 'exist', 'skipOnError' => true, 'targetClass' => User::class, 'targetAttribute' => ['id_user' => 'id']],
         ];
@@ -55,7 +55,7 @@ class Dokter extends ActiveRecord
     {
         return [
             'id_dokter' => 'ID Dokter',
-            'nama' => 'Nama Dokter',
+            'username' => 'Nama Dokter',
             'no_str' => 'No. STR',
             'spesialisasi' => 'Spesialisasi',
             'id_user' => 'Akun User Dokter',

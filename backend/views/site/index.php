@@ -14,7 +14,7 @@ declare(strict_types=1);
 use yii\helpers\Html;
 
 $this->title = 'Beranda Admin Klinik - Y.A.I KLINIK';
-$namaAdmin = Yii::$app->user->identity?->nama ?? 'Admin Klinik';
+$usernameAdmin = Yii::$app->user->identity?->username ?? 'Admin Klinik';
 $summary = $laporan['summary'];
 ?>
 <div class="site-index">
@@ -23,7 +23,7 @@ $summary = $laporan['summary'];
         <div class="row align-items-center">
             <div class="col-lg-8 position-relative">
                 <div class="small text-uppercase fw-semibold opacity-75 mb-1">Portal Admin Klinik</div>
-                <h1 class="fw-bold mb-2">Selamat datang, <?= Html::encode($namaAdmin) ?></h1>
+                <h1 class="fw-bold mb-2">Selamat datang, <?= Html::encode($usernameAdmin) ?></h1>
                 <p class="opacity-75 mb-0">
                     Kelola jadwal praktik dokter, pantau laporan kunjungan pasien per periode, dan tindak lanjuti tiket Customer Service Y.A.I KLINIK.
                 </p>

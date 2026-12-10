@@ -87,7 +87,7 @@ class JadwalDokterController extends Controller
             ->alias('l')
             ->joinWith('poli')
             ->where(['l.aktif' => 1])
-            ->orderBy(['poli.nama_poli' => SORT_ASC, 'l.nama_layanan' => SORT_ASC])
+            ->orderBy(['poli.username_poli' => SORT_ASC, 'l.username_layanan' => SORT_ASC])
             ->all();
 
         return $this->render('index2', [
