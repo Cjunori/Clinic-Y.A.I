@@ -49,3 +49,5 @@ phpunit.phar
 /pasien/web/robots.txt
 /adminKlinik/web/index-test.php
 /adminKlinik/web/robots.txt
+
+/pasien/runtime
