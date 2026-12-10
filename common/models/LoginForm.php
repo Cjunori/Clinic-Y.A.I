@@ -8,51 +8,57 @@ use Yii;
 use yii\base\Model;
 
 /**
- * Login form
+ * LoginForm untuk Portal Admin Klinik Y.A.I KLINIK.
  */
 class LoginForm extends Model
 {
-    public string $username = '';
+    public string $email = '';
     public string $password = '';
     public bool $rememberMe = true;
-    private User|null $_user = null;
+
+    private ?User $_user = null;
+
     /**
      * {@inheritdoc}
      */
     public function rules(): array
     {
         return [
-            // username and password are both required
-            [['username', 'password'], 'required'],
-            // rememberMe must be a boolean value
+            [['email', 'password'], 'required', 'message' => '{attribute} wajib diisi.'],
+            ['email', 'email', 'message' => 'Format alamat email tidak valid.'],
             ['rememberMe', 'boolean'],
-            // password is validated by validatePassword()
             ['password', 'validatePassword'],
         ];
     }
 
     /**
-     * Validates the password.
-     * This method serves as the inline validation for password.
-     *
-     * @param string $attribute the attribute currently being validated
-     * @param array $params the additional name-value pairs given in the rule
+     * {@inheritdoc}
      */
-    public function validatePassword(string $attribute, array|null $params): void
+    public function attributeLabels(): array
+    {
+        return [
+            'email' => 'Email',
+            'password' => 'Kata Sandi',
+            'rememberMe' => 'Ingat Saya',
+        ];
+    }
+
+    /**
+     * Memvalidasi kata sandi dan hak akses Admin Klinik.
+     */
+    public function validatePassword(string $attribute, ?array $params): void
     {
         if (!$this->hasErrors()) {
             $user = $this->getUser();
 
             if (!$user || !$user->validatePassword($this->password)) {
-                $this->addError($attribute, 'Incorrect username or password.');
+                $this->addError($attribute, 'Email atau kata sandi salah. Silakan periksa kembali.');
             }
         }
     }
 
     /**
-     * Logs in a user using the provided username and password.
-     *
-     * @return bool whether the user is logged in successfully
+     * Melakukan login user Admin Klinik.
      */
     public function login(): bool
     {
@@ -64,14 +70,12 @@ class LoginForm extends Model
     }
 
     /**
-     * Finds user by [[username]]
-     *
-     * @return User|null
+     * Mengambil akun user Admin Klinik berdasarkan [[email]].
      */
-    protected function getUser(): User|null
+    protected function getUser(): ?User
     {
         if ($this->_user === null) {
-            $this->_user = User::findByUsername($this->username);
+            $this->_user = User::findByEmail($this->email, User::ROLE_ADMIN);
         }
 
         return $this->_user;
