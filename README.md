@@ -33,7 +33,7 @@ DIRECTORY STRUCTURE
 common
     config/              contains shared configurations
     mail/                contains view files for e-mails
-    models/              contains model classes used in both backend and pasien
+    models/              contains model classes used in both adminKlinik and pasien
     tests/               contains tests for common classes
 console
     config/              contains console configurations
@@ -41,13 +41,13 @@ console
     migrations/          contains database migrations
     models/              contains console-specific model classes
     runtime/             contains files generated during runtime
-backend
+adminKlinik
     assets/              contains application assets such as JavaScript and CSS
-    config/              contains backend configurations
+    config/              contains adminKlinik configurations
     controllers/         contains Web controller classes
-    models/              contains backend-specific model classes
+    models/              contains adminKlinik-specific model classes
     runtime/             contains files generated during runtime
-    tests/               contains tests for backend application
+    tests/               contains tests for adminKlinik application
     views/               contains view files for the Web application
     web/                 contains the entry script and Web resources
 pasien
