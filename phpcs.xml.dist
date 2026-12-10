@@ -14,8 +14,8 @@
     <file>common/mail</file>
     <file>common/models</file>
     <file>common/widgets</file>
-    <file>frontend/assets</file>
-    <file>frontend/controllers</file>
-    <file>frontend/models</file>    
-    <file>frontend/views</file>
+    <file>pasien/assets</file>
+    <file>pasien/controllers</file>
+    <file>pasien/models</file>    
+    <file>pasien/views</file>
 </ruleset>
