@@ -51,3 +51,4 @@ phpunit.phar
 /adminKlinik/web/robots.txt
 
 /pasien/runtime
+/adminKlinik/runtime
