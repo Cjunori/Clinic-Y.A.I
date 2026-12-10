@@ -62,6 +62,7 @@ $items = [
         ],
         'visible' => $isLoggedIn,
     ],
+    
 ];
 ?>
 <header id="header">
