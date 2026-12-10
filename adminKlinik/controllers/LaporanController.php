@@ -76,7 +76,7 @@ class LaporanController extends Controller
         fputcsv($handle, ['Dokter', 'Poli', 'Total Kunjungan', 'Selesai']);
         foreach ($report['byDoctor'] as $row) {
             fputcsv($handle, [
-                $row['nama_dokter'],
+                $row['username_dokter'],
                 $row['poli'],
                 (int) $row['jumlah_kunjungan'],
                 (int) ($row['selesai'] ?? 0),

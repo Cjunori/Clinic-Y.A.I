@@ -14,7 +14,7 @@ use yii\base\Model;
  */
 class SignupForm extends Model
 {
-    public string $nama = '';
+    public string $username = '';
     public string $email = '';
     public string $nik = '';
     public string $no_telp = '';
@@ -29,10 +29,10 @@ class SignupForm extends Model
     public function rules(): array
     {
         return [
-            [['nama', 'email', 'nik', 'password', 'password_repeat'], 'required', 'message' => '{attribute} wajib diisi.'],
-            [['nama', 'email', 'alamat'], 'trim'],
-            ['nama', 'string', 'min' => 2, 'max' => 255],
-            ['nama', 'unique', 'targetClass' => User::class, 'targetAttribute' => 'username', 'message' => 'Nama pengguna sudah terdaftar.'],
+            [['username', 'email', 'nik', 'password', 'password_repeat'], 'required', 'message' => '{attribute} wajib diisi.'],
+            [['username', 'email', 'alamat'], 'trim'],
+            ['username', 'string', 'min' => 2, 'max' => 255],
+            ['username', 'unique', 'targetClass' => User::class, 'targetAttribute' => 'username', 'message' => 'Nama pengguna sudah terdaftar.'],
             ['email', 'email', 'message' => 'Format alamat email tidak valid.'],
             ['email', 'string', 'max' => 255],
             ['email', 'unique', 'targetClass' => User::class, 'message' => 'Email sudah terdaftar. Silakan masuk menggunakan akun Anda.'],
@@ -55,7 +55,7 @@ class SignupForm extends Model
     public function attributeLabels(): array
     {
         return [
-            'nama' => 'Nama Lengkap',
+            'username' => 'Nama Lengkap',
             'email' => 'Alamat Email',
             'nik' => 'NIK / ID Pasien',
             'no_telp' => 'Nomor Telepon',
@@ -78,7 +78,7 @@ class SignupForm extends Model
         $transaction = Yii::$app->db->beginTransaction();
         try {
             $user = new User();
-            $user->username = $this->nama;
+            $user->username = $this->username;
             $user->email = strtolower($this->email);
             $user->role = User::ROLE_PASIEN;
             $user->status = 10;

@@ -10,7 +10,7 @@ use yii\helpers\Html;
 
 $controllerId = Yii::$app->controller->id;
 $actionId = Yii::$app->controller->action->id;
-$isGuest = Yii::$app->user->isGuest;
+$isLoggedIn = !Yii::$app->user->isGuest;
 
 $items = [
     [
@@ -73,7 +73,7 @@ $items = [
     [
         'label' => 'Masuk / Daftar',
         'url' => ['/site/login'],
-        'visible' => $isGuest,
+        'visible' => Yii::$app->user->isGuest,
         'active' => $controllerId === 'site' && in_array($actionId, ['login', 'signup'], true),
     ],
     [

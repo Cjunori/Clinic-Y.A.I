@@ -52,9 +52,10 @@ $items = [
         'label' => 'Masuk',
         'url' => ['/site/login'],
         'visible' => Yii::$app->user->isGuest,
+        'active' => $controllerId === 'site' && in_array($actionId, ['login', 'signup'], true),
     ],
     [
-        'label' => 'Logout (' . Html::encode(Yii::$app->user->identity?->nama ?? '') . ')',
+        'label' => 'Logout (' . Html::encode(Yii::$app->user->identity?->username ?? '') . ')',
         'url' => ['/site/logout'],
         'linkOptions' => [
             'data-method' => 'post',

@@ -24,7 +24,7 @@ use yii\widgets\ActiveForm;
         </div>
 
         <div class="col-md-5">
-            <?= $form->field($model, 'nama')->textInput([
+            <?= $form->field($model, 'username')->textInput([
                 'maxlength' => 255,
                 'placeholder' => 'Contoh: dr. Nadia Kusuma, Sp.PD',
             ]) ?>

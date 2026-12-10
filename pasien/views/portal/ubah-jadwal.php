@@ -53,7 +53,7 @@ $this->params['breadcrumbs'][] = 'Ubah Jadwal';
                                         Yii::$app->formatter->asDate($slot->tanggal, 'php:d M Y')
                                         . ' | ' . substr($slot->jam_mulai, 0, 5) . '–' . substr($slot->jam_selesai, 0, 5)
                                         . ' | ' . ($slot->dokter->user->username ?? 'Dokter')
-                                        . ' (' . ($slot->layanan->poli->nama_poli ?? 'Poli') . ')'
+                                        . ' (' . ($slot->layanan->poli->username_poli ?? 'Poli') . ')'
                                         . ' — Sisa kuota: ' . $sisa
                                     ) ?>
                                 </option>

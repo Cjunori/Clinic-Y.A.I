@@ -81,7 +81,7 @@ class DokterController extends Controller
     }
 
     /**
-     * Menambahkan data dokter baru dengan ID manual dan otomatis membuat akun user dari nama dokter.
+     * Menambahkan data dokter baru dengan ID manual dan otomatis membuat akun user dari username dokter.
      */
     public function actionCreate(): string|Response
     {
@@ -90,11 +90,11 @@ class DokterController extends Controller
         if ($this->request->isPost && $model->load($this->request->post()) && $model->validate()) {
             $transaction = Yii::$app->db->beginTransaction();
             try {
-                $slug = strtolower((string) preg_replace('/[^a-z0-9]+/i', '.', $model->nama));
+                $slug = strtolower((string) preg_replace('/[^a-z0-9]+/i', '.', $model->username));
                 $slug = trim($slug, '.') ?: 'dokter';
 
                 $user = new User();
-                $user->username = $model->nama;
+                $user->username = $model->username;
                 $user->email = $slug . '.' . time() . '@yaiklinik.id';
                 $user->role = User::ROLE_DOKTER;
                 $user->status = 10;
@@ -134,16 +134,16 @@ class DokterController extends Controller
     public function actionUpdate(int $id): string|Response
     {
         $model = $this->findModel($id);
-        $model->nama = $model->user->username ?? '';
+        $model->username = $model->user->username ?? '';
 
         if ($this->request->isPost && $model->load($this->request->post()) && $model->validate()) {
             $transaction = Yii::$app->db->beginTransaction();
             try {
                 if ($model->user !== null) {
-                    $model->user->username = $model->nama;
+                    $model->user->username = $model->username;
                     $model->user->updated_at = time();
                     if (!$model->user->save(false, ['username', 'updated_at'])) {
-                        throw new \RuntimeException('Gagal memperbarui nama dokter.');
+                        throw new \RuntimeException('Gagal memperbarui username dokter.');
                     }
                 }
 
