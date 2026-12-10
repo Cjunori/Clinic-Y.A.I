@@ -27,6 +27,7 @@ $items = [
         ],
         'visible' => !Yii::$app->user->isGuest,
     ],
+    
 ];
 ?>
 <header id="header">
