@@ -22,7 +22,21 @@ class TiketCs extends ActiveRecord
     public function rules(): array
     {
         return [
+            [['kode_tiket', 'nik', 'kategori'], 'required', 'message' => '{attribute} wajib diisi.'],
+            [['nik', 'ditangani_oleh'], 'integer'],
+            [['kode_tiket'], 'string', 'max' => 32],
+            [['kategori'], 'string', 'max' => 80],
+            [['subjek'], 'string', 'max' => 180],
+            [['subjek', 'kategori'], 'trim'],
+            [['status'], 'default', 'value' => self::STATUS_BARU],
             [['status'], 'in', 'range' => [self::STATUS_BARU, self::STATUS_DIPROSES, self::STATUS_SELESAI]],
+            [
+                ['nik'],
+                'exist',
+                'skipOnError' => true,
+                'targetClass' => Pasien::class,
+                'targetAttribute' => ['nik' => 'nik'],
+            ],
         ];
     }
 
