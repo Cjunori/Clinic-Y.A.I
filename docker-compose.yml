@@ -1,7 +1,7 @@
 services:
 
-  frontend:
-    build: frontend
+  pasien:
+    build: pasien
     ports:
       - 20080:80
     volumes:
@@ -10,8 +10,8 @@ services:
       # Mount source-code for development
       - ./:/app
 
-  backend:
-    build: backend
+  adminKlinik:
+    build: adminKlinik
     ports:
       - 21080:80
     volumes:

@@ -45,8 +45,12 @@ phpunit.phar
 
 # ignore generated files
 
-/frontend/web/index-test.php
-/frontend/web/robots.txt
-/backend/web/index-test.php
-/backend/web/robots.txt
+/pasien/web/index-test.php
+/pasien/web/robots.txt
+/adminKlinik/web/index-test.php
+/adminKlinik/web/robots.txt
+
 *.data
+
+/pasien/runtime
+/adminKlinik/runtime
