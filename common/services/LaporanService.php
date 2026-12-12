@@ -39,7 +39,7 @@ class LaporanService
 
         $byDoctor = $db->createCommand(
             "SELECT
-                COALESCE(u.username, CONCAT('Dokter #', d.id_dokter)) AS nama_dokter,
+                COALESCE(u.username, CONCAT('Dokter #', d.id_dokter)) AS username_dokter,
                 p.nama_poli AS poli,
                 d.spesialisasi,
                 COUNT(r.id_reservasi) AS jumlah_kunjungan,
@@ -52,7 +52,7 @@ class LaporanService
              INNER JOIN {{%poli}} p ON p.id_poli = l.id_poli
              WHERE jd.tanggal BETWEEN :start AND :end
              GROUP BY d.id_dokter, u.username, p.id_poli, p.nama_poli, d.spesialisasi
-             ORDER BY jumlah_kunjungan DESC, nama_dokter ASC",
+             ORDER BY jumlah_kunjungan DESC, username_dokter ASC",
             [':start' => $start, ':end' => $end]
         )->queryAll();
 

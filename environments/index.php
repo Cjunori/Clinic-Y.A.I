@@ -35,7 +35,12 @@ return [
         'setWritable' => [
             'petugasBackend/runtime',
             'petugasBackend/web/assets',
-            'console/runtime',
+
+            'pasien/runtime',
+            'pasien/web/assets',
+            'pasien/runtime',
+            'pasien/web/assets',
+
         ],
         'setExecutable' => [
             'yii',
@@ -44,6 +49,9 @@ return [
         'setCookieValidationKey' => [
             'petugasBackend/config/main-local.php',
             'common/config/codeception-local.php',
+
+            'pasien/config/main-local.php',
+
         ],
     ],
     'Production' => [
@@ -52,13 +60,21 @@ return [
             'petugasBackend/runtime',
             'petugasBackend/web/assets',
             'console/runtime',
+
+            'pasien/runtime',
+            'pasien/web/assets',
+
         ],
         'setExecutable' => [
             'yii',
         ],
         'setCookieValidationKey' => [
+
             'petugasBackend/config/main-local.php',
-            
+
+            'backend/config/main-local.php',
+            'pasien/config/main-local.php',
+
         ],
     ],
 ];

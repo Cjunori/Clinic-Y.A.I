@@ -3,6 +3,10 @@ include:
     - common
     - frontend
     - petugasBackend
+=======
+    - pasien
+    - adminKlinik
+
 paths:
     output: console/runtime/output
 settings:

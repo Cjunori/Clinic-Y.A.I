@@ -79,18 +79,18 @@ class User extends ActiveRecord implements IdentityInterface
         $this->password_hash = Yii::$app->security->generatePasswordHash($password);
     }
 
-    /** Alias nama yang dipakai view lama ke kolom username pada database. */
+    /** Alias username yang dipakai view lama ke kolom username pada database. */
     public function getNama(): string
     {
         return (string) $this->username;
     }
 
-    public function setNama(string $nama): void
+    public function setNama(string $username): void
     {
-        $this->username = $nama;
+        $this->username = $username;
     }
 
-    /** Alias peran untuk kode lama; kolom database yang sebenarnya bernama role. */
+    /** Alias peran untuk kode lama; kolom database yang sebenarnya berusername role. */
     public function getPeran(): string
     {
         return (string) $this->role;
@@ -101,4 +101,18 @@ class User extends ActiveRecord implements IdentityInterface
         $this->role = $peran;
     }
 
+    public function getNoHp(): string
+    {
+        return $this->pasien?->no_telp !== null ? (string) $this->pasien->no_telp : '';
+    }
+
+    public function getPasien(): ActiveQuery
+    {
+        return $this->hasOne(Pasien::class, ['id_user' => 'id']);
+    }
+
+    public function getDokter(): ActiveQuery
+    {
+        return $this->hasOne(Dokter::class, ['id_user' => 'id']);
+    }
 }
