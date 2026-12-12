@@ -11,7 +11,7 @@ use yii\helpers\Html;
     <div class="container">
         <div class="row text-body-secondary small">
             <div class="col-md-6 text-center text-md-start">
-                &copy; <?= Html::encode(Yii::$app->name) ?> <?= date('Y') ?> — Portal Admin Klinik
+                &copy; <?= Html::encode(Yii::$app->name) ?> <?= date('Y') ?> — Portal Petugas Pendaftaran
             </div>
             <div class="col-md-6 text-center text-md-end">
                 Jl. Salemba Raya No. 7A, Jakarta Pusat · (021) 391-4820

@@ -14,39 +14,10 @@ $isLoggedIn = !Yii::$app->user->isGuest;
 
 $items = [
     [
-        'label' => 'Dokter',
-        'url' => ['/dokter/index2'],
+        'label' => 'Beranda',
+        'url' => ['/site/index'],
         'visible' => $isLoggedIn,
-        'active' => $controllerId === 'dokter',
-    ],    
-    [
-        'label' => 'Jadwal Dokter',
-        'visible' => $isLoggedIn,
-        'active' => $controllerId === 'jadwal-dokter',
-        'items' => [
-            [
-                'label' => 'Kelola Jadwal',
-                'url' => ['/jadwal-dokter/index2'],
-                'active' => $controllerId === 'jadwal-dokter' && in_array($actionId, ['index', 'index2', 'create', 'update', 'view'], true),
-            ],
-            [
-                'label' => 'Lihat Jadwal',
-                'url' => ['/jadwal-dokter/lihat'],
-                'active' => $controllerId === 'jadwal-dokter' && $actionId === 'lihat',
-            ],
-        ],
-    ],
-    [
-        'label' => 'Laporan Kunjungan',
-        'url' => ['/laporan/index2'],
-        'visible' => $isLoggedIn,
-        'active' => $controllerId === 'laporan',
-    ],
-    [
-        'label' => 'Tiket Customer Service',
-        'url' => ['/tiket-cs/index2'],
-        'visible' => $isLoggedIn,
-        'active' => $controllerId === 'tiket-cs',
+        'active' => $controllerId === 'site' && $actionId === 'index',
     ],
     [
         'label' => 'Masuk',
@@ -62,7 +33,6 @@ $items = [
         ],
         'visible' => $isLoggedIn,
     ],
-    
 ];
 ?>
 <header id="header">
@@ -77,7 +47,7 @@ $items = [
                 ],
             ) . Html::encode(Yii::$app->name),
             'brandUrl' => Yii::$app->homeUrl,
-            'options' => ['class' => 'navbar-expand-md navbar-dark yai-navbar fixed-top'],
+            'options' => ['class' => 'navbar-expand-md navbar-dark bg-dark yai-navbar fixed-top'],
         ],
     ) ?>
     <?= Nav::widget(

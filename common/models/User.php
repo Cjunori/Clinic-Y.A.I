@@ -101,13 +101,4 @@ class User extends ActiveRecord implements IdentityInterface
         $this->role = $peran;
     }
 
-    public function getNoHp(): string
-    {
-        return '';
-    }
-
-    public function getDokter(): ActiveQuery
-    {
-        return $this->hasOne(Dokter::class, ['id_user' => 'id']);
-    }
 }

@@ -4,13 +4,9 @@ declare(strict_types=1);
 
 namespace petugasBackend\controllers;
 
-use common\models\Dokter;
-use common\models\JadwalDokter;
 use common\models\LoginForm;
+use common\models\Reservasi;
 use common\models\User;
-use common\models\TiketCs;
-use common\services\LaporanService;
-use petugasBackend\models\SignupForm;
 use Yii;
 use yii\filters\AccessControl;
 use yii\filters\VerbFilter;
@@ -19,7 +15,7 @@ use yii\web\ErrorAction;
 use yii\web\Response;
 
 /**
- * SiteController untuk Portal Admin Klinik Y.A.I KLINIK.
+ * SiteController untuk Portal Petugas Pendaftaran Y.A.I KLINIK.
  */
 class SiteController extends Controller
 {
@@ -43,7 +39,7 @@ class SiteController extends Controller
                         'matchCallback' => static function (): bool {
                             /** @var User|null $identity */
                             $identity = Yii::$app->user->identity;
-                            return $identity !== null && $identity->role === User::ROLE_ADMIN;
+                            return $identity !== null && $identity->role === User::ROLE_PETUGAS;
                         },
                     ],
                 ],
@@ -70,31 +66,45 @@ class SiteController extends Controller
     }
 
     /**
-     * Menampilkan Beranda Admin Klinik sesuai tugasnya
-     * (Jadwal Dokter, Laporan Kunjungan, dan Tiket Customer Service).
+     * Menampilkan Beranda Petugas Pendaftaran yang berfokus pada Antrean & Check-In.
      */
-    public function actionIndex(): string
+    public function actionIndex(?string $tanggal = null, ?string $q = null, ?string $semua = null): string
     {
-        $totalDokter = (int) Dokter::find()->count();
-        $totalJadwal = (int) JadwalDokter::find()->count();
-        $totalJadwalAktif = (int) JadwalDokter::find()->where(['aktif' => 1])->count();
+        $today = date('Y-m-d');
+        $antreanHariIni = (int) Reservasi::find()
+            ->alias('r')
+            ->innerJoin('{{%jadwal_dokter}} jd', 'jd.id_jadwal = r.id_jadwal')
+            ->where(['jd.tanggal' => $today])
+            ->count();
+        $antreanTerjadwal = (int) Reservasi::find()
+            ->alias('r')
+            ->innerJoin('{{%jadwal_dokter}} jd', 'jd.id_jadwal = r.id_jadwal')
+            ->where(['jd.tanggal' => $today, 'r.status' => Reservasi::STATUS_TERJADWAL])
+            ->count();
+        $antreanMenunggu = (int) Reservasi::find()
+            ->alias('r')
+            ->innerJoin('{{%jadwal_dokter}} jd', 'jd.id_jadwal = r.id_jadwal')
+            ->where(['jd.tanggal' => $today, 'r.status' => Reservasi::STATUS_MENUNGGU])
+            ->count();
 
-        $start = date('Y-m-d', strtotime('-14 days'));
-        $end = date('Y-m-d', strtotime('+7 days'));
-        $laporanService = new LaporanService();
-        $laporan = $laporanService->getLaporanKunjungan($start, $end);
-
+        $tampilkanSemua = $semua === '1' || $tanggal === '';
+        $tanggalFilter = $tampilkanSemua ? '' : Reservasi::normalizeTanggal($tanggal);
+        $search = trim((string) ($q ?? ''));
+        $data = Reservasi::cariUntukLoket($tanggalFilter, $tampilkanSemua, $search);
 
         return $this->render('index', [
-            'totalDokter' => $totalDokter,
-            'totalJadwal' => $totalJadwal,
-            'totalJadwalAktif' => $totalJadwalAktif,
-            'laporan' => $laporan,
+            'antreanHariIni' => $antreanHariIni,
+            'antreanTerjadwal' => $antreanTerjadwal,
+            'antreanMenunggu' => $antreanMenunggu,
+            'data' => $data,
+            'tanggal' => $tanggalFilter,
+            'semua' => $tampilkanSemua,
+            'q' => $search,
         ]);
     }
 
     /**
-     * Login Admin Klinik.
+     * Login Petugas Pendaftaran.
      */
     public function actionLogin(): string|Response
     {
@@ -117,7 +127,7 @@ class SiteController extends Controller
     }
 
     /**
-     * Logout Admin Klinik.
+     * Logout Petugas Pendaftaran.
      */
     public function actionLogout(): Response
     {

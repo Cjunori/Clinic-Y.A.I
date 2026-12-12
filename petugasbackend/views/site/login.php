@@ -68,10 +68,10 @@ $labelOptions = ['class' => 'form-label fw-semibold small'];
                         'template' => sprintf($htmlIcon, '<i class="fa-regular fa-envelope"></i>'),
                         'inputOptions' => [
                             'class' => 'form-control',
-                            'placeholder' => 'admin@yaiklinik.id',
+                            'placeholder' => 'petugas@yaiklinik.id',
                             'autofocus' => true,
                         ],
-                    ])->input('email')->label('Alamat Email Admin', $labelOptions) ?>
+                    ])->input('email')->label('Alamat Email Petugas', $labelOptions) ?>
                 </div>
 
                 <div class="mb-3">
@@ -91,15 +91,13 @@ $labelOptions = ['class' => 'form-label fw-semibold small'];
 
                 <div class="d-grid">
                     <?= Html::submitButton(
-                        'Masuk ke Portal Admin',
+                        'Masuk ke Portal Petugas',
                         [
                             'class' => 'btn login-btn btn-lg rounded-3 text-white',
                             'name' => 'login-button',
                         ],
                     ) ?>
                 </div>
-
-                 <div class="text-center small text-body-secondary">
 
                 <?php ActiveForm::end(); ?>
 
