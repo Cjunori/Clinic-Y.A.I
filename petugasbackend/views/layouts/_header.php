@@ -1,0 +1,69 @@
+<?php
+
+declare(strict_types=1);
+
+/** @var yii\web\View $this */
+
+use yii\bootstrap5\Nav;
+use yii\bootstrap5\NavBar;
+use yii\helpers\Html;
+
+$controllerId = Yii::$app->controller->id;
+$actionId = Yii::$app->controller->action->id;
+$isLoggedIn = !Yii::$app->user->isGuest;
+
+$items = [
+    [
+        'label' => 'Beranda',
+        'url' => ['/site/index'],
+        'visible' => $isLoggedIn,
+        'active' => $controllerId === 'site' && $actionId === 'index',
+    ],
+    [
+        'label' => 'Masuk',
+        'url' => ['/site/login'],
+        'visible' => Yii::$app->user->isGuest,
+    ],
+    [
+        'label' => 'Logout (' . Html::encode(Yii::$app->user->identity?->nama ?? '') . ')',
+        'url' => ['/site/logout'],
+        'linkOptions' => [
+            'data-method' => 'post',
+            'class' => 'logout',
+        ],
+        'visible' => $isLoggedIn,
+    ],
+];
+?>
+<header id="header">
+    <?php NavBar::begin(
+        [
+            'brandLabel' => Html::img(
+                '@web/images/logo-yai-klinik.svg',
+                [
+                    'alt' => 'Y.A.I KLINIK',
+                    'height' => 28,
+                    'class' => 'me-2 rounded-1',
+                ],
+            ) . Html::encode(Yii::$app->name),
+            'brandUrl' => Yii::$app->homeUrl,
+            'options' => ['class' => 'navbar-expand-md navbar-dark bg-dark yai-navbar fixed-top'],
+        ],
+    ) ?>
+    <?= Nav::widget(
+        [
+            'options' => ['class' => 'navbar-nav me-auto'],
+            'encodeLabels' => false,
+            'items' => $items,
+        ],
+    ) ?>
+    <?= Html::button(
+        '&#127769;',
+        [
+            'id' => 'theme-toggle',
+            'class' => 'btn btn-link nav-link fs-5 text-white',
+            'aria-label' => 'Switch to dark mode',
+        ],
+    ) ?>
+    <?php NavBar::end() ?>
+</header>

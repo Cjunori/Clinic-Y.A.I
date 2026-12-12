@@ -10,8 +10,12 @@ services:
       # Mount source-code for development
       - ./:/app
 
+  petugasBackend:
+    build: petugasBackend
+
   adminKlinik:
     build: adminKlinik
+
     ports:
       - 21080:80
     volumes:

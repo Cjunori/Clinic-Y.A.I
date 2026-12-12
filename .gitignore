@@ -45,12 +45,14 @@ phpunit.phar
 
 # ignore generated files
 
+
+/petugasBackend/web/index.php
+/petugasBackend/web/index-test.php
+/petugasBackend/web/robots.txt
 /pasien/web/index-test.php
 /pasien/web/robots.txt
 /adminKlinik/web/index-test.php
 /adminKlinik/web/robots.txt
-
-*.data
-
 /pasien/runtime
 /adminKlinik/runtime
+
