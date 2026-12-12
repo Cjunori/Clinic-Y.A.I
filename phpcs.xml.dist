@@ -6,10 +6,10 @@
     <arg name="basepath" value="."/>
 
     <!-- directories to check -->
-    <file>backend/assets</file>
-    <file>backend/controllers</file>
-    <file>backend/models</file>
-    <file>backend/views</file>
+    <file>petugasBackend/assets</file>
+    <file>petugasBackend/controllers</file>
+    <file>petugasBackend/models</file>
+    <file>petugasBackend/views</file>
     <file>common/fixtures</file>
     <file>common/mail</file>
     <file>common/models</file>

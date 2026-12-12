@@ -47,6 +47,6 @@ phpunit.phar
 /frontend/web/index.php
 /frontend/web/index-test.php
 /frontend/web/robots.txt
-/backend/web/index.php
-/backend/web/index-test.php
-/backend/web/robots.txt
+/petugasBackend/web/index.php
+/petugasBackend/web/index-test.php
+/petugasBackend/web/robots.txt

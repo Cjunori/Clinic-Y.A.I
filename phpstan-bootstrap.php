@@ -10,5 +10,5 @@ require_once __DIR__ . '/vendor/yiisoft/yii2/Yii.php';
 
 Yii::setAlias('@common', __DIR__ . '/common');
 Yii::setAlias('@frontend', __DIR__ . '/frontend');
-Yii::setAlias('@backend', __DIR__ . '/backend');
+Yii::setAlias('@petugasBackend', __DIR__ . '/petugasBackend');
 Yii::setAlias('@console', __DIR__ . '/console');

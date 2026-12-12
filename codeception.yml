@@ -2,7 +2,7 @@
 include:
     - common
     - frontend
-    - backend
+    - petugasBackend
 paths:
     output: console/runtime/output
 settings:
