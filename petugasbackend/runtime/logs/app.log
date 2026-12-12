@@ -1,0 +1,2056 @@
+2026-12-12 17:01:31 [::1][-][-][error][yii\web\HttpException:404] yii\base\InvalidRouteException: Unable to resolve the request "gii/default/view". in C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Module.php:556
+Stack trace:
+#0 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\web\Application.php(105): yii\base\Module->runAction('gii/default/vie...', Array)
+#1 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Application.php(382): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\web\index.php(19): yii\base\Application->run()
+#3 {main}
+
+Next yii\web\NotFoundHttpException: Halaman tidak ditemukan. in C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\web\Application.php:117
+Stack trace:
+#0 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Application.php(382): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\web\index.php(19): yii\base\Application->run()
+#2 {main}
+2026-12-12 17:01:30 [::1][-][-][info][application] $_GET = [
+    'r' => 'gii/default/view'
+    'id' => 'crud'
+]
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_identity-frontend' => '215a453aadc0f11fc1e52e82fca857cb7ab45167451521b014ffb788b6680db3a:2:{i:0;s:18:\"_identity-frontend\";i:1;s:47:\"[10,\"-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G\",2592000]\";}'
+    '_identity-backend' => 'e6610987769f45e6f7d41573b8d1c67d8054f319b77a98f41be19e178c1e94a9a:2:{i:0;s:17:\"_identity-backend\";i:1;s:46:\"[1,\"pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy\",2592000]\";}'
+    '_identity-adminKlinik' => 'a46383121edcfd74faef80c56c794cf5e622c15f23705ceed2b1eb0563047ab3a:2:{i:0;s:21:\"_identity-adminKlinik\";i:1;s:46:\"[1,\"pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy\",2592000]\";}'
+    '_identity-pasien' => '2873d03647e4e9250ce0d48b84ab3a363f3d4282dbbc0d4b233607115229ba4fa:2:{i:0;s:16:\"_identity-pasien\";i:1;s:47:\"[11,\"fZqiYY3mkqrB06U8zlw2lQi6moxbrZSM\",2592000]\";}'
+]
+
+$_SERVER = [
+    'MIBDIRS' => 'C:/xampp/php/extras/mibs'
+    'MYSQL_HOME' => '\\xampp\\mysql\\bin'
+    'OPENSSL_CONF' => 'C:/xampp/apache/bin/openssl.cnf'
+    'PHP_PEAR_SYSCONF_DIR' => '\\xampp\\php'
+    'PHPRC' => '\\xampp\\php'
+    'TMP' => '\\xampp\\tmp'
+    'HTTP_HOST' => 'localhost:8082'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_COOKIE' => '_identity-frontend=215a453aadc0f11fc1e52e82fca857cb7ab45167451521b014ffb788b6680db3a%3A2%3A%7Bi%3A0%3Bs%3A18%3A%22_identity-frontend%22%3Bi%3A1%3Bs%3A47%3A%22%5B10%2C%22-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G%22%2C2592000%5D%22%3B%7D; _identity-backend=e6610987769f45e6f7d41573b8d1c67d8054f319b77a98f41be19e178c1e94a9a%3A2%3A%7Bi%3A0%3Bs%3A17%3A%22_identity-backend%22%3Bi%3A1%3Bs%3A46%3A%22%5B1%2C%22pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy%22%2C2592000%5D%22%3B%7D; _identity-adminKlinik=a46383121edcfd74faef80c56c794cf5e622c15f23705ceed2b1eb0563047ab3a%3A2%3A%7Bi%3A0%3Bs%3A21%3A%22_identity-adminKlinik%22%3Bi%3A1%3Bs%3A46%3A%22%5B1%2C%22pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy%22%2C2592000%5D%22%3B%7D; _identity-pasien=2873d03647e4e9250ce0d48b84ab3a363f3d4282dbbc0d4b233607115229ba4fa%3A2%3A%7Bi%3A0%3Bs%3A16%3A%22_identity-pasien%22%3Bi%3A1%3Bs%3A47%3A%22%5B11%2C%22fZqiYY3mkqrB06U8zlw2lQi6moxbrZSM%22%2C2592000%5D%22%3B%7D'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_PRIORITY' => 'u=0, i'
+    'PATH' => 'C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Windows\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files\\nodejs\\;C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn\\;C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\;C:\\Program Files\\dotnet\\;C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\;C:\\Program Files\\WSL\\;C:\\Program Files\\Git\\cmd;C:\\WINDOWS\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'COMSPEC' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'WINDIR' => 'C:\\WINDOWS'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 Server at localhost Port 8082</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '8082'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'SERVER_ADMIN' => 'postmaster@localhost'
+    'SCRIPT_FILENAME' => 'C:/xampp/htdocs/Clinic-Y.A.I/petugasbackend/web/index.php'
+    'REMOTE_PORT' => '58548'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => 'r=gii%2Fdefault%2Fview&id=crud'
+    'REQUEST_URI' => '/Clinic-Y.A.I/petugasBackend/web/index.php?r=gii%2Fdefault%2Fview&id=crud'
+    'SCRIPT_NAME' => '/Clinic-Y.A.I/petugasBackend/web/index.php'
+    'PHP_SELF' => '/Clinic-Y.A.I/petugasBackend/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1797091290.3846
+    'REQUEST_TIME' => 1797091290
+]
+2026-12-12 17:01:53 [::1][-][-][error][yii\web\HttpException:404] yii\base\InvalidRouteException: Unable to resolve the request "gii". in C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Module.php:556
+Stack trace:
+#0 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\web\Application.php(105): yii\base\Module->runAction('gii', Array)
+#1 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Application.php(382): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\web\index.php(19): yii\base\Application->run()
+#3 {main}
+
+Next yii\web\NotFoundHttpException: Halaman tidak ditemukan. in C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\web\Application.php:117
+Stack trace:
+#0 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Application.php(382): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\web\index.php(19): yii\base\Application->run()
+#2 {main}
+2026-12-12 17:01:53 [::1][-][-][info][application] $_GET = [
+    'r' => 'gii'
+]
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_identity-frontend' => '215a453aadc0f11fc1e52e82fca857cb7ab45167451521b014ffb788b6680db3a:2:{i:0;s:18:\"_identity-frontend\";i:1;s:47:\"[10,\"-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G\",2592000]\";}'
+    '_identity-backend' => 'e6610987769f45e6f7d41573b8d1c67d8054f319b77a98f41be19e178c1e94a9a:2:{i:0;s:17:\"_identity-backend\";i:1;s:46:\"[1,\"pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy\",2592000]\";}'
+    '_identity-adminKlinik' => 'a46383121edcfd74faef80c56c794cf5e622c15f23705ceed2b1eb0563047ab3a:2:{i:0;s:21:\"_identity-adminKlinik\";i:1;s:46:\"[1,\"pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy\",2592000]\";}'
+    '_identity-pasien' => '2873d03647e4e9250ce0d48b84ab3a363f3d4282dbbc0d4b233607115229ba4fa:2:{i:0;s:16:\"_identity-pasien\";i:1;s:47:\"[11,\"fZqiYY3mkqrB06U8zlw2lQi6moxbrZSM\",2592000]\";}'
+    '_csrf-petugasBackend' => 'f1267da435c083910e4720adb220dfbde416a4aac66b26e98676460c68bb4027a:2:{i:0;s:20:\"_csrf-petugasBackend\";i:1;s:32:\"AOvDojl6W81BveTFssUXGtnmWYscN7pF\";}'
+]
+
+$_SERVER = [
+    'MIBDIRS' => 'C:/xampp/php/extras/mibs'
+    'MYSQL_HOME' => '\\xampp\\mysql\\bin'
+    'OPENSSL_CONF' => 'C:/xampp/apache/bin/openssl.cnf'
+    'PHP_PEAR_SYSCONF_DIR' => '\\xampp\\php'
+    'PHPRC' => '\\xampp\\php'
+    'TMP' => '\\xampp\\tmp'
+    'HTTP_HOST' => 'localhost:8082'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_COOKIE' => '_identity-frontend=215a453aadc0f11fc1e52e82fca857cb7ab45167451521b014ffb788b6680db3a%3A2%3A%7Bi%3A0%3Bs%3A18%3A%22_identity-frontend%22%3Bi%3A1%3Bs%3A47%3A%22%5B10%2C%22-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G%22%2C2592000%5D%22%3B%7D; _identity-backend=e6610987769f45e6f7d41573b8d1c67d8054f319b77a98f41be19e178c1e94a9a%3A2%3A%7Bi%3A0%3Bs%3A17%3A%22_identity-backend%22%3Bi%3A1%3Bs%3A46%3A%22%5B1%2C%22pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy%22%2C2592000%5D%22%3B%7D; _identity-adminKlinik=a46383121edcfd74faef80c56c794cf5e622c15f23705ceed2b1eb0563047ab3a%3A2%3A%7Bi%3A0%3Bs%3A21%3A%22_identity-adminKlinik%22%3Bi%3A1%3Bs%3A46%3A%22%5B1%2C%22pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy%22%2C2592000%5D%22%3B%7D; _identity-pasien=2873d03647e4e9250ce0d48b84ab3a363f3d4282dbbc0d4b233607115229ba4fa%3A2%3A%7Bi%3A0%3Bs%3A16%3A%22_identity-pasien%22%3Bi%3A1%3Bs%3A47%3A%22%5B11%2C%22fZqiYY3mkqrB06U8zlw2lQi6moxbrZSM%22%2C2592000%5D%22%3B%7D; _csrf-petugasBackend=f1267da435c083910e4720adb220dfbde416a4aac66b26e98676460c68bb4027a%3A2%3A%7Bi%3A0%3Bs%3A20%3A%22_csrf-petugasBackend%22%3Bi%3A1%3Bs%3A32%3A%22AOvDojl6W81BveTFssUXGtnmWYscN7pF%22%3B%7D'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_PRIORITY' => 'u=0, i'
+    'PATH' => 'C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Windows\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files\\nodejs\\;C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn\\;C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\;C:\\Program Files\\dotnet\\;C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\;C:\\Program Files\\WSL\\;C:\\Program Files\\Git\\cmd;C:\\WINDOWS\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'COMSPEC' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'WINDIR' => 'C:\\WINDOWS'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 Server at localhost Port 8082</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '8082'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'SERVER_ADMIN' => 'postmaster@localhost'
+    'SCRIPT_FILENAME' => 'C:/xampp/htdocs/Clinic-Y.A.I/petugasbackend/web/index.php'
+    'REMOTE_PORT' => '58550'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => 'r=gii'
+    'REQUEST_URI' => '/Clinic-Y.A.I/petugasBackend/web/index.php?r=gii'
+    'SCRIPT_NAME' => '/Clinic-Y.A.I/petugasBackend/web/index.php'
+    'PHP_SELF' => '/Clinic-Y.A.I/petugasBackend/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1797091313.6959
+    'REQUEST_TIME' => 1797091313
+]
+2026-12-12 17:06:30 [::1][-][oqjk1n7iro189cugrcntf0sd6f][error][yii\web\HttpException:404] yii\base\InvalidRouteException: Unable to resolve the request: site/signup in C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Controller.php:153
+Stack trace:
+#0 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Module.php(547): yii\base\Controller->runAction('signup', Array)
+#1 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\web\Application.php(105): yii\base\Module->runAction('site/signup', Array)
+#2 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Application.php(382): yii\web\Application->handleRequest(Object(yii\web\Request))
+#3 C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\web\index.php(19): yii\base\Application->run()
+#4 {main}
+
+Next yii\web\NotFoundHttpException: Halaman tidak ditemukan. in C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\web\Application.php:117
+Stack trace:
+#0 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Application.php(382): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\web\index.php(19): yii\base\Application->run()
+#2 {main}
+2026-12-12 17:06:30 [::1][-][oqjk1n7iro189cugrcntf0sd6f][info][application] $_GET = [
+    'r' => 'site/signup'
+]
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_identity-frontend' => '215a453aadc0f11fc1e52e82fca857cb7ab45167451521b014ffb788b6680db3a:2:{i:0;s:18:\"_identity-frontend\";i:1;s:47:\"[10,\"-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G\",2592000]\";}'
+    '_identity-backend' => 'e6610987769f45e6f7d41573b8d1c67d8054f319b77a98f41be19e178c1e94a9a:2:{i:0;s:17:\"_identity-backend\";i:1;s:46:\"[1,\"pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy\",2592000]\";}'
+    '_identity-adminKlinik' => 'a46383121edcfd74faef80c56c794cf5e622c15f23705ceed2b1eb0563047ab3a:2:{i:0;s:21:\"_identity-adminKlinik\";i:1;s:46:\"[1,\"pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy\",2592000]\";}'
+    '_csrf-petugasBackend' => 'f1267da435c083910e4720adb220dfbde416a4aac66b26e98676460c68bb4027a:2:{i:0;s:20:\"_csrf-petugasBackend\";i:1;s:32:\"AOvDojl6W81BveTFssUXGtnmWYscN7pF\";}'
+    'yai-petugas-pendaftaran' => 'oqjk1n7iro189cugrcntf0sd6f'
+    'yai-klinik-pasien' => 'm6rgn57c2a8ng1rqpbikrmpkjj'
+    '_csrf-pasien' => '73dc4f645c64861a83efdce0621a56f67f01d257f0db413ed32049ebc3ec7ba8a:2:{i:0;s:12:\"_csrf-pasien\";i:1;s:32:\"Zaz9RYWi33nxC9URaGWACJnVvjX216AD\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__returnUrl' => 'http://localhost:8082/Clinic-Y.A.I/petugasBackend/web/index.php'
+]
+
+$_SERVER = [
+    'MIBDIRS' => 'C:/xampp/php/extras/mibs'
+    'MYSQL_HOME' => '\\xampp\\mysql\\bin'
+    'OPENSSL_CONF' => 'C:/xampp/apache/bin/openssl.cnf'
+    'PHP_PEAR_SYSCONF_DIR' => '\\xampp\\php'
+    'PHPRC' => '\\xampp\\php'
+    'TMP' => '\\xampp\\tmp'
+    'HTTP_HOST' => 'localhost:8082'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_COOKIE' => '_identity-frontend=215a453aadc0f11fc1e52e82fca857cb7ab45167451521b014ffb788b6680db3a%3A2%3A%7Bi%3A0%3Bs%3A18%3A%22_identity-frontend%22%3Bi%3A1%3Bs%3A47%3A%22%5B10%2C%22-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G%22%2C2592000%5D%22%3B%7D; _identity-backend=e6610987769f45e6f7d41573b8d1c67d8054f319b77a98f41be19e178c1e94a9a%3A2%3A%7Bi%3A0%3Bs%3A17%3A%22_identity-backend%22%3Bi%3A1%3Bs%3A46%3A%22%5B1%2C%22pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy%22%2C2592000%5D%22%3B%7D; _identity-adminKlinik=a46383121edcfd74faef80c56c794cf5e622c15f23705ceed2b1eb0563047ab3a%3A2%3A%7Bi%3A0%3Bs%3A21%3A%22_identity-adminKlinik%22%3Bi%3A1%3Bs%3A46%3A%22%5B1%2C%22pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy%22%2C2592000%5D%22%3B%7D; _csrf-petugasBackend=f1267da435c083910e4720adb220dfbde416a4aac66b26e98676460c68bb4027a%3A2%3A%7Bi%3A0%3Bs%3A20%3A%22_csrf-petugasBackend%22%3Bi%3A1%3Bs%3A32%3A%22AOvDojl6W81BveTFssUXGtnmWYscN7pF%22%3B%7D; yai-petugas-pendaftaran=oqjk1n7iro189cugrcntf0sd6f; yai-klinik-pasien=m6rgn57c2a8ng1rqpbikrmpkjj; _csrf-pasien=73dc4f645c64861a83efdce0621a56f67f01d257f0db413ed32049ebc3ec7ba8a%3A2%3A%7Bi%3A0%3Bs%3A12%3A%22_csrf-pasien%22%3Bi%3A1%3Bs%3A32%3A%22Zaz9RYWi33nxC9URaGWACJnVvjX216AD%22%3B%7D'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_PRIORITY' => 'u=0, i'
+    'PATH' => 'C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Windows\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files\\nodejs\\;C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn\\;C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\;C:\\Program Files\\dotnet\\;C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\;C:\\Program Files\\WSL\\;C:\\Program Files\\Git\\cmd;C:\\WINDOWS\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'COMSPEC' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'WINDIR' => 'C:\\WINDOWS'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 Server at localhost Port 8082</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '8082'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'SERVER_ADMIN' => 'postmaster@localhost'
+    'SCRIPT_FILENAME' => 'C:/xampp/htdocs/Clinic-Y.A.I/petugasbackend/web/index.php'
+    'REMOTE_PORT' => '60901'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => 'r=site%2Fsignup'
+    'REQUEST_URI' => '/Clinic-Y.A.I/petugasBackend/web/index.php?r=site%2Fsignup'
+    'SCRIPT_NAME' => '/Clinic-Y.A.I/petugasBackend/web/index.php'
+    'PHP_SELF' => '/Clinic-Y.A.I/petugasBackend/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1797091590.2792
+    'REQUEST_TIME' => 1797091590
+]
+2026-12-12 17:07:48 [::1][-][oqjk1n7iro189cugrcntf0sd6f][error][yii\web\HttpException:404] yii\base\InvalidRouteException: Unable to resolve the request: site/signup in C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Controller.php:153
+Stack trace:
+#0 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Module.php(547): yii\base\Controller->runAction('signup', Array)
+#1 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\web\Application.php(105): yii\base\Module->runAction('site/signup', Array)
+#2 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Application.php(382): yii\web\Application->handleRequest(Object(yii\web\Request))
+#3 C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\web\index.php(19): yii\base\Application->run()
+#4 {main}
+
+Next yii\web\NotFoundHttpException: Halaman tidak ditemukan. in C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\web\Application.php:117
+Stack trace:
+#0 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Application.php(382): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\web\index.php(19): yii\base\Application->run()
+#2 {main}
+2026-12-12 17:07:48 [::1][-][oqjk1n7iro189cugrcntf0sd6f][info][application] $_GET = [
+    'r' => 'site/signup'
+]
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_identity-frontend' => '215a453aadc0f11fc1e52e82fca857cb7ab45167451521b014ffb788b6680db3a:2:{i:0;s:18:\"_identity-frontend\";i:1;s:47:\"[10,\"-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G\",2592000]\";}'
+    '_identity-backend' => 'e6610987769f45e6f7d41573b8d1c67d8054f319b77a98f41be19e178c1e94a9a:2:{i:0;s:17:\"_identity-backend\";i:1;s:46:\"[1,\"pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy\",2592000]\";}'
+    '_identity-adminKlinik' => 'a46383121edcfd74faef80c56c794cf5e622c15f23705ceed2b1eb0563047ab3a:2:{i:0;s:21:\"_identity-adminKlinik\";i:1;s:46:\"[1,\"pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy\",2592000]\";}'
+    '_csrf-petugasBackend' => 'f1267da435c083910e4720adb220dfbde416a4aac66b26e98676460c68bb4027a:2:{i:0;s:20:\"_csrf-petugasBackend\";i:1;s:32:\"AOvDojl6W81BveTFssUXGtnmWYscN7pF\";}'
+    'yai-petugas-pendaftaran' => 'oqjk1n7iro189cugrcntf0sd6f'
+    'yai-klinik-pasien' => 'm6rgn57c2a8ng1rqpbikrmpkjj'
+    '_csrf-pasien' => '73dc4f645c64861a83efdce0621a56f67f01d257f0db413ed32049ebc3ec7ba8a:2:{i:0;s:12:\"_csrf-pasien\";i:1;s:32:\"Zaz9RYWi33nxC9URaGWACJnVvjX216AD\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__returnUrl' => 'http://localhost:8082/Clinic-Y.A.I/petugasBackend/web/index.php'
+]
+
+$_SERVER = [
+    'MIBDIRS' => 'C:/xampp/php/extras/mibs'
+    'MYSQL_HOME' => '\\xampp\\mysql\\bin'
+    'OPENSSL_CONF' => 'C:/xampp/apache/bin/openssl.cnf'
+    'PHP_PEAR_SYSCONF_DIR' => '\\xampp\\php'
+    'PHPRC' => '\\xampp\\php'
+    'TMP' => '\\xampp\\tmp'
+    'HTTP_HOST' => 'localhost:8082'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_COOKIE' => '_identity-frontend=215a453aadc0f11fc1e52e82fca857cb7ab45167451521b014ffb788b6680db3a%3A2%3A%7Bi%3A0%3Bs%3A18%3A%22_identity-frontend%22%3Bi%3A1%3Bs%3A47%3A%22%5B10%2C%22-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G%22%2C2592000%5D%22%3B%7D; _identity-backend=e6610987769f45e6f7d41573b8d1c67d8054f319b77a98f41be19e178c1e94a9a%3A2%3A%7Bi%3A0%3Bs%3A17%3A%22_identity-backend%22%3Bi%3A1%3Bs%3A46%3A%22%5B1%2C%22pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy%22%2C2592000%5D%22%3B%7D; _identity-adminKlinik=a46383121edcfd74faef80c56c794cf5e622c15f23705ceed2b1eb0563047ab3a%3A2%3A%7Bi%3A0%3Bs%3A21%3A%22_identity-adminKlinik%22%3Bi%3A1%3Bs%3A46%3A%22%5B1%2C%22pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy%22%2C2592000%5D%22%3B%7D; _csrf-petugasBackend=f1267da435c083910e4720adb220dfbde416a4aac66b26e98676460c68bb4027a%3A2%3A%7Bi%3A0%3Bs%3A20%3A%22_csrf-petugasBackend%22%3Bi%3A1%3Bs%3A32%3A%22AOvDojl6W81BveTFssUXGtnmWYscN7pF%22%3B%7D; yai-petugas-pendaftaran=oqjk1n7iro189cugrcntf0sd6f; yai-klinik-pasien=m6rgn57c2a8ng1rqpbikrmpkjj; _csrf-pasien=73dc4f645c64861a83efdce0621a56f67f01d257f0db413ed32049ebc3ec7ba8a%3A2%3A%7Bi%3A0%3Bs%3A12%3A%22_csrf-pasien%22%3Bi%3A1%3Bs%3A32%3A%22Zaz9RYWi33nxC9URaGWACJnVvjX216AD%22%3B%7D'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_PRIORITY' => 'u=0, i'
+    'PATH' => 'C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Windows\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files\\nodejs\\;C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn\\;C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\;C:\\Program Files\\dotnet\\;C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\;C:\\Program Files\\WSL\\;C:\\Program Files\\Git\\cmd;C:\\WINDOWS\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'COMSPEC' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'WINDIR' => 'C:\\WINDOWS'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 Server at localhost Port 8082</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '8082'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'SERVER_ADMIN' => 'postmaster@localhost'
+    'SCRIPT_FILENAME' => 'C:/xampp/htdocs/Clinic-Y.A.I/petugasbackend/web/index.php'
+    'REMOTE_PORT' => '60910'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => 'r=site%2Fsignup'
+    'REQUEST_URI' => '/Clinic-Y.A.I/petugasBackend/web/index.php?r=site%2Fsignup'
+    'SCRIPT_NAME' => '/Clinic-Y.A.I/petugasBackend/web/index.php'
+    'PHP_SELF' => '/Clinic-Y.A.I/petugasBackend/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1797091668.8492
+    'REQUEST_TIME' => 1797091668
+]
+2026-12-12 17:14:13 [::1][-][oqjk1n7iro189cugrcntf0sd6f][error][yii\web\HttpException:404] yii\base\InvalidRouteException: Unable to resolve the request: site/signup in C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Controller.php:153
+Stack trace:
+#0 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Module.php(547): yii\base\Controller->runAction('signup', Array)
+#1 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\web\Application.php(105): yii\base\Module->runAction('site/signup', Array)
+#2 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Application.php(382): yii\web\Application->handleRequest(Object(yii\web\Request))
+#3 C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\web\index.php(19): yii\base\Application->run()
+#4 {main}
+
+Next yii\web\NotFoundHttpException: Halaman tidak ditemukan. in C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\web\Application.php:117
+Stack trace:
+#0 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Application.php(382): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\web\index.php(19): yii\base\Application->run()
+#2 {main}
+2026-12-12 17:14:13 [::1][-][oqjk1n7iro189cugrcntf0sd6f][info][application] $_GET = [
+    'r' => 'site/signup'
+]
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_identity-frontend' => '215a453aadc0f11fc1e52e82fca857cb7ab45167451521b014ffb788b6680db3a:2:{i:0;s:18:\"_identity-frontend\";i:1;s:47:\"[10,\"-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G\",2592000]\";}'
+    '_identity-backend' => 'e6610987769f45e6f7d41573b8d1c67d8054f319b77a98f41be19e178c1e94a9a:2:{i:0;s:17:\"_identity-backend\";i:1;s:46:\"[1,\"pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy\",2592000]\";}'
+    '_identity-adminKlinik' => 'a46383121edcfd74faef80c56c794cf5e622c15f23705ceed2b1eb0563047ab3a:2:{i:0;s:21:\"_identity-adminKlinik\";i:1;s:46:\"[1,\"pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy\",2592000]\";}'
+    '_csrf-petugasBackend' => 'f1267da435c083910e4720adb220dfbde416a4aac66b26e98676460c68bb4027a:2:{i:0;s:20:\"_csrf-petugasBackend\";i:1;s:32:\"AOvDojl6W81BveTFssUXGtnmWYscN7pF\";}'
+    'yai-petugas-pendaftaran' => 'oqjk1n7iro189cugrcntf0sd6f'
+    'yai-klinik-pasien' => 'm6rgn57c2a8ng1rqpbikrmpkjj'
+    '_csrf-pasien' => '73dc4f645c64861a83efdce0621a56f67f01d257f0db413ed32049ebc3ec7ba8a:2:{i:0;s:12:\"_csrf-pasien\";i:1;s:32:\"Zaz9RYWi33nxC9URaGWACJnVvjX216AD\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__returnUrl' => 'http://localhost:8082/Clinic-Y.A.I/petugasBackend/web/index.php'
+]
+
+$_SERVER = [
+    'MIBDIRS' => 'C:/xampp/php/extras/mibs'
+    'MYSQL_HOME' => '\\xampp\\mysql\\bin'
+    'OPENSSL_CONF' => 'C:/xampp/apache/bin/openssl.cnf'
+    'PHP_PEAR_SYSCONF_DIR' => '\\xampp\\php'
+    'PHPRC' => '\\xampp\\php'
+    'TMP' => '\\xampp\\tmp'
+    'HTTP_HOST' => 'localhost:8082'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_COOKIE' => '_identity-frontend=215a453aadc0f11fc1e52e82fca857cb7ab45167451521b014ffb788b6680db3a%3A2%3A%7Bi%3A0%3Bs%3A18%3A%22_identity-frontend%22%3Bi%3A1%3Bs%3A47%3A%22%5B10%2C%22-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G%22%2C2592000%5D%22%3B%7D; _identity-backend=e6610987769f45e6f7d41573b8d1c67d8054f319b77a98f41be19e178c1e94a9a%3A2%3A%7Bi%3A0%3Bs%3A17%3A%22_identity-backend%22%3Bi%3A1%3Bs%3A46%3A%22%5B1%2C%22pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy%22%2C2592000%5D%22%3B%7D; _identity-adminKlinik=a46383121edcfd74faef80c56c794cf5e622c15f23705ceed2b1eb0563047ab3a%3A2%3A%7Bi%3A0%3Bs%3A21%3A%22_identity-adminKlinik%22%3Bi%3A1%3Bs%3A46%3A%22%5B1%2C%22pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy%22%2C2592000%5D%22%3B%7D; _csrf-petugasBackend=f1267da435c083910e4720adb220dfbde416a4aac66b26e98676460c68bb4027a%3A2%3A%7Bi%3A0%3Bs%3A20%3A%22_csrf-petugasBackend%22%3Bi%3A1%3Bs%3A32%3A%22AOvDojl6W81BveTFssUXGtnmWYscN7pF%22%3B%7D; yai-petugas-pendaftaran=oqjk1n7iro189cugrcntf0sd6f; yai-klinik-pasien=m6rgn57c2a8ng1rqpbikrmpkjj; _csrf-pasien=73dc4f645c64861a83efdce0621a56f67f01d257f0db413ed32049ebc3ec7ba8a%3A2%3A%7Bi%3A0%3Bs%3A12%3A%22_csrf-pasien%22%3Bi%3A1%3Bs%3A32%3A%22Zaz9RYWi33nxC9URaGWACJnVvjX216AD%22%3B%7D'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_PRIORITY' => 'u=0, i'
+    'PATH' => 'C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Windows\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files\\nodejs\\;C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn\\;C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\;C:\\Program Files\\dotnet\\;C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\;C:\\Program Files\\WSL\\;C:\\Program Files\\Git\\cmd;C:\\WINDOWS\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'COMSPEC' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'WINDIR' => 'C:\\WINDOWS'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 Server at localhost Port 8082</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '8082'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'SERVER_ADMIN' => 'postmaster@localhost'
+    'SCRIPT_FILENAME' => 'C:/xampp/htdocs/Clinic-Y.A.I/petugasbackend/web/index.php'
+    'REMOTE_PORT' => '62976'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => 'r=site%2Fsignup'
+    'REQUEST_URI' => '/Clinic-Y.A.I/petugasBackend/web/index.php?r=site%2Fsignup'
+    'SCRIPT_NAME' => '/Clinic-Y.A.I/petugasBackend/web/index.php'
+    'PHP_SELF' => '/Clinic-Y.A.I/petugasBackend/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1797092052.9845
+    'REQUEST_TIME' => 1797092052
+]
+2026-12-12 17:15:24 [::1][-][oqjk1n7iro189cugrcntf0sd6f][error][yii\web\HttpException:404] yii\base\InvalidRouteException: Unable to resolve the request "site%2signup". in C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Module.php:556
+Stack trace:
+#0 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\web\Application.php(105): yii\base\Module->runAction('site%2signup', Array)
+#1 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Application.php(382): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\web\index.php(19): yii\base\Application->run()
+#3 {main}
+
+Next yii\web\NotFoundHttpException: Halaman tidak ditemukan. in C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\web\Application.php:117
+Stack trace:
+#0 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Application.php(382): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\web\index.php(19): yii\base\Application->run()
+#2 {main}
+2026-12-12 17:15:24 [::1][-][oqjk1n7iro189cugrcntf0sd6f][info][application] $_GET = [
+    'r' => 'site%2signup'
+]
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_identity-frontend' => '215a453aadc0f11fc1e52e82fca857cb7ab45167451521b014ffb788b6680db3a:2:{i:0;s:18:\"_identity-frontend\";i:1;s:47:\"[10,\"-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G\",2592000]\";}'
+    '_identity-backend' => 'e6610987769f45e6f7d41573b8d1c67d8054f319b77a98f41be19e178c1e94a9a:2:{i:0;s:17:\"_identity-backend\";i:1;s:46:\"[1,\"pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy\",2592000]\";}'
+    '_identity-adminKlinik' => 'a46383121edcfd74faef80c56c794cf5e622c15f23705ceed2b1eb0563047ab3a:2:{i:0;s:21:\"_identity-adminKlinik\";i:1;s:46:\"[1,\"pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy\",2592000]\";}'
+    '_csrf-petugasBackend' => 'f1267da435c083910e4720adb220dfbde416a4aac66b26e98676460c68bb4027a:2:{i:0;s:20:\"_csrf-petugasBackend\";i:1;s:32:\"AOvDojl6W81BveTFssUXGtnmWYscN7pF\";}'
+    'yai-petugas-pendaftaran' => 'oqjk1n7iro189cugrcntf0sd6f'
+    'yai-klinik-pasien' => 'm6rgn57c2a8ng1rqpbikrmpkjj'
+    '_csrf-pasien' => '73dc4f645c64861a83efdce0621a56f67f01d257f0db413ed32049ebc3ec7ba8a:2:{i:0;s:12:\"_csrf-pasien\";i:1;s:32:\"Zaz9RYWi33nxC9URaGWACJnVvjX216AD\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__returnUrl' => 'http://localhost:8082/Clinic-Y.A.I/petugasBackend/web/index.php'
+]
+
+$_SERVER = [
+    'MIBDIRS' => 'C:/xampp/php/extras/mibs'
+    'MYSQL_HOME' => '\\xampp\\mysql\\bin'
+    'OPENSSL_CONF' => 'C:/xampp/apache/bin/openssl.cnf'
+    'PHP_PEAR_SYSCONF_DIR' => '\\xampp\\php'
+    'PHPRC' => '\\xampp\\php'
+    'TMP' => '\\xampp\\tmp'
+    'HTTP_HOST' => 'localhost:8082'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_COOKIE' => '_identity-frontend=215a453aadc0f11fc1e52e82fca857cb7ab45167451521b014ffb788b6680db3a%3A2%3A%7Bi%3A0%3Bs%3A18%3A%22_identity-frontend%22%3Bi%3A1%3Bs%3A47%3A%22%5B10%2C%22-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G%22%2C2592000%5D%22%3B%7D; _identity-backend=e6610987769f45e6f7d41573b8d1c67d8054f319b77a98f41be19e178c1e94a9a%3A2%3A%7Bi%3A0%3Bs%3A17%3A%22_identity-backend%22%3Bi%3A1%3Bs%3A46%3A%22%5B1%2C%22pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy%22%2C2592000%5D%22%3B%7D; _identity-adminKlinik=a46383121edcfd74faef80c56c794cf5e622c15f23705ceed2b1eb0563047ab3a%3A2%3A%7Bi%3A0%3Bs%3A21%3A%22_identity-adminKlinik%22%3Bi%3A1%3Bs%3A46%3A%22%5B1%2C%22pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy%22%2C2592000%5D%22%3B%7D; _csrf-petugasBackend=f1267da435c083910e4720adb220dfbde416a4aac66b26e98676460c68bb4027a%3A2%3A%7Bi%3A0%3Bs%3A20%3A%22_csrf-petugasBackend%22%3Bi%3A1%3Bs%3A32%3A%22AOvDojl6W81BveTFssUXGtnmWYscN7pF%22%3B%7D; yai-petugas-pendaftaran=oqjk1n7iro189cugrcntf0sd6f; yai-klinik-pasien=m6rgn57c2a8ng1rqpbikrmpkjj; _csrf-pasien=73dc4f645c64861a83efdce0621a56f67f01d257f0db413ed32049ebc3ec7ba8a%3A2%3A%7Bi%3A0%3Bs%3A12%3A%22_csrf-pasien%22%3Bi%3A1%3Bs%3A32%3A%22Zaz9RYWi33nxC9URaGWACJnVvjX216AD%22%3B%7D'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_PRIORITY' => 'u=0, i'
+    'PATH' => 'C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Windows\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files\\nodejs\\;C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn\\;C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\;C:\\Program Files\\dotnet\\;C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\;C:\\Program Files\\WSL\\;C:\\Program Files\\Git\\cmd;C:\\WINDOWS\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'COMSPEC' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'WINDIR' => 'C:\\WINDOWS'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 Server at localhost Port 8082</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '8082'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'SERVER_ADMIN' => 'postmaster@localhost'
+    'SCRIPT_FILENAME' => 'C:/xampp/htdocs/Clinic-Y.A.I/petugasbackend/web/index.php'
+    'REMOTE_PORT' => '54181'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => 'r=site%2signup'
+    'REQUEST_URI' => '/Clinic-Y.A.I/petugasBackend/web/index.php?r=site%2signup'
+    'SCRIPT_NAME' => '/Clinic-Y.A.I/petugasBackend/web/index.php'
+    'PHP_SELF' => '/Clinic-Y.A.I/petugasBackend/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1797092124.2577
+    'REQUEST_TIME' => 1797092124
+]
+2026-12-12 17:18:26 [::1][-][oqjk1n7iro189cugrcntf0sd6f][error][yii\web\HttpException:404] yii\base\InvalidRouteException: Unable to resolve the request "gii". in C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Module.php:556
+Stack trace:
+#0 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\web\Application.php(105): yii\base\Module->runAction('gii', Array)
+#1 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Application.php(382): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\web\index.php(19): yii\base\Application->run()
+#3 {main}
+
+Next yii\web\NotFoundHttpException: Halaman tidak ditemukan. in C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\web\Application.php:117
+Stack trace:
+#0 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Application.php(382): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\web\index.php(19): yii\base\Application->run()
+#2 {main}
+2026-12-12 17:18:26 [::1][-][oqjk1n7iro189cugrcntf0sd6f][info][application] $_GET = [
+    'r' => 'gii'
+]
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_identity-frontend' => '215a453aadc0f11fc1e52e82fca857cb7ab45167451521b014ffb788b6680db3a:2:{i:0;s:18:\"_identity-frontend\";i:1;s:47:\"[10,\"-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G\",2592000]\";}'
+    '_identity-backend' => 'e6610987769f45e6f7d41573b8d1c67d8054f319b77a98f41be19e178c1e94a9a:2:{i:0;s:17:\"_identity-backend\";i:1;s:46:\"[1,\"pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy\",2592000]\";}'
+    '_identity-adminKlinik' => 'a46383121edcfd74faef80c56c794cf5e622c15f23705ceed2b1eb0563047ab3a:2:{i:0;s:21:\"_identity-adminKlinik\";i:1;s:46:\"[1,\"pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy\",2592000]\";}'
+    '_csrf-petugasBackend' => 'f1267da435c083910e4720adb220dfbde416a4aac66b26e98676460c68bb4027a:2:{i:0;s:20:\"_csrf-petugasBackend\";i:1;s:32:\"AOvDojl6W81BveTFssUXGtnmWYscN7pF\";}'
+    'yai-petugas-pendaftaran' => 'oqjk1n7iro189cugrcntf0sd6f'
+    'yai-klinik-pasien' => 'm6rgn57c2a8ng1rqpbikrmpkjj'
+    '_csrf-pasien' => '73dc4f645c64861a83efdce0621a56f67f01d257f0db413ed32049ebc3ec7ba8a:2:{i:0;s:12:\"_csrf-pasien\";i:1;s:32:\"Zaz9RYWi33nxC9URaGWACJnVvjX216AD\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__returnUrl' => 'http://localhost:8082/Clinic-Y.A.I/petugasBackend/web/index.php'
+]
+
+$_SERVER = [
+    'MIBDIRS' => 'C:/xampp/php/extras/mibs'
+    'MYSQL_HOME' => '\\xampp\\mysql\\bin'
+    'OPENSSL_CONF' => 'C:/xampp/apache/bin/openssl.cnf'
+    'PHP_PEAR_SYSCONF_DIR' => '\\xampp\\php'
+    'PHPRC' => '\\xampp\\php'
+    'TMP' => '\\xampp\\tmp'
+    'HTTP_HOST' => 'localhost:8082'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_COOKIE' => '_identity-frontend=215a453aadc0f11fc1e52e82fca857cb7ab45167451521b014ffb788b6680db3a%3A2%3A%7Bi%3A0%3Bs%3A18%3A%22_identity-frontend%22%3Bi%3A1%3Bs%3A47%3A%22%5B10%2C%22-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G%22%2C2592000%5D%22%3B%7D; _identity-backend=e6610987769f45e6f7d41573b8d1c67d8054f319b77a98f41be19e178c1e94a9a%3A2%3A%7Bi%3A0%3Bs%3A17%3A%22_identity-backend%22%3Bi%3A1%3Bs%3A46%3A%22%5B1%2C%22pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy%22%2C2592000%5D%22%3B%7D; _identity-adminKlinik=a46383121edcfd74faef80c56c794cf5e622c15f23705ceed2b1eb0563047ab3a%3A2%3A%7Bi%3A0%3Bs%3A21%3A%22_identity-adminKlinik%22%3Bi%3A1%3Bs%3A46%3A%22%5B1%2C%22pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy%22%2C2592000%5D%22%3B%7D; _csrf-petugasBackend=f1267da435c083910e4720adb220dfbde416a4aac66b26e98676460c68bb4027a%3A2%3A%7Bi%3A0%3Bs%3A20%3A%22_csrf-petugasBackend%22%3Bi%3A1%3Bs%3A32%3A%22AOvDojl6W81BveTFssUXGtnmWYscN7pF%22%3B%7D; yai-petugas-pendaftaran=oqjk1n7iro189cugrcntf0sd6f; yai-klinik-pasien=m6rgn57c2a8ng1rqpbikrmpkjj; _csrf-pasien=73dc4f645c64861a83efdce0621a56f67f01d257f0db413ed32049ebc3ec7ba8a%3A2%3A%7Bi%3A0%3Bs%3A12%3A%22_csrf-pasien%22%3Bi%3A1%3Bs%3A32%3A%22Zaz9RYWi33nxC9URaGWACJnVvjX216AD%22%3B%7D'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_PRIORITY' => 'u=0, i'
+    'PATH' => 'C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Windows\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files\\nodejs\\;C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn\\;C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\;C:\\Program Files\\dotnet\\;C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\;C:\\Program Files\\WSL\\;C:\\Program Files\\Git\\cmd;C:\\WINDOWS\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'COMSPEC' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'WINDIR' => 'C:\\WINDOWS'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 Server at localhost Port 8082</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '8082'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'SERVER_ADMIN' => 'postmaster@localhost'
+    'SCRIPT_FILENAME' => 'C:/xampp/htdocs/Clinic-Y.A.I/petugasbackend/web/index.php'
+    'REMOTE_PORT' => '50986'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => 'r=gii'
+    'REQUEST_URI' => '/Clinic-Y.A.I/petugasBackend/web/index.php?r=gii'
+    'SCRIPT_NAME' => '/Clinic-Y.A.I/petugasBackend/web/index.php'
+    'PHP_SELF' => '/Clinic-Y.A.I/petugasBackend/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1797092306.7749
+    'REQUEST_TIME' => 1797092306
+]
+2026-12-12 17:24:17 [::1][10][npuomn4bknql2sbcm3t5p4nm4d][error][yii\base\ErrorException:2] yii\base\ErrorException: Undefined variable $tiketTotal in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\site\index.php:135
+Stack trace:
+#0 C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\site\index.php(135): yii\base\ErrorHandler->handleError(2, 'Undefined varia...', 'C:\\xampp\\htdocs...', 135)
+#1 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\View.php(345): require('C:\\xampp\\htdocs...')
+#2 [internal function]: yii\base\View->yii\base\{closure}('C:\\xampp\\htdocs...', Array)
+#3 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\View.php(350): call_user_func_array(Object(Closure), Array)
+#4 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\View.php(257): yii\base\View->renderPhpFile('C:\\xampp\\htdocs...', Array)
+#5 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\View.php(156): yii\base\View->renderFile('C:\\xampp\\htdocs...', Array, Object(petugasBackend\controllers\SiteController))
+#6 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Controller.php(423): yii\base\View->render('index', Array, Object(petugasBackend\controllers\SiteController))
+#7 C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\SiteController.php(88): yii\base\Controller->render('index', Array)
+#8 [internal function]: petugasBackend\controllers\SiteController->actionIndex()
+#9 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#10 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Controller.php(182): yii\base\InlineAction->runWithParams(Array)
+#11 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Module.php(547): yii\base\Controller->runAction('', Array)
+#12 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\web\Application.php(105): yii\base\Module->runAction('', Array)
+#13 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Application.php(382): yii\web\Application->handleRequest(Object(yii\web\Request))
+#14 C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\web\index.php(19): yii\base\Application->run()
+#15 {main}
+2026-12-12 17:24:17 [::1][10][npuomn4bknql2sbcm3t5p4nm4d][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_identity-frontend' => '215a453aadc0f11fc1e52e82fca857cb7ab45167451521b014ffb788b6680db3a:2:{i:0;s:18:\"_identity-frontend\";i:1;s:47:\"[10,\"-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G\",2592000]\";}'
+    '_identity-backend' => 'e6610987769f45e6f7d41573b8d1c67d8054f319b77a98f41be19e178c1e94a9a:2:{i:0;s:17:\"_identity-backend\";i:1;s:46:\"[1,\"pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy\",2592000]\";}'
+    '_identity-adminKlinik' => 'a46383121edcfd74faef80c56c794cf5e622c15f23705ceed2b1eb0563047ab3a:2:{i:0;s:21:\"_identity-adminKlinik\";i:1;s:46:\"[1,\"pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy\",2592000]\";}'
+    '_csrf-petugasBackend' => 'ba14537b9a4a6ef75a0354f194365e873c184dfb993f3e5d47bf1919a2b534e6a:2:{i:0;s:20:\"_csrf-petugasBackend\";i:1;s:32:\"ItsPRUud2fwEM_5qiW8KdxjHRHaTGd1p\";}'
+    'yai-petugas-pendaftaran' => 'npuomn4bknql2sbcm3t5p4nm4d'
+    'yai-klinik-pasien' => 'm6rgn57c2a8ng1rqpbikrmpkjj'
+    '_csrf-pasien' => '73dc4f645c64861a83efdce0621a56f67f01d257f0db413ed32049ebc3ec7ba8a:2:{i:0;s:12:\"_csrf-pasien\";i:1;s:32:\"Zaz9RYWi33nxC9URaGWACJnVvjX216AD\";}'
+    '_identity-petugasBackend' => 'fbbebf2de737281f6679bb9e9556d354c76dc0d9744b5b2a47ae42899f1ac780a:2:{i:0;s:24:\"_identity-petugasBackend\";i:1;s:47:\"[10,\"-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G\",2592000]\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__returnUrl' => 'http://localhost:8082/Clinic-Y.A.I/petugasBackend/web/index.php'
+    '__id' => 10
+    '__authKey' => '-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G'
+]
+
+$_SERVER = [
+    'MIBDIRS' => 'C:/xampp/php/extras/mibs'
+    'MYSQL_HOME' => '\\xampp\\mysql\\bin'
+    'OPENSSL_CONF' => 'C:/xampp/apache/bin/openssl.cnf'
+    'PHP_PEAR_SYSCONF_DIR' => '\\xampp\\php'
+    'PHPRC' => '\\xampp\\php'
+    'TMP' => '\\xampp\\tmp'
+    'HTTP_HOST' => 'localhost:8082'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_REFERER' => 'http://localhost:8082/Clinic-Y.A.I/petugasBackend/web/index.php?r=site%2Flogin'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_COOKIE' => '_identity-frontend=215a453aadc0f11fc1e52e82fca857cb7ab45167451521b014ffb788b6680db3a%3A2%3A%7Bi%3A0%3Bs%3A18%3A%22_identity-frontend%22%3Bi%3A1%3Bs%3A47%3A%22%5B10%2C%22-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G%22%2C2592000%5D%22%3B%7D; _identity-backend=e6610987769f45e6f7d41573b8d1c67d8054f319b77a98f41be19e178c1e94a9a%3A2%3A%7Bi%3A0%3Bs%3A17%3A%22_identity-backend%22%3Bi%3A1%3Bs%3A46%3A%22%5B1%2C%22pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy%22%2C2592000%5D%22%3B%7D; _identity-adminKlinik=a46383121edcfd74faef80c56c794cf5e622c15f23705ceed2b1eb0563047ab3a%3A2%3A%7Bi%3A0%3Bs%3A21%3A%22_identity-adminKlinik%22%3Bi%3A1%3Bs%3A46%3A%22%5B1%2C%22pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy%22%2C2592000%5D%22%3B%7D; _csrf-petugasBackend=ba14537b9a4a6ef75a0354f194365e873c184dfb993f3e5d47bf1919a2b534e6a%3A2%3A%7Bi%3A0%3Bs%3A20%3A%22_csrf-petugasBackend%22%3Bi%3A1%3Bs%3A32%3A%22ItsPRUud2fwEM_5qiW8KdxjHRHaTGd1p%22%3B%7D; yai-petugas-pendaftaran=npuomn4bknql2sbcm3t5p4nm4d; yai-klinik-pasien=m6rgn57c2a8ng1rqpbikrmpkjj; _csrf-pasien=73dc4f645c64861a83efdce0621a56f67f01d257f0db413ed32049ebc3ec7ba8a%3A2%3A%7Bi%3A0%3Bs%3A12%3A%22_csrf-pasien%22%3Bi%3A1%3Bs%3A32%3A%22Zaz9RYWi33nxC9URaGWACJnVvjX216AD%22%3B%7D; _identity-petugasBackend=fbbebf2de737281f6679bb9e9556d354c76dc0d9744b5b2a47ae42899f1ac780a%3A2%3A%7Bi%3A0%3Bs%3A24%3A%22_identity-petugasBackend%22%3Bi%3A1%3Bs%3A47%3A%22%5B10%2C%22-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G%22%2C2592000%5D%22%3B%7D'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_PRIORITY' => 'u=0, i'
+    'PATH' => 'C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Windows\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files\\nodejs\\;C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn\\;C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\;C:\\Program Files\\dotnet\\;C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\;C:\\Program Files\\WSL\\;C:\\Program Files\\Git\\cmd;C:\\WINDOWS\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'COMSPEC' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'WINDIR' => 'C:\\WINDOWS'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 Server at localhost Port 8082</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '8082'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'SERVER_ADMIN' => 'postmaster@localhost'
+    'SCRIPT_FILENAME' => 'C:/xampp/htdocs/Clinic-Y.A.I/petugasbackend/web/index.php'
+    'REMOTE_PORT' => '61782'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => ''
+    'REQUEST_URI' => '/Clinic-Y.A.I/petugasBackend/web/index.php'
+    'SCRIPT_NAME' => '/Clinic-Y.A.I/petugasBackend/web/index.php'
+    'PHP_SELF' => '/Clinic-Y.A.I/petugasBackend/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1797092657.696
+    'REQUEST_TIME' => 1797092657
+]
+2026-12-12 17:55:35 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:99
+2026-12-12 17:55:35 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:99
+2026-12-12 17:55:35 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:99
+2026-12-12 17:55:35 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:99
+2026-12-12 17:55:35 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:99
+2026-12-12 17:55:35 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:99
+2026-12-12 17:55:35 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:99
+2026-12-12 17:55:35 [][10][-][error][yii\base\InvalidConfigException] yii\base\InvalidConfigException: Unable to determine the request URI. in C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\web\Request.php:1113
+Stack trace:
+#0 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\web\Request.php(1073): yii\web\Request->resolveRequestUri()
+#1 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\helpers\BaseUrl.php(219): yii\web\Request->getUrl()
+#2 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\helpers\BaseHtml.php(349): yii\helpers\BaseUrl::to('')
+#3 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\widgets\ActiveForm.php(223): yii\helpers\BaseHtml::beginForm('', 'post', Array)
+#4 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Widget.php(117): yii\widgets\ActiveForm->run()
+#5 C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\antrean\walk-in.php(86): yii\base\Widget::end()
+#6 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\View.php(345): require('C:\\xampp\\htdocs...')
+#7 [internal function]: yii\base\View->yii\base\{closure}('C:\\xampp\\htdocs...', Array)
+#8 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\View.php(350): call_user_func_array(Object(Closure), Array)
+#9 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\View.php(257): yii\base\View->renderPhpFile('C:\\xampp\\htdocs...', Array)
+#10 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\View.php(156): yii\base\View->renderFile('C:\\xampp\\htdocs...', Array, Object(petugasBackend\controllers\AntreanController))
+#11 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Controller.php(423): yii\base\View->render('walk-in', Array, Object(petugasBackend\controllers\AntreanController))
+#12 C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php(128): yii\base\Controller->render('walk-in', Array)
+#13 [internal function]: petugasBackend\controllers\AntreanController->actionWalkIn(NULL)
+#14 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#15 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Controller.php(182): yii\base\InlineAction->runWithParams(Array)
+#16 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Module.php(547): yii\base\Controller->runAction('walk-in', Array)
+#17 C:\Users\Asus\.gemini\antigravity\brain\684c7bde-2414-4635-9fc0-1e2af3705632\scratch\smoke_test.php(25): yii\base\Module->runAction('antrean/walk-in')
+#18 {main}
+2026-12-12 17:55:35 [][10][-][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = []
+
+$_SERVER = [
+    'AGY_REQUIRE_AUTHENTICATED_UI_BOOTSTRAP' => '1'
+    'ALLUSERSPROFILE' => 'C:\\ProgramData'
+    'ANTIGRAVITY_AGENT' => '1'
+    'ANTIGRAVITY_AGENTAPI_EXE' => 'C:\\Users\\Asus\\AppData\\Local\\Programs\\Antigravity\\resources\\bin\\language_server.exe'
+    'ANTIGRAVITY_APP_DATA_DIR' => 'C:/Users/Asus/.gemini/antigravity'
+    'ANTIGRAVITY_CONVERSATION_ID' => '684c7bde-2414-4635-9fc0-1e2af3705632'
+    'ANTIGRAVITY_CSRF_TOKEN' => '4f4482ee-5079-4145-9d04-1f70797924df'
+    'ANTIGRAVITY_LS_ADDRESS' => 'localhost:59019'
+    'ANTIGRAVITY_LS_VERSION' => 'hub-2.39.0'
+    'ANTIGRAVITY_PROJECT_ID' => '38cbe901-7c9b-4222-9175-b84a1b2708a8'
+    'ANTIGRAVITY_SOURCE_METADATA' => '{\"tool\":{\"conversationId\":\"684c7bde-2414-4635-9fc0-1e2af3705632\",\"stepIndex\":148,\"toolCall\":{\"id\":\"call_4419993539211410503\",\"name\":\"run_command\",\"argumentsJson\":\"{\\\"CommandLine\\\":\\\"$code = @\'\\\\n\\\\u003c?php\\\\ndefine(\'YII_DEBUG\', true);\\\\ndefine(\'YII_ENV\', \'dev\');\\\\nrequire \'C:/xampp/htdocs/Clinic-Y.A.I/vendor/autoload.php\';\\\\nrequire \'C:/xampp/htdocs/Clinic-Y.A.I/vendor/yiisoft/yii2/Yii.php\';\\\\nrequire \'C:/xampp/htdocs/Clinic-Y.A.I/common/config/bootstrap.php\';\\\\nrequire \'C:/xampp/htdocs/Clinic-Y.A.I/petugasbackend/config/bootstrap.php\';\\\\n\\\\n$config = yii\\\\\\\\helpers\\\\\\\\ArrayHelper::merge(\\\\n    require \'C:/xampp/htdocs/Clinic-Y.A.I/common/config/main.php\',\\\\n    require \'C:/xampp/htdocs/Clinic-Y.A.I/common/config/main-local.php\',\\\\n    require \'C:/xampp/htdocs/Clinic-Y.A.I/petugasbackend/config/main.php\'\\\\n);\\\\n$config[\'components\'][\'request\'][\'scriptFile\'] = \'C:/xampp/htdocs/Clinic-Y.A.I/petugasbackend/web/index.php\';\\\\n$config[\'components\'][\'request\'][\'scriptUrl\'] = \'/Clinic-Y.A.I/petugasbackend/web/index.php\';\\\\n$config[\'components\'][\'assetManager\'][\'basePath\'] = \'C:/xampp/htdocs/Clinic-Y.A.I/petugasbackend/web/assets\';\\\\n$config[\'components\'][\'assetManager\'][\'baseUrl\'] = \'/Clinic-Y.A.I/petugasbackend/web/assets\';\\\\n\\\\n$app = new yii\\\\\\\\web\\\\\\\\Application($config);\\\\n$petugas = common\\\\\\\\models\\\\\\\\User::findOne([\'role\' =\\\\u003e common\\\\\\\\models\\\\\\\\User::ROLE_PETUGAS]);\\\\nif (!$petugas) { echo \\\\\\\"NO PETUGAS USER\\\\\\\\n\\\\\\\"; exit(1); }\\\\n$app-\\\\u003euser-\\\\u003esetIdentity($petugas);\\\\n\\\\nforeach ([\'site/index\', \'antrean/index2\', \'antrean/walk-in\', \'jadwal-dokter/index2\', \'laporan/index2\', \'tiket-cs/index2\'] as $route) {\\\\n    $res = $app-\\\\u003erunAction($route);\\\\n    echo $route . \' =\\\\u003e OK (len=\' . strlen((string)$res) . \\\\\\\")\\\\\\\\n\\\\\\\";\\\\n}\\\\n\'@; $tmp = \\\\\\\"C:\\\\\\\\Users\\\\\\\\Asus\\\\\\\\.gemini\\\\\\\\antigravity\\\\\\\\brain\\\\\\\\684c7bde-2414-4635-9fc0-1e2af3705632\\\\\\\\scratch\\\\\\\\smoke_test.php\\\\\\\"; Set-Content -Path $tmp -Value $code; C:\\\\\\\\xampp\\\\\\\\php\\\\\\\\php.exe $tmp 2\\\\u003e\\\\u00261\\\",\\\"WaitMsBeforeAsync\\\":10000,\\\"toolSummary\\\":\\\"Run Yii2 route smoke test against localhost DB\\\"}\"}},\"conversationId\":\"684c7bde-2414-4635-9fc0-1e2af3705632\",\"stepIndex\":148,\"rootConversationId\":\"684c7bde-2414-4635-9fc0-1e2af3705632\",\"contentKind\":\"CONTENT_KIND_CONVERSATION\"}'
+    'ANTIGRAVITY_TRAJECTORY_ID' => 'f1d45527-9db4-441b-b468-2dc3f50baf69'
+    'APPDATA' => 'C:\\Users\\Asus\\AppData\\Roaming'
+    'CHROME_DEVTOOLS_MCP_JS' => 'C:\\Users\\Asus\\AppData\\Local\\Programs\\Antigravity\\resources\\app.asar.unpacked\\node_modules\\chrome-devtools-mcp\\build\\src\\bin\\chrome-devtools-mcp.js'
+    'CHROME_DEVTOOLS_MCP_NO_CONFIG_DISCOVERY' => '1'
+    'CHROME_DEVTOOLS_MCP_NO_UPDATE_CHECKS' => '1'
+    'CHROME_DEVTOOLS_MCP_NO_USAGE_STATISTICS' => '1'
+    'CommonProgramFiles' => 'C:\\Program Files\\Common Files'
+    'CommonProgramFiles(x86)' => 'C:\\Program Files (x86)\\Common Files'
+    'CommonProgramW6432' => 'C:\\Program Files\\Common Files'
+    'COMPUTERNAME' => 'JEANE'
+    'ComSpec' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'DriverData' => 'C:\\Windows\\System32\\Drivers\\DriverData'
+    'EFC_12328_1262719628' => '1'
+    'EFC_12328_1592913036' => '1'
+    'EFC_12328_2283032206' => '1'
+    'EFC_12328_2946480783' => '1'
+    'EFC_12328_344590478' => '1'
+    'EFC_12328_3789132940' => '1'
+    'EFC_12328_4126798990' => '1'
+    'FPS_BROWSER_APP_PROFILE_STRING' => 'Internet Explorer'
+    'FPS_BROWSER_USER_PROFILE_STRING' => 'Default'
+    'GIT_EDITOR' => 'false'
+    'GIT_PAGER' => 'cat'
+    'HOMEDRIVE' => 'C:'
+    'HOMEPATH' => '\\Users\\Asus'
+    'LOCALAPPDATA' => 'C:\\Users\\Asus\\AppData\\Local'
+    'LOGONSERVER' => '\\\\JEANE'
+    'NUMBER_OF_PROCESSORS' => '20'
+    'OneDrive' => 'C:\\Users\\Asus\\OneDrive'
+    'OneDriveConsumer' => 'C:\\Users\\Asus\\OneDrive'
+    'OS' => 'Windows_NT'
+    'PAGER' => 'cat'
+    'PATH' => 'C:/Users/Asus/.gemini/antigravity/bin;C:\\Users\\Asus\\AppData\\Roaming\\Antigravity\\bin;C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Windows\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files\\nodejs\\;C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn\\;C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\;C:\\Program Files\\dotnet\\;C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\;C:\\Program Files\\WSL\\;C:\\Program Files\\Git\\cmd;C:\\Users\\Asus\\scoop\\shims;C:\\Users\\Asus\\AppData\\Local\\com.LangflowDesktop\\uv;C:\\Users\\Asus\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\Asus\\AppData\\Local\\Programs\\Microsoft VS Code\\bin;C:\\Program Files\\JetBrains\\IntelliJ IDEA 2026.1.1\\bin;C:\\Users\\Asus\\AppData\\Local\\Programs\\Antigravity\\bin;C:\\Users\\Asus\\AppData\\Roaming\\npm;C:\\Users\\Asus\\AppData\\Local\\Programs\\Ollama;C:\\Users\\Asus\\AppData\\Local\\Programs\\Antigravity IDE\\bin;C:\\xampp\\php;C:\\Users\\Asus\\composer;C:\\Users\\Asus\\AppData\\Roaming\\Composer\\vendor\\bin;C:\\Users\\Asus\\.dotnet\\tools;C:\\Users\\Asus\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim;C:\\Users\\Asus\\AppData\\Local\\GitHubDesktop\\bin;C:\\Users\\Asus\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.CPL'
+    'PROCESSOR_ARCHITECTURE' => 'AMD64'
+    'PROCESSOR_IDENTIFIER' => 'Intel64 Family 6 Model 186 Stepping 2, GenuineIntel'
+    'PROCESSOR_LEVEL' => '6'
+    'PROCESSOR_REVISION' => 'ba02'
+    'ProgramData' => 'C:\\ProgramData'
+    'ProgramFiles' => 'C:\\Program Files'
+    'ProgramFiles(x86)' => 'C:\\Program Files (x86)'
+    'ProgramW6432' => 'C:\\Program Files'
+    'PSModulePath' => 'C:\\Users\\Asus\\OneDrive\\Documents\\WindowsPowerShell\\Modules;C:\\Program Files\\WindowsPowerShell\\Modules;C:\\WINDOWS\\system32\\WindowsPowerShell\\v1.0\\Modules'
+    'PUBLIC' => 'C:\\Users\\Public'
+    'PYTHONUTF8' => '1'
+    'SESSIONNAME' => 'Console'
+    'SystemDrive' => 'C:'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'TEMP' => 'C:\\Users\\Asus\\AppData\\Local\\Temp'
+    'TERM' => 'dumb'
+    'TMP' => 'C:\\Users\\Asus\\AppData\\Local\\Temp'
+    'USERDOMAIN' => 'JEANE'
+    'USERDOMAIN_ROAMINGPROFILE' => 'JEANE'
+    'USERNAME' => 'Asus'
+    'USERPROFILE' => 'C:\\Users\\Asus'
+    'VBOX_MSI_INSTALL_PATH' => 'C:\\Program Files\\Oracle\\VirtualBox\\'
+    'windir' => 'C:\\WINDOWS'
+    'ZES_ENABLE_SYSMAN' => '1'
+    'PHP_SELF' => 'C:\\Users\\Asus\\.gemini\\antigravity\\brain\\684c7bde-2414-4635-9fc0-1e2af3705632\\scratch\\smoke_test.php'
+    'SCRIPT_NAME' => 'C:\\Users\\Asus\\.gemini\\antigravity\\brain\\684c7bde-2414-4635-9fc0-1e2af3705632\\scratch\\smoke_test.php'
+    'SCRIPT_FILENAME' => 'C:\\Users\\Asus\\.gemini\\antigravity\\brain\\684c7bde-2414-4635-9fc0-1e2af3705632\\scratch\\smoke_test.php'
+    'PATH_TRANSLATED' => 'C:\\Users\\Asus\\.gemini\\antigravity\\brain\\684c7bde-2414-4635-9fc0-1e2af3705632\\scratch\\smoke_test.php'
+    'DOCUMENT_ROOT' => ''
+    'REQUEST_TIME_FLOAT' => 1797094535.2277
+    'REQUEST_TIME' => 1797094535
+    'argv' => [
+        0 => 'C:\\Users\\Asus\\.gemini\\antigravity\\brain\\684c7bde-2414-4635-9fc0-1e2af3705632\\scratch\\smoke_test.php'
+    ]
+    'argc' => 1
+]
+2026-12-12 18:02:18 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:99
+2026-12-12 18:02:18 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:99
+2026-12-12 18:02:18 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:99
+2026-12-12 18:02:18 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:99
+2026-12-12 18:02:18 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:99
+2026-12-12 18:02:18 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:99
+2026-12-12 18:02:18 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:99
+2026-12-12 18:02:18 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:128
+2026-12-12 18:02:18 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:128
+2026-12-12 18:02:18 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:128
+2026-12-12 18:02:18 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:128
+2026-12-12 18:02:18 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:128
+2026-12-12 18:02:18 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:128
+2026-12-12 18:02:18 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:128
+2026-12-12 18:02:18 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:128
+2026-12-12 18:02:18 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:128
+2026-12-12 18:02:18 [][10][-][error][yii\base\ErrorException:2] yii\base\ErrorException: session_set_cookie_params(): Session cookie parameters cannot be changed after headers have already been sent in C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\web\Session.php:424
+Stack trace:
+#0 [internal function]: yii\base\ErrorHandler->handleError(2, 'session_set_coo...', 'C:\\xampp\\htdocs...', 424)
+#1 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\web\Session.php(424): session_set_cookie_params(Array)
+#2 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\web\Session.php(152): yii\web\Session->setCookieParamsInternal()
+#3 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\web\Session.php(710): yii\web\Session->open()
+#4 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\web\Session.php(802): yii\web\Session->get('__flash', Array)
+#5 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\web\Session.php(969): yii\web\Session->getFlash('success')
+#6 C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\jadwal-dokter\index2.php(22): yii\web\Session->hasFlash('success')
+#7 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\View.php(345): require('C:\\xampp\\htdocs...')
+#8 [internal function]: yii\base\View->yii\base\{closure}('C:\\xampp\\htdocs...', Array)
+#9 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\View.php(350): call_user_func_array(Object(Closure), Array)
+#10 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\View.php(257): yii\base\View->renderPhpFile('C:\\xampp\\htdocs...', Array)
+#11 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\View.php(156): yii\base\View->renderFile('C:\\xampp\\htdocs...', Array, Object(petugasBackend\controllers\JadwalDokterController))
+#12 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Controller.php(423): yii\base\View->render('index2', Array, Object(petugasBackend\controllers\JadwalDokterController))
+#13 C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\JadwalDokterController.php(64): yii\base\Controller->render('index2', Array)
+#14 [internal function]: petugasBackend\controllers\JadwalDokterController->actionIndex2('2026-12-12', NULL)
+#15 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#16 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Controller.php(182): yii\base\InlineAction->runWithParams(Array)
+#17 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Module.php(547): yii\base\Controller->runAction('index2', Array)
+#18 C:\Users\Asus\.gemini\antigravity\brain\684c7bde-2414-4635-9fc0-1e2af3705632\scratch\smoke_test.php(27): yii\base\Module->runAction('jadwal-dokter/i...')
+#19 {main}
+2026-12-12 18:02:18 [][10][-][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = []
+
+$_SERVER = [
+    'AGY_REQUIRE_AUTHENTICATED_UI_BOOTSTRAP' => '1'
+    'ALLUSERSPROFILE' => 'C:\\ProgramData'
+    'ANTIGRAVITY_AGENT' => '1'
+    'ANTIGRAVITY_AGENTAPI_EXE' => 'C:\\Users\\Asus\\AppData\\Local\\Programs\\Antigravity\\resources\\bin\\language_server.exe'
+    'ANTIGRAVITY_APP_DATA_DIR' => 'C:/Users/Asus/.gemini/antigravity'
+    'ANTIGRAVITY_CONVERSATION_ID' => '684c7bde-2414-4635-9fc0-1e2af3705632'
+    'ANTIGRAVITY_CSRF_TOKEN' => '4f4482ee-5079-4145-9d04-1f70797924df'
+    'ANTIGRAVITY_LS_ADDRESS' => 'localhost:59019'
+    'ANTIGRAVITY_LS_VERSION' => 'hub-2.39.0'
+    'ANTIGRAVITY_PROJECT_ID' => '38cbe901-7c9b-4222-9175-b84a1b2708a8'
+    'ANTIGRAVITY_SOURCE_METADATA' => '{\"tool\":{\"conversationId\":\"684c7bde-2414-4635-9fc0-1e2af3705632\",\"stepIndex\":153,\"toolCall\":{\"id\":\"call_1251226435902266100\",\"name\":\"run_command\",\"argumentsJson\":\"{\\\"CommandLine\\\":\\\"$code = @\'\\\\n\\\\u003c?php\\\\n$_SERVER[\'REQUEST_URI\'] = \'/Clinic-Y.A.I/petugasbackend/web/index.php\';\\\\n$_SERVER[\'HTTP_HOST\'] = \'localhost\';\\\\ndefine(\'YII_DEBUG\', true);\\\\ndefine(\'YII_ENV\', \'dev\');\\\\nrequire \'C:/xampp/htdocs/Clinic-Y.A.I/vendor/autoload.php\';\\\\nrequire \'C:/xampp/htdocs/Clinic-Y.A.I/vendor/yiisoft/yii2/Yii.php\';\\\\nrequire \'C:/xampp/htdocs/Clinic-Y.A.I/common/config/bootstrap.php\';\\\\nrequire \'C:/xampp/htdocs/Clinic-Y.A.I/petugasbackend/config/bootstrap.php\';\\\\n\\\\n$config = yii\\\\\\\\helpers\\\\\\\\ArrayHelper::merge(\\\\n    require \'C:/xampp/htdocs/Clinic-Y.A.I/common/config/main.php\',\\\\n    require \'C:/xampp/htdocs/Clinic-Y.A.I/common/config/main-local.php\',\\\\n    require \'C:/xampp/htdocs/Clinic-Y.A.I/petugasbackend/config/main.php\'\\\\n);\\\\n$config[\'components\'][\'request\'][\'scriptFile\'] = \'C:/xampp/htdocs/Clinic-Y.A.I/petugasbackend/web/index.php\';\\\\n$config[\'components\'][\'request\'][\'scriptUrl\'] = \'/Clinic-Y.A.I/petugasbackend/web/index.php\';\\\\n$config[\'components\'][\'assetManager\'][\'basePath\'] = \'C:/xampp/htdocs/Clinic-Y.A.I/petugasbackend/web/assets\';\\\\n$config[\'components\'][\'assetManager\'][\'baseUrl\'] = \'/Clinic-Y.A.I/petugasbackend/web/assets\';\\\\n\\\\n$app = new yii\\\\\\\\web\\\\\\\\Application($config);\\\\n$petugas = common\\\\\\\\models\\\\\\\\User::findOne([\'role\' =\\\\u003e common\\\\\\\\models\\\\\\\\User::ROLE_PETUGAS]);\\\\nif (!$petugas) { echo \\\\\\\"NO PETUGAS USER\\\\\\\\n\\\\\\\"; exit(1); }\\\\n$app-\\\\u003euser-\\\\u003esetIdentity($petugas);\\\\n\\\\nforeach ([\'site/index\', \'antrean/index2\', \'antrean/walk-in\', \'jadwal-dokter/index2\', \'jadwal-dokter/lihat\', \'laporan/index2\', \'tiket-cs/index2\'] as $route) {\\\\n    $res = $app-\\\\u003erunAction($route);\\\\n    echo $route . \' =\\\\u003e OK (len=\' . strlen((string)$res) . \\\\\\\")\\\\\\\\n\\\\\\\";\\\\n}\\\\n// Also test WalkInForm inside a rolled-back transaction (no DB dataset added!)\\\\n$tx = Yii::$app-\\\\u003edb-\\\\u003ebeginTransaction();\\\\n$form = new petugasBackend\\\\\\\\models\\\\\\\\WalkInForm([\\\\n    \'nik\' =\\\\u003e \'999888777\',\\\\n    \'nama\' =\\\\u003e \'Test Pasien Smoke\',\\\\n    \'no_telp\' =\\\\u003e \'812345678\',\\\\n    \'id_jadwal\' =\\\\u003e (string) common\\\\\\\\models\\\\\\\\JadwalDokter::find()-\\\\u003ewhere([\'aktif\' =\\\\u003e 1])-\\\\u003eselect(\'id_jadwal\')-\\\\u003escalar(),\\\\n    \'keluhan\' =\\\\u003e \'Demam ringan\',\\\\n]);\\\\n$rsv = $form-\\\\u003esimpanWalkIn((int) $petugas-\\\\u003eid);\\\\necho \'WalkInForm::simpanWalkIn =\\\\u003e \' . ($rsv ? \\\\\\\"OK ({$rsv-\\\\u003ekode_antrian}, status={$rsv-\\\\u003estatus})\\\\\\\" : \'ERR: \' . json_encode($form-\\\\u003eerrors)) . \\\\\\\"\\\\\\\\n\\\\\\\";\\\\n$tx-\\\\u003erollBack();\\\\n\'@; $tmp = \\\\\\\"C:\\\\\\\\Users\\\\\\\\Asus\\\\\\\\.gemini\\\\\\\\antigravity\\\\\\\\brain\\\\\\\\684c7bde-2414-4635-9fc0-1e2af3705632\\\\\\\\scratch\\\\\\\\smoke_test.php\\\\\\\"; Set-Content -Path $tmp -Value $code; C:\\\\\\\\xampp\\\\\\\\php\\\\\\\\php.exe $tmp 2\\\\u003e\\\\u00261\\\",\\\"WaitMsBeforeAsync\\\":10000,\\\"toolSummary\\\":\\\"Run full Yii2 route and WalkInForm smoke test\\\"}\"}},\"conversationId\":\"684c7bde-2414-4635-9fc0-1e2af3705632\",\"stepIndex\":153,\"rootConversationId\":\"684c7bde-2414-4635-9fc0-1e2af3705632\",\"contentKind\":\"CONTENT_KIND_CONVERSATION\"}'
+    'ANTIGRAVITY_TRAJECTORY_ID' => 'f1d45527-9db4-441b-b468-2dc3f50baf69'
+    'APPDATA' => 'C:\\Users\\Asus\\AppData\\Roaming'
+    'CHROME_DEVTOOLS_MCP_JS' => 'C:\\Users\\Asus\\AppData\\Local\\Programs\\Antigravity\\resources\\app.asar.unpacked\\node_modules\\chrome-devtools-mcp\\build\\src\\bin\\chrome-devtools-mcp.js'
+    'CHROME_DEVTOOLS_MCP_NO_CONFIG_DISCOVERY' => '1'
+    'CHROME_DEVTOOLS_MCP_NO_UPDATE_CHECKS' => '1'
+    'CHROME_DEVTOOLS_MCP_NO_USAGE_STATISTICS' => '1'
+    'CommonProgramFiles' => 'C:\\Program Files\\Common Files'
+    'CommonProgramFiles(x86)' => 'C:\\Program Files (x86)\\Common Files'
+    'CommonProgramW6432' => 'C:\\Program Files\\Common Files'
+    'COMPUTERNAME' => 'JEANE'
+    'ComSpec' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'DriverData' => 'C:\\Windows\\System32\\Drivers\\DriverData'
+    'EFC_12328_1262719628' => '1'
+    'EFC_12328_1592913036' => '1'
+    'EFC_12328_2283032206' => '1'
+    'EFC_12328_2946480783' => '1'
+    'EFC_12328_344590478' => '1'
+    'EFC_12328_3789132940' => '1'
+    'EFC_12328_4126798990' => '1'
+    'FPS_BROWSER_APP_PROFILE_STRING' => 'Internet Explorer'
+    'FPS_BROWSER_USER_PROFILE_STRING' => 'Default'
+    'GIT_EDITOR' => 'false'
+    'GIT_PAGER' => 'cat'
+    'HOMEDRIVE' => 'C:'
+    'HOMEPATH' => '\\Users\\Asus'
+    'LOCALAPPDATA' => 'C:\\Users\\Asus\\AppData\\Local'
+    'LOGONSERVER' => '\\\\JEANE'
+    'NUMBER_OF_PROCESSORS' => '20'
+    'OneDrive' => 'C:\\Users\\Asus\\OneDrive'
+    'OneDriveConsumer' => 'C:\\Users\\Asus\\OneDrive'
+    'OS' => 'Windows_NT'
+    'PAGER' => 'cat'
+    'PATH' => 'C:/Users/Asus/.gemini/antigravity/bin;C:\\Users\\Asus\\AppData\\Roaming\\Antigravity\\bin;C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Windows\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files\\nodejs\\;C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn\\;C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\;C:\\Program Files\\dotnet\\;C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\;C:\\Program Files\\WSL\\;C:\\Program Files\\Git\\cmd;C:\\Users\\Asus\\scoop\\shims;C:\\Users\\Asus\\AppData\\Local\\com.LangflowDesktop\\uv;C:\\Users\\Asus\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\Asus\\AppData\\Local\\Programs\\Microsoft VS Code\\bin;C:\\Program Files\\JetBrains\\IntelliJ IDEA 2026.1.1\\bin;C:\\Users\\Asus\\AppData\\Local\\Programs\\Antigravity\\bin;C:\\Users\\Asus\\AppData\\Roaming\\npm;C:\\Users\\Asus\\AppData\\Local\\Programs\\Ollama;C:\\Users\\Asus\\AppData\\Local\\Programs\\Antigravity IDE\\bin;C:\\xampp\\php;C:\\Users\\Asus\\composer;C:\\Users\\Asus\\AppData\\Roaming\\Composer\\vendor\\bin;C:\\Users\\Asus\\.dotnet\\tools;C:\\Users\\Asus\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim;C:\\Users\\Asus\\AppData\\Local\\GitHubDesktop\\bin;C:\\Users\\Asus\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.CPL'
+    'PROCESSOR_ARCHITECTURE' => 'AMD64'
+    'PROCESSOR_IDENTIFIER' => 'Intel64 Family 6 Model 186 Stepping 2, GenuineIntel'
+    'PROCESSOR_LEVEL' => '6'
+    'PROCESSOR_REVISION' => 'ba02'
+    'ProgramData' => 'C:\\ProgramData'
+    'ProgramFiles' => 'C:\\Program Files'
+    'ProgramFiles(x86)' => 'C:\\Program Files (x86)'
+    'ProgramW6432' => 'C:\\Program Files'
+    'PSModulePath' => 'C:\\Users\\Asus\\OneDrive\\Documents\\WindowsPowerShell\\Modules;C:\\Program Files\\WindowsPowerShell\\Modules;C:\\WINDOWS\\system32\\WindowsPowerShell\\v1.0\\Modules'
+    'PUBLIC' => 'C:\\Users\\Public'
+    'PYTHONUTF8' => '1'
+    'SESSIONNAME' => 'Console'
+    'SystemDrive' => 'C:'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'TEMP' => 'C:\\Users\\Asus\\AppData\\Local\\Temp'
+    'TERM' => 'dumb'
+    'TMP' => 'C:\\Users\\Asus\\AppData\\Local\\Temp'
+    'USERDOMAIN' => 'JEANE'
+    'USERDOMAIN_ROAMINGPROFILE' => 'JEANE'
+    'USERNAME' => 'Asus'
+    'USERPROFILE' => 'C:\\Users\\Asus'
+    'VBOX_MSI_INSTALL_PATH' => 'C:\\Program Files\\Oracle\\VirtualBox\\'
+    'windir' => 'C:\\WINDOWS'
+    'ZES_ENABLE_SYSMAN' => '1'
+    'PHP_SELF' => 'C:\\Users\\Asus\\.gemini\\antigravity\\brain\\684c7bde-2414-4635-9fc0-1e2af3705632\\scratch\\smoke_test.php'
+    'SCRIPT_NAME' => 'C:\\Users\\Asus\\.gemini\\antigravity\\brain\\684c7bde-2414-4635-9fc0-1e2af3705632\\scratch\\smoke_test.php'
+    'SCRIPT_FILENAME' => 'C:\\Users\\Asus\\.gemini\\antigravity\\brain\\684c7bde-2414-4635-9fc0-1e2af3705632\\scratch\\smoke_test.php'
+    'PATH_TRANSLATED' => 'C:\\Users\\Asus\\.gemini\\antigravity\\brain\\684c7bde-2414-4635-9fc0-1e2af3705632\\scratch\\smoke_test.php'
+    'DOCUMENT_ROOT' => ''
+    'REQUEST_TIME_FLOAT' => 1797094938.0181
+    'REQUEST_TIME' => 1797094938
+    'argv' => [
+        0 => 'C:\\Users\\Asus\\.gemini\\antigravity\\brain\\684c7bde-2414-4635-9fc0-1e2af3705632\\scratch\\smoke_test.php'
+    ]
+    'argc' => 1
+    'REQUEST_URI' => '/Clinic-Y.A.I/petugasbackend/web/index.php'
+    'HTTP_HOST' => 'localhost'
+]
+2026-12-12 18:02:25 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:99
+2026-12-12 18:02:25 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:99
+2026-12-12 18:02:25 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:99
+2026-12-12 18:02:25 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:99
+2026-12-12 18:02:25 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:99
+2026-12-12 18:02:25 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:99
+2026-12-12 18:02:25 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:99
+2026-12-12 18:02:25 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:128
+2026-12-12 18:02:25 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:128
+2026-12-12 18:02:25 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:128
+2026-12-12 18:02:25 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:128
+2026-12-12 18:02:25 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:128
+2026-12-12 18:02:25 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:128
+2026-12-12 18:02:25 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:128
+2026-12-12 18:02:25 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:128
+2026-12-12 18:02:25 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:128
+2026-12-12 18:02:25 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\JadwalDokterController.php:64
+2026-12-12 18:02:25 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\JadwalDokterController.php:64
+2026-12-12 18:02:25 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\JadwalDokterController.php:64
+2026-12-12 18:02:25 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\JadwalDokterController.php:64
+2026-12-12 18:02:25 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\JadwalDokterController.php:64
+2026-12-12 18:02:25 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\JadwalDokterController.php:64
+2026-12-12 18:02:25 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\JadwalDokterController.php:64
+2026-12-12 18:02:25 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\JadwalDokterController.php:85
+2026-12-12 18:02:25 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\JadwalDokterController.php:85
+2026-12-12 18:02:25 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\JadwalDokterController.php:85
+2026-12-12 18:02:25 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\JadwalDokterController.php:85
+2026-12-12 18:02:25 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\JadwalDokterController.php:85
+2026-12-12 18:02:25 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\JadwalDokterController.php:85
+2026-12-12 18:02:25 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\JadwalDokterController.php:85
+2026-12-12 18:02:25 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\LaporanController.php:60
+2026-12-12 18:02:25 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\LaporanController.php:60
+2026-12-12 18:02:25 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\LaporanController.php:60
+2026-12-12 18:02:25 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\LaporanController.php:60
+2026-12-12 18:02:25 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\LaporanController.php:60
+2026-12-12 18:02:25 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\LaporanController.php:60
+2026-12-12 18:02:25 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\LaporanController.php:60
+2026-12-12 18:02:25 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\TiketCsController.php:57
+2026-12-12 18:02:25 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\TiketCsController.php:57
+2026-12-12 18:02:25 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\TiketCsController.php:57
+2026-12-12 18:02:25 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\TiketCsController.php:57
+2026-12-12 18:02:25 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\TiketCsController.php:57
+2026-12-12 18:02:25 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\TiketCsController.php:57
+2026-12-12 18:02:25 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\TiketCsController.php:57
+2026-12-12 18:02:25 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:185
+2026-12-12 18:02:25 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:185
+2026-12-12 18:02:25 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:185
+2026-12-12 18:02:25 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:185
+2026-12-12 18:02:25 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:185
+2026-12-12 18:02:25 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:185
+2026-12-12 18:02:25 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:185
+2026-12-12 18:02:25 [][10][-][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = []
+
+$_SESSION = [
+    '__flash' => []
+]
+
+$_SERVER = [
+    'AGY_REQUIRE_AUTHENTICATED_UI_BOOTSTRAP' => '1'
+    'ALLUSERSPROFILE' => 'C:\\ProgramData'
+    'ANTIGRAVITY_AGENT' => '1'
+    'ANTIGRAVITY_AGENTAPI_EXE' => 'C:\\Users\\Asus\\AppData\\Local\\Programs\\Antigravity\\resources\\bin\\language_server.exe'
+    'ANTIGRAVITY_APP_DATA_DIR' => 'C:/Users/Asus/.gemini/antigravity'
+    'ANTIGRAVITY_CONVERSATION_ID' => '684c7bde-2414-4635-9fc0-1e2af3705632'
+    'ANTIGRAVITY_CSRF_TOKEN' => '4f4482ee-5079-4145-9d04-1f70797924df'
+    'ANTIGRAVITY_LS_ADDRESS' => 'localhost:59019'
+    'ANTIGRAVITY_LS_VERSION' => 'hub-2.39.0'
+    'ANTIGRAVITY_PROJECT_ID' => '38cbe901-7c9b-4222-9175-b84a1b2708a8'
+    'ANTIGRAVITY_SOURCE_METADATA' => '{\"tool\":{\"conversationId\":\"684c7bde-2414-4635-9fc0-1e2af3705632\",\"stepIndex\":155,\"toolCall\":{\"id\":\"call_14544681303254690062\",\"name\":\"run_command\",\"argumentsJson\":\"{\\\"CommandLine\\\":\\\"$code = @\'\\\\n\\\\u003c?php\\\\nob_start();\\\\n$_SERVER[\'REQUEST_URI\'] = \'/Clinic-Y.A.I/petugasbackend/web/index.php\';\\\\n$_SERVER[\'HTTP_HOST\'] = \'localhost\';\\\\ndefine(\'YII_DEBUG\', true);\\\\ndefine(\'YII_ENV\', \'dev\');\\\\nrequire \'C:/xampp/htdocs/Clinic-Y.A.I/vendor/autoload.php\';\\\\nrequire \'C:/xampp/htdocs/Clinic-Y.A.I/vendor/yiisoft/yii2/Yii.php\';\\\\nrequire \'C:/xampp/htdocs/Clinic-Y.A.I/common/config/bootstrap.php\';\\\\nrequire \'C:/xampp/htdocs/Clinic-Y.A.I/petugasbackend/config/bootstrap.php\';\\\\n\\\\n$config = yii\\\\\\\\helpers\\\\\\\\ArrayHelper::merge(\\\\n    require \'C:/xampp/htdocs/Clinic-Y.A.I/common/config/main.php\',\\\\n    require \'C:/xampp/htdocs/Clinic-Y.A.I/common/config/main-local.php\',\\\\n    require \'C:/xampp/htdocs/Clinic-Y.A.I/petugasbackend/config/main.php\'\\\\n);\\\\n$config[\'components\'][\'request\'][\'scriptFile\'] = \'C:/xampp/htdocs/Clinic-Y.A.I/petugasbackend/web/index.php\';\\\\n$config[\'components\'][\'request\'][\'scriptUrl\'] = \'/Clinic-Y.A.I/petugasbackend/web/index.php\';\\\\n$config[\'components\'][\'assetManager\'][\'basePath\'] = \'C:/xampp/htdocs/Clinic-Y.A.I/petugasbackend/web/assets\';\\\\n$config[\'components\'][\'assetManager\'][\'baseUrl\'] = \'/Clinic-Y.A.I/petugasbackend/web/assets\';\\\\n\\\\n$app = new yii\\\\\\\\web\\\\\\\\Application($config);\\\\n$petugas = common\\\\\\\\models\\\\\\\\User::findOne([\'role\' =\\\\u003e common\\\\\\\\models\\\\\\\\User::ROLE_PETUGAS]);\\\\nif (!$petugas) { echo \\\\\\\"NO PETUGAS USER\\\\\\\\n\\\\\\\"; exit(1); }\\\\n$app-\\\\u003euser-\\\\u003esetIdentity($petugas);\\\\n\\\\n$out = [];\\\\nforeach ([\'site/index\', \'antrean/index2\', \'antrean/walk-in\', \'jadwal-dokter/index2\', \'jadwal-dokter/lihat\', \'laporan/index2\', \'tiket-cs/index2\'] as $route) {\\\\n    $res = $app-\\\\u003erunAction($route);\\\\n    $out[] = $route . \' =\\\\u003e OK (len=\' . strlen((string)$res) . \')\';\\\\n}\\\\n\\\\n$tx = Yii::$app-\\\\u003edb-\\\\u003ebeginTransaction();\\\\n$jadwalId = common\\\\\\\\models\\\\\\\\JadwalDokter::find()-\\\\u003ewhere([\'aktif\' =\\\\u003e 1])-\\\\u003eselect(\'id_jadwal\')-\\\\u003escalar();\\\\n$form = new petugasBackend\\\\\\\\models\\\\\\\\WalkInForm([\\\\n    \'nik\' =\\\\u003e \'999888777\',\\\\n    \'nama\' =\\\\u003e \'Test Pasien Smoke\',\\\\n    \'no_telp\' =\\\\u003e \'812345678\',\\\\n    \'id_jadwal\' =\\\\u003e (string) $jadwalId,\\\\n    \'keluhan\' =\\\\u003e \'Demam ringan\',\\\\n]);\\\\n$rsv = $form-\\\\u003esimpanWalkIn((int) $petugas-\\\\u003eid);\\\\n$out[] = \'WalkInForm::simpanWalkIn =\\\\u003e \' . ($rsv ? \\\\\\\"OK ({$rsv-\\\\u003ekode_antrian}, status={$rsv-\\\\u003estatus})\\\\\\\" : \'ERR: \' . json_encode($form-\\\\u003eerrors));\\\\nif ($rsv) {\\\\n    $viewHtml = $app-\\\\u003erunAction(\'antrean/view\', [\'id\' =\\\\u003e (int) $rsv-\\\\u003eid_reservasi]);\\\\n    $out[] = \'antrean/view =\\\\u003e OK (len=\' . strlen((string)$viewHtml) . \')\';\\\\n}\\\\n$tx-\\\\u003erollBack();\\\\n\\\\nob_end_clean();\\\\necho implode(\\\\\\\"\\\\\\\\n\\\\\\\", $out) . \\\\\\\"\\\\\\\\n\\\\\\\";\\\\n\'@; $tmp = \\\\\\\"C:\\\\\\\\Users\\\\\\\\Asus\\\\\\\\.gemini\\\\\\\\antigravity\\\\\\\\brain\\\\\\\\684c7bde-2414-4635-9fc0-1e2af3705632\\\\\\\\scratch\\\\\\\\smoke_test.php\\\\\\\"; Set-Content -Path $tmp -Value $code; C:\\\\\\\\xampp\\\\\\\\php\\\\\\\\php.exe $tmp 2\\\\u003e\\\\u00261\\\",\\\"WaitMsBeforeAsync\\\":10000,\\\"toolSummary\\\":\\\"Run end-to-end Yii2 smoke test with DB rollback\\\"}\"}},\"conversationId\":\"684c7bde-2414-4635-9fc0-1e2af3705632\",\"stepIndex\":155,\"rootConversationId\":\"684c7bde-2414-4635-9fc0-1e2af3705632\",\"contentKind\":\"CONTENT_KIND_CONVERSATION\"}'
+    'ANTIGRAVITY_TRAJECTORY_ID' => 'f1d45527-9db4-441b-b468-2dc3f50baf69'
+    'APPDATA' => 'C:\\Users\\Asus\\AppData\\Roaming'
+    'CHROME_DEVTOOLS_MCP_JS' => 'C:\\Users\\Asus\\AppData\\Local\\Programs\\Antigravity\\resources\\app.asar.unpacked\\node_modules\\chrome-devtools-mcp\\build\\src\\bin\\chrome-devtools-mcp.js'
+    'CHROME_DEVTOOLS_MCP_NO_CONFIG_DISCOVERY' => '1'
+    'CHROME_DEVTOOLS_MCP_NO_UPDATE_CHECKS' => '1'
+    'CHROME_DEVTOOLS_MCP_NO_USAGE_STATISTICS' => '1'
+    'CommonProgramFiles' => 'C:\\Program Files\\Common Files'
+    'CommonProgramFiles(x86)' => 'C:\\Program Files (x86)\\Common Files'
+    'CommonProgramW6432' => 'C:\\Program Files\\Common Files'
+    'COMPUTERNAME' => 'JEANE'
+    'ComSpec' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'DriverData' => 'C:\\Windows\\System32\\Drivers\\DriverData'
+    'EFC_12328_1262719628' => '1'
+    'EFC_12328_1592913036' => '1'
+    'EFC_12328_2283032206' => '1'
+    'EFC_12328_2946480783' => '1'
+    'EFC_12328_344590478' => '1'
+    'EFC_12328_3789132940' => '1'
+    'EFC_12328_4126798990' => '1'
+    'FPS_BROWSER_APP_PROFILE_STRING' => 'Internet Explorer'
+    'FPS_BROWSER_USER_PROFILE_STRING' => 'Default'
+    'GIT_EDITOR' => 'false'
+    'GIT_PAGER' => 'cat'
+    'HOMEDRIVE' => 'C:'
+    'HOMEPATH' => '\\Users\\Asus'
+    'LOCALAPPDATA' => 'C:\\Users\\Asus\\AppData\\Local'
+    'LOGONSERVER' => '\\\\JEANE'
+    'NUMBER_OF_PROCESSORS' => '20'
+    'OneDrive' => 'C:\\Users\\Asus\\OneDrive'
+    'OneDriveConsumer' => 'C:\\Users\\Asus\\OneDrive'
+    'OS' => 'Windows_NT'
+    'PAGER' => 'cat'
+    'PATH' => 'C:/Users/Asus/.gemini/antigravity/bin;C:\\Users\\Asus\\AppData\\Roaming\\Antigravity\\bin;C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Windows\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files\\nodejs\\;C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn\\;C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\;C:\\Program Files\\dotnet\\;C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\;C:\\Program Files\\WSL\\;C:\\Program Files\\Git\\cmd;C:\\Users\\Asus\\scoop\\shims;C:\\Users\\Asus\\AppData\\Local\\com.LangflowDesktop\\uv;C:\\Users\\Asus\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\Asus\\AppData\\Local\\Programs\\Microsoft VS Code\\bin;C:\\Program Files\\JetBrains\\IntelliJ IDEA 2026.1.1\\bin;C:\\Users\\Asus\\AppData\\Local\\Programs\\Antigravity\\bin;C:\\Users\\Asus\\AppData\\Roaming\\npm;C:\\Users\\Asus\\AppData\\Local\\Programs\\Ollama;C:\\Users\\Asus\\AppData\\Local\\Programs\\Antigravity IDE\\bin;C:\\xampp\\php;C:\\Users\\Asus\\composer;C:\\Users\\Asus\\AppData\\Roaming\\Composer\\vendor\\bin;C:\\Users\\Asus\\.dotnet\\tools;C:\\Users\\Asus\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim;C:\\Users\\Asus\\AppData\\Local\\GitHubDesktop\\bin;C:\\Users\\Asus\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.CPL'
+    'PROCESSOR_ARCHITECTURE' => 'AMD64'
+    'PROCESSOR_IDENTIFIER' => 'Intel64 Family 6 Model 186 Stepping 2, GenuineIntel'
+    'PROCESSOR_LEVEL' => '6'
+    'PROCESSOR_REVISION' => 'ba02'
+    'ProgramData' => 'C:\\ProgramData'
+    'ProgramFiles' => 'C:\\Program Files'
+    'ProgramFiles(x86)' => 'C:\\Program Files (x86)'
+    'ProgramW6432' => 'C:\\Program Files'
+    'PSModulePath' => 'C:\\Users\\Asus\\OneDrive\\Documents\\WindowsPowerShell\\Modules;C:\\Program Files\\WindowsPowerShell\\Modules;C:\\WINDOWS\\system32\\WindowsPowerShell\\v1.0\\Modules'
+    'PUBLIC' => 'C:\\Users\\Public'
+    'PYTHONUTF8' => '1'
+    'SESSIONNAME' => 'Console'
+    'SystemDrive' => 'C:'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'TEMP' => 'C:\\Users\\Asus\\AppData\\Local\\Temp'
+    'TERM' => 'dumb'
+    'TMP' => 'C:\\Users\\Asus\\AppData\\Local\\Temp'
+    'USERDOMAIN' => 'JEANE'
+    'USERDOMAIN_ROAMINGPROFILE' => 'JEANE'
+    'USERNAME' => 'Asus'
+    'USERPROFILE' => 'C:\\Users\\Asus'
+    'VBOX_MSI_INSTALL_PATH' => 'C:\\Program Files\\Oracle\\VirtualBox\\'
+    'windir' => 'C:\\WINDOWS'
+    'ZES_ENABLE_SYSMAN' => '1'
+    'PHP_SELF' => 'C:\\Users\\Asus\\.gemini\\antigravity\\brain\\684c7bde-2414-4635-9fc0-1e2af3705632\\scratch\\smoke_test.php'
+    'SCRIPT_NAME' => 'C:\\Users\\Asus\\.gemini\\antigravity\\brain\\684c7bde-2414-4635-9fc0-1e2af3705632\\scratch\\smoke_test.php'
+    'SCRIPT_FILENAME' => 'C:\\Users\\Asus\\.gemini\\antigravity\\brain\\684c7bde-2414-4635-9fc0-1e2af3705632\\scratch\\smoke_test.php'
+    'PATH_TRANSLATED' => 'C:\\Users\\Asus\\.gemini\\antigravity\\brain\\684c7bde-2414-4635-9fc0-1e2af3705632\\scratch\\smoke_test.php'
+    'DOCUMENT_ROOT' => ''
+    'REQUEST_TIME_FLOAT' => 1797094945.4348
+    'REQUEST_TIME' => 1797094945
+    'argv' => [
+        0 => 'C:\\Users\\Asus\\.gemini\\antigravity\\brain\\684c7bde-2414-4635-9fc0-1e2af3705632\\scratch\\smoke_test.php'
+    ]
+    'argc' => 1
+    'REQUEST_URI' => '/Clinic-Y.A.I/petugasbackend/web/index.php'
+    'HTTP_HOST' => 'localhost'
+]
+2026-12-12 18:03:09 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:99
+2026-12-12 18:03:09 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:99
+2026-12-12 18:03:09 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:99
+2026-12-12 18:03:09 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:99
+2026-12-12 18:03:09 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:99
+2026-12-12 18:03:09 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:99
+2026-12-12 18:03:09 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:99
+2026-12-12 18:03:09 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:128
+2026-12-12 18:03:09 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:128
+2026-12-12 18:03:09 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:128
+2026-12-12 18:03:09 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:128
+2026-12-12 18:03:09 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:128
+2026-12-12 18:03:09 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:128
+2026-12-12 18:03:09 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:128
+2026-12-12 18:03:09 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:128
+2026-12-12 18:03:09 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:128
+2026-12-12 18:03:09 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\JadwalDokterController.php:64
+2026-12-12 18:03:09 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\JadwalDokterController.php:64
+2026-12-12 18:03:09 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\JadwalDokterController.php:64
+2026-12-12 18:03:09 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\JadwalDokterController.php:64
+2026-12-12 18:03:09 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\JadwalDokterController.php:64
+2026-12-12 18:03:09 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\JadwalDokterController.php:64
+2026-12-12 18:03:09 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\JadwalDokterController.php:64
+2026-12-12 18:03:09 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\JadwalDokterController.php:85
+2026-12-12 18:03:09 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\JadwalDokterController.php:85
+2026-12-12 18:03:09 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\JadwalDokterController.php:85
+2026-12-12 18:03:09 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\JadwalDokterController.php:85
+2026-12-12 18:03:09 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\JadwalDokterController.php:85
+2026-12-12 18:03:09 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\JadwalDokterController.php:85
+2026-12-12 18:03:09 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\JadwalDokterController.php:85
+2026-12-12 18:03:10 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\LaporanController.php:60
+2026-12-12 18:03:10 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\LaporanController.php:60
+2026-12-12 18:03:10 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\LaporanController.php:60
+2026-12-12 18:03:10 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\LaporanController.php:60
+2026-12-12 18:03:10 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\LaporanController.php:60
+2026-12-12 18:03:10 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\LaporanController.php:60
+2026-12-12 18:03:10 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\LaporanController.php:60
+2026-12-12 18:03:10 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\TiketCsController.php:57
+2026-12-12 18:03:10 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\TiketCsController.php:57
+2026-12-12 18:03:10 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\TiketCsController.php:57
+2026-12-12 18:03:10 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\TiketCsController.php:57
+2026-12-12 18:03:10 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\TiketCsController.php:57
+2026-12-12 18:03:10 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\TiketCsController.php:57
+2026-12-12 18:03:10 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\TiketCsController.php:57
+2026-12-12 18:03:10 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:185
+2026-12-12 18:03:10 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:185
+2026-12-12 18:03:10 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:185
+2026-12-12 18:03:10 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:185
+2026-12-12 18:03:10 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:185
+2026-12-12 18:03:10 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:185
+2026-12-12 18:03:10 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:65
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:185
+2026-12-12 18:03:09 [][10][-][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = []
+
+$_SESSION = [
+    '__flash' => []
+]
+
+$_SERVER = [
+    'AGY_REQUIRE_AUTHENTICATED_UI_BOOTSTRAP' => '1'
+    'ALLUSERSPROFILE' => 'C:\\ProgramData'
+    'ANTIGRAVITY_AGENT' => '1'
+    'ANTIGRAVITY_AGENTAPI_EXE' => 'C:\\Users\\Asus\\AppData\\Local\\Programs\\Antigravity\\resources\\bin\\language_server.exe'
+    'ANTIGRAVITY_APP_DATA_DIR' => 'C:/Users/Asus/.gemini/antigravity'
+    'ANTIGRAVITY_CONVERSATION_ID' => '684c7bde-2414-4635-9fc0-1e2af3705632'
+    'ANTIGRAVITY_CSRF_TOKEN' => '4f4482ee-5079-4145-9d04-1f70797924df'
+    'ANTIGRAVITY_LS_ADDRESS' => 'localhost:59019'
+    'ANTIGRAVITY_LS_VERSION' => 'hub-2.39.0'
+    'ANTIGRAVITY_PROJECT_ID' => '38cbe901-7c9b-4222-9175-b84a1b2708a8'
+    'ANTIGRAVITY_SOURCE_METADATA' => '{\"tool\":{\"conversationId\":\"684c7bde-2414-4635-9fc0-1e2af3705632\",\"stepIndex\":173,\"toolCall\":{\"id\":\"call_2236239705616208700\",\"name\":\"run_command\",\"argumentsJson\":\"{\\\"CommandLine\\\":\\\"cd \\\\\\\"C:\\\\\\\\xampp\\\\\\\\htdocs\\\\\\\\Clinic-Y.A.I\\\\\\\"; $files = @(\\\\\\\"common/models/Pasien.php\\\\\\\",\\\\\\\"common/models/PetugasPendaftaran.php\\\\\\\",\\\\\\\"common/models/Reservasi.php\\\\\\\",\\\\\\\"petugasbackend/models/WalkInForm.php\\\\\\\",\\\\\\\"petugasbackend/controllers/AntreanController.php\\\\\\\",\\\\\\\"petugasbackend/controllers/JadwalDokterController.php\\\\\\\",\\\\\\\"petugasbackend/controllers/SiteController.php\\\\\\\",\\\\\\\"petugasbackend/views/layouts/_header.php\\\\\\\",\\\\\\\"petugasbackend/views/layouts/_footer.php\\\\\\\",\\\\\\\"petugasbackend/views/layouts/_sidebar.php\\\\\\\",\\\\\\\"petugasbackend/views/layouts/main.php\\\\\\\",\\\\\\\"petugasbackend/views/site/index.php\\\\\\\",\\\\\\\"petugasbackend/views/site/login.php\\\\\\\",\\\\\\\"petugasbackend/views/antrean/index2.php\\\\\\\",\\\\\\\"petugasbackend/views/antrean/walk-in.php\\\\\\\",\\\\\\\"petugasbackend/views/antrean/view.php\\\\\\\"); foreach ($f in $files) { C:\\\\\\\\xampp\\\\\\\\php\\\\\\\\php.exe -l $f }; C:\\\\\\\\xampp\\\\\\\\php\\\\\\\\php.exe vendor/bin/phpcs --standard=phpcs.xml.dist common/models/Pasien.php common/models/PetugasPendaftaran.php common/models/Reservasi.php petugasbackend/models/WalkInForm.php petugasbackend/controllers/AntreanController.php petugasbackend/views/layouts/_sidebar.php petugasbackend/views/site/index.php petugasbackend/views/antrean/index2.php petugasbackend/views/antrean/walk-in.php petugasbackend/views/antrean/view.php 2\\\\u003e\\\\u00261; C:\\\\\\\\xampp\\\\\\\\php\\\\\\\\php.exe \\\\\\\"C:\\\\\\\\Users\\\\\\\\Asus\\\\\\\\.gemini\\\\\\\\antigravity\\\\\\\\brain\\\\\\\\684c7bde-2414-4635-9fc0-1e2af3705632\\\\\\\\scratch\\\\\\\\smoke_test.php\\\\\\\" 2\\\\u003e\\\\u00261\\\",\\\"WaitMsBeforeAsync\\\":10000,\\\"toolSummary\\\":\\\"Run final lint, phpcs, and Yii2 smoke test\\\"}\"}},\"conversationId\":\"684c7bde-2414-4635-9fc0-1e2af3705632\",\"stepIndex\":173,\"rootConversationId\":\"684c7bde-2414-4635-9fc0-1e2af3705632\",\"contentKind\":\"CONTENT_KIND_CONVERSATION\"}'
+    'ANTIGRAVITY_TRAJECTORY_ID' => 'f1d45527-9db4-441b-b468-2dc3f50baf69'
+    'APPDATA' => 'C:\\Users\\Asus\\AppData\\Roaming'
+    'CHROME_DEVTOOLS_MCP_JS' => 'C:\\Users\\Asus\\AppData\\Local\\Programs\\Antigravity\\resources\\app.asar.unpacked\\node_modules\\chrome-devtools-mcp\\build\\src\\bin\\chrome-devtools-mcp.js'
+    'CHROME_DEVTOOLS_MCP_NO_CONFIG_DISCOVERY' => '1'
+    'CHROME_DEVTOOLS_MCP_NO_UPDATE_CHECKS' => '1'
+    'CHROME_DEVTOOLS_MCP_NO_USAGE_STATISTICS' => '1'
+    'CommonProgramFiles' => 'C:\\Program Files\\Common Files'
+    'CommonProgramFiles(x86)' => 'C:\\Program Files (x86)\\Common Files'
+    'CommonProgramW6432' => 'C:\\Program Files\\Common Files'
+    'COMPUTERNAME' => 'JEANE'
+    'ComSpec' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'DriverData' => 'C:\\Windows\\System32\\Drivers\\DriverData'
+    'EFC_12328_1262719628' => '1'
+    'EFC_12328_1592913036' => '1'
+    'EFC_12328_2283032206' => '1'
+    'EFC_12328_2946480783' => '1'
+    'EFC_12328_344590478' => '1'
+    'EFC_12328_3789132940' => '1'
+    'EFC_12328_4126798990' => '1'
+    'FPS_BROWSER_APP_PROFILE_STRING' => 'Internet Explorer'
+    'FPS_BROWSER_USER_PROFILE_STRING' => 'Default'
+    'GIT_EDITOR' => 'false'
+    'GIT_PAGER' => 'cat'
+    'HOMEDRIVE' => 'C:'
+    'HOMEPATH' => '\\Users\\Asus'
+    'LOCALAPPDATA' => 'C:\\Users\\Asus\\AppData\\Local'
+    'LOGONSERVER' => '\\\\JEANE'
+    'NUMBER_OF_PROCESSORS' => '20'
+    'OneDrive' => 'C:\\Users\\Asus\\OneDrive'
+    'OneDriveConsumer' => 'C:\\Users\\Asus\\OneDrive'
+    'OS' => 'Windows_NT'
+    'PAGER' => 'cat'
+    'PATH' => 'C:/Users/Asus/.gemini/antigravity/bin;C:\\Users\\Asus\\AppData\\Roaming\\Antigravity\\bin;C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Windows\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files\\nodejs\\;C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn\\;C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\;C:\\Program Files\\dotnet\\;C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\;C:\\Program Files\\WSL\\;C:\\Program Files\\Git\\cmd;C:\\Users\\Asus\\scoop\\shims;C:\\Users\\Asus\\AppData\\Local\\com.LangflowDesktop\\uv;C:\\Users\\Asus\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\Asus\\AppData\\Local\\Programs\\Microsoft VS Code\\bin;C:\\Program Files\\JetBrains\\IntelliJ IDEA 2026.1.1\\bin;C:\\Users\\Asus\\AppData\\Local\\Programs\\Antigravity\\bin;C:\\Users\\Asus\\AppData\\Roaming\\npm;C:\\Users\\Asus\\AppData\\Local\\Programs\\Ollama;C:\\Users\\Asus\\AppData\\Local\\Programs\\Antigravity IDE\\bin;C:\\xampp\\php;C:\\Users\\Asus\\composer;C:\\Users\\Asus\\AppData\\Roaming\\Composer\\vendor\\bin;C:\\Users\\Asus\\.dotnet\\tools;C:\\Users\\Asus\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim;C:\\Users\\Asus\\AppData\\Local\\GitHubDesktop\\bin;C:\\Users\\Asus\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.CPL'
+    'PROCESSOR_ARCHITECTURE' => 'AMD64'
+    'PROCESSOR_IDENTIFIER' => 'Intel64 Family 6 Model 186 Stepping 2, GenuineIntel'
+    'PROCESSOR_LEVEL' => '6'
+    'PROCESSOR_REVISION' => 'ba02'
+    'ProgramData' => 'C:\\ProgramData'
+    'ProgramFiles' => 'C:\\Program Files'
+    'ProgramFiles(x86)' => 'C:\\Program Files (x86)'
+    'ProgramW6432' => 'C:\\Program Files'
+    'PSModulePath' => 'C:\\Users\\Asus\\OneDrive\\Documents\\WindowsPowerShell\\Modules;C:\\Program Files\\WindowsPowerShell\\Modules;C:\\WINDOWS\\system32\\WindowsPowerShell\\v1.0\\Modules'
+    'PUBLIC' => 'C:\\Users\\Public'
+    'PYTHONUTF8' => '1'
+    'SESSIONNAME' => 'Console'
+    'SystemDrive' => 'C:'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'TEMP' => 'C:\\Users\\Asus\\AppData\\Local\\Temp'
+    'TERM' => 'dumb'
+    'TMP' => 'C:\\Users\\Asus\\AppData\\Local\\Temp'
+    'USERDOMAIN' => 'JEANE'
+    'USERDOMAIN_ROAMINGPROFILE' => 'JEANE'
+    'USERNAME' => 'Asus'
+    'USERPROFILE' => 'C:\\Users\\Asus'
+    'VBOX_MSI_INSTALL_PATH' => 'C:\\Program Files\\Oracle\\VirtualBox\\'
+    'windir' => 'C:\\WINDOWS'
+    'ZES_ENABLE_SYSMAN' => '1'
+    'PHP_SELF' => 'C:\\Users\\Asus\\.gemini\\antigravity\\brain\\684c7bde-2414-4635-9fc0-1e2af3705632\\scratch\\smoke_test.php'
+    'SCRIPT_NAME' => 'C:\\Users\\Asus\\.gemini\\antigravity\\brain\\684c7bde-2414-4635-9fc0-1e2af3705632\\scratch\\smoke_test.php'
+    'SCRIPT_FILENAME' => 'C:\\Users\\Asus\\.gemini\\antigravity\\brain\\684c7bde-2414-4635-9fc0-1e2af3705632\\scratch\\smoke_test.php'
+    'PATH_TRANSLATED' => 'C:\\Users\\Asus\\.gemini\\antigravity\\brain\\684c7bde-2414-4635-9fc0-1e2af3705632\\scratch\\smoke_test.php'
+    'DOCUMENT_ROOT' => ''
+    'REQUEST_TIME_FLOAT' => 1797094989.5731
+    'REQUEST_TIME' => 1797094989
+    'argv' => [
+        0 => 'C:\\Users\\Asus\\.gemini\\antigravity\\brain\\684c7bde-2414-4635-9fc0-1e2af3705632\\scratch\\smoke_test.php'
+    ]
+    'argc' => 1
+    'REQUEST_URI' => '/Clinic-Y.A.I/petugasbackend/web/index.php'
+    'HTTP_HOST' => 'localhost'
+]
+2026-12-12 18:05:33 [::1][10][npuomn4bknql2sbcm3t5p4nm4d][error][yii\web\HttpException:404] yii\base\InvalidRouteException: Unable to resolve the request "jadwal-dokter/index2". in C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Module.php:556
+Stack trace:
+#0 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\web\Application.php(105): yii\base\Module->runAction('jadwal-dokter/i...', Array)
+#1 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Application.php(382): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\web\index.php(19): yii\base\Application->run()
+#3 {main}
+
+Next yii\web\NotFoundHttpException: Halaman tidak ditemukan. in C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\web\Application.php:117
+Stack trace:
+#0 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Application.php(382): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\web\index.php(19): yii\base\Application->run()
+#2 {main}
+2026-12-12 18:05:33 [::1][10][npuomn4bknql2sbcm3t5p4nm4d][info][application] $_GET = [
+    'r' => 'jadwal-dokter/index2'
+]
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_identity-frontend' => '215a453aadc0f11fc1e52e82fca857cb7ab45167451521b014ffb788b6680db3a:2:{i:0;s:18:\"_identity-frontend\";i:1;s:47:\"[10,\"-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G\",2592000]\";}'
+    '_identity-backend' => 'e6610987769f45e6f7d41573b8d1c67d8054f319b77a98f41be19e178c1e94a9a:2:{i:0;s:17:\"_identity-backend\";i:1;s:46:\"[1,\"pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy\",2592000]\";}'
+    '_identity-adminKlinik' => 'a46383121edcfd74faef80c56c794cf5e622c15f23705ceed2b1eb0563047ab3a:2:{i:0;s:21:\"_identity-adminKlinik\";i:1;s:46:\"[1,\"pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy\",2592000]\";}'
+    '_csrf-petugasBackend' => 'ba14537b9a4a6ef75a0354f194365e873c184dfb993f3e5d47bf1919a2b534e6a:2:{i:0;s:20:\"_csrf-petugasBackend\";i:1;s:32:\"ItsPRUud2fwEM_5qiW8KdxjHRHaTGd1p\";}'
+    'yai-petugas-pendaftaran' => 'npuomn4bknql2sbcm3t5p4nm4d'
+    'yai-klinik-pasien' => 'm6rgn57c2a8ng1rqpbikrmpkjj'
+    '_csrf-pasien' => '73dc4f645c64861a83efdce0621a56f67f01d257f0db413ed32049ebc3ec7ba8a:2:{i:0;s:12:\"_csrf-pasien\";i:1;s:32:\"Zaz9RYWi33nxC9URaGWACJnVvjX216AD\";}'
+    '_identity-petugasBackend' => 'fbbebf2de737281f6679bb9e9556d354c76dc0d9744b5b2a47ae42899f1ac780a:2:{i:0;s:24:\"_identity-petugasBackend\";i:1;s:47:\"[10,\"-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G\",2592000]\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__returnUrl' => 'http://localhost:8082/Clinic-Y.A.I/petugasBackend/web/index.php'
+    '__id' => 10
+    '__authKey' => '-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G'
+]
+
+$_SERVER = [
+    'MIBDIRS' => 'C:/xampp/php/extras/mibs'
+    'MYSQL_HOME' => '\\xampp\\mysql\\bin'
+    'OPENSSL_CONF' => 'C:/xampp/apache/bin/openssl.cnf'
+    'PHP_PEAR_SYSCONF_DIR' => '\\xampp\\php'
+    'PHPRC' => '\\xampp\\php'
+    'TMP' => '\\xampp\\tmp'
+    'HTTP_HOST' => 'localhost:8082'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_REFERER' => 'http://localhost:8082/Clinic-Y.A.I/petugasBackend/web/index.php?r=antrean%2Findex2'
+    'HTTP_COOKIE' => '_identity-frontend=215a453aadc0f11fc1e52e82fca857cb7ab45167451521b014ffb788b6680db3a%3A2%3A%7Bi%3A0%3Bs%3A18%3A%22_identity-frontend%22%3Bi%3A1%3Bs%3A47%3A%22%5B10%2C%22-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G%22%2C2592000%5D%22%3B%7D; _identity-backend=e6610987769f45e6f7d41573b8d1c67d8054f319b77a98f41be19e178c1e94a9a%3A2%3A%7Bi%3A0%3Bs%3A17%3A%22_identity-backend%22%3Bi%3A1%3Bs%3A46%3A%22%5B1%2C%22pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy%22%2C2592000%5D%22%3B%7D; _identity-adminKlinik=a46383121edcfd74faef80c56c794cf5e622c15f23705ceed2b1eb0563047ab3a%3A2%3A%7Bi%3A0%3Bs%3A21%3A%22_identity-adminKlinik%22%3Bi%3A1%3Bs%3A46%3A%22%5B1%2C%22pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy%22%2C2592000%5D%22%3B%7D; _csrf-petugasBackend=ba14537b9a4a6ef75a0354f194365e873c184dfb993f3e5d47bf1919a2b534e6a%3A2%3A%7Bi%3A0%3Bs%3A20%3A%22_csrf-petugasBackend%22%3Bi%3A1%3Bs%3A32%3A%22ItsPRUud2fwEM_5qiW8KdxjHRHaTGd1p%22%3B%7D; yai-petugas-pendaftaran=npuomn4bknql2sbcm3t5p4nm4d; yai-klinik-pasien=m6rgn57c2a8ng1rqpbikrmpkjj; _csrf-pasien=73dc4f645c64861a83efdce0621a56f67f01d257f0db413ed32049ebc3ec7ba8a%3A2%3A%7Bi%3A0%3Bs%3A12%3A%22_csrf-pasien%22%3Bi%3A1%3Bs%3A32%3A%22Zaz9RYWi33nxC9URaGWACJnVvjX216AD%22%3B%7D; _identity-petugasBackend=fbbebf2de737281f6679bb9e9556d354c76dc0d9744b5b2a47ae42899f1ac780a%3A2%3A%7Bi%3A0%3Bs%3A24%3A%22_identity-petugasBackend%22%3Bi%3A1%3Bs%3A47%3A%22%5B10%2C%22-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G%22%2C2592000%5D%22%3B%7D'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_PRIORITY' => 'u=0, i'
+    'PATH' => 'C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Windows\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files\\nodejs\\;C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn\\;C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\;C:\\Program Files\\dotnet\\;C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\;C:\\Program Files\\WSL\\;C:\\Program Files\\Git\\cmd;C:\\WINDOWS\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'COMSPEC' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'WINDIR' => 'C:\\WINDOWS'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 Server at localhost Port 8082</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '8082'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'SERVER_ADMIN' => 'postmaster@localhost'
+    'SCRIPT_FILENAME' => 'C:/xampp/htdocs/Clinic-Y.A.I/petugasbackend/web/index.php'
+    'REMOTE_PORT' => '55665'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => 'r=jadwal-dokter%2Findex2'
+    'REQUEST_URI' => '/Clinic-Y.A.I/petugasBackend/web/index.php?r=jadwal-dokter%2Findex2'
+    'SCRIPT_NAME' => '/Clinic-Y.A.I/petugasBackend/web/index.php'
+    'PHP_SELF' => '/Clinic-Y.A.I/petugasBackend/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1797095133.1058
+    'REQUEST_TIME' => 1797095133
+]
+2026-12-12 18:05:34 [::1][10][npuomn4bknql2sbcm3t5p4nm4d][error][yii\web\HttpException:404] yii\base\InvalidRouteException: Unable to resolve the request "laporan/index2". in C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Module.php:556
+Stack trace:
+#0 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\web\Application.php(105): yii\base\Module->runAction('laporan/index2', Array)
+#1 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Application.php(382): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\web\index.php(19): yii\base\Application->run()
+#3 {main}
+
+Next yii\web\NotFoundHttpException: Halaman tidak ditemukan. in C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\web\Application.php:117
+Stack trace:
+#0 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Application.php(382): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\web\index.php(19): yii\base\Application->run()
+#2 {main}
+2026-12-12 18:05:34 [::1][10][npuomn4bknql2sbcm3t5p4nm4d][info][application] $_GET = [
+    'r' => 'laporan/index2'
+]
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_identity-frontend' => '215a453aadc0f11fc1e52e82fca857cb7ab45167451521b014ffb788b6680db3a:2:{i:0;s:18:\"_identity-frontend\";i:1;s:47:\"[10,\"-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G\",2592000]\";}'
+    '_identity-backend' => 'e6610987769f45e6f7d41573b8d1c67d8054f319b77a98f41be19e178c1e94a9a:2:{i:0;s:17:\"_identity-backend\";i:1;s:46:\"[1,\"pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy\",2592000]\";}'
+    '_identity-adminKlinik' => 'a46383121edcfd74faef80c56c794cf5e622c15f23705ceed2b1eb0563047ab3a:2:{i:0;s:21:\"_identity-adminKlinik\";i:1;s:46:\"[1,\"pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy\",2592000]\";}'
+    '_csrf-petugasBackend' => 'ba14537b9a4a6ef75a0354f194365e873c184dfb993f3e5d47bf1919a2b534e6a:2:{i:0;s:20:\"_csrf-petugasBackend\";i:1;s:32:\"ItsPRUud2fwEM_5qiW8KdxjHRHaTGd1p\";}'
+    'yai-petugas-pendaftaran' => 'npuomn4bknql2sbcm3t5p4nm4d'
+    'yai-klinik-pasien' => 'm6rgn57c2a8ng1rqpbikrmpkjj'
+    '_csrf-pasien' => '73dc4f645c64861a83efdce0621a56f67f01d257f0db413ed32049ebc3ec7ba8a:2:{i:0;s:12:\"_csrf-pasien\";i:1;s:32:\"Zaz9RYWi33nxC9URaGWACJnVvjX216AD\";}'
+    '_identity-petugasBackend' => 'fbbebf2de737281f6679bb9e9556d354c76dc0d9744b5b2a47ae42899f1ac780a:2:{i:0;s:24:\"_identity-petugasBackend\";i:1;s:47:\"[10,\"-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G\",2592000]\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__returnUrl' => 'http://localhost:8082/Clinic-Y.A.I/petugasBackend/web/index.php'
+    '__id' => 10
+    '__authKey' => '-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G'
+]
+
+$_SERVER = [
+    'MIBDIRS' => 'C:/xampp/php/extras/mibs'
+    'MYSQL_HOME' => '\\xampp\\mysql\\bin'
+    'OPENSSL_CONF' => 'C:/xampp/apache/bin/openssl.cnf'
+    'PHP_PEAR_SYSCONF_DIR' => '\\xampp\\php'
+    'PHPRC' => '\\xampp\\php'
+    'TMP' => '\\xampp\\tmp'
+    'HTTP_HOST' => 'localhost:8082'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_REFERER' => 'http://localhost:8082/Clinic-Y.A.I/petugasBackend/web/index.php?r=jadwal-dokter%2Findex2'
+    'HTTP_COOKIE' => '_identity-frontend=215a453aadc0f11fc1e52e82fca857cb7ab45167451521b014ffb788b6680db3a%3A2%3A%7Bi%3A0%3Bs%3A18%3A%22_identity-frontend%22%3Bi%3A1%3Bs%3A47%3A%22%5B10%2C%22-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G%22%2C2592000%5D%22%3B%7D; _identity-backend=e6610987769f45e6f7d41573b8d1c67d8054f319b77a98f41be19e178c1e94a9a%3A2%3A%7Bi%3A0%3Bs%3A17%3A%22_identity-backend%22%3Bi%3A1%3Bs%3A46%3A%22%5B1%2C%22pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy%22%2C2592000%5D%22%3B%7D; _identity-adminKlinik=a46383121edcfd74faef80c56c794cf5e622c15f23705ceed2b1eb0563047ab3a%3A2%3A%7Bi%3A0%3Bs%3A21%3A%22_identity-adminKlinik%22%3Bi%3A1%3Bs%3A46%3A%22%5B1%2C%22pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy%22%2C2592000%5D%22%3B%7D; _csrf-petugasBackend=ba14537b9a4a6ef75a0354f194365e873c184dfb993f3e5d47bf1919a2b534e6a%3A2%3A%7Bi%3A0%3Bs%3A20%3A%22_csrf-petugasBackend%22%3Bi%3A1%3Bs%3A32%3A%22ItsPRUud2fwEM_5qiW8KdxjHRHaTGd1p%22%3B%7D; yai-petugas-pendaftaran=npuomn4bknql2sbcm3t5p4nm4d; yai-klinik-pasien=m6rgn57c2a8ng1rqpbikrmpkjj; _csrf-pasien=73dc4f645c64861a83efdce0621a56f67f01d257f0db413ed32049ebc3ec7ba8a%3A2%3A%7Bi%3A0%3Bs%3A12%3A%22_csrf-pasien%22%3Bi%3A1%3Bs%3A32%3A%22Zaz9RYWi33nxC9URaGWACJnVvjX216AD%22%3B%7D; _identity-petugasBackend=fbbebf2de737281f6679bb9e9556d354c76dc0d9744b5b2a47ae42899f1ac780a%3A2%3A%7Bi%3A0%3Bs%3A24%3A%22_identity-petugasBackend%22%3Bi%3A1%3Bs%3A47%3A%22%5B10%2C%22-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G%22%2C2592000%5D%22%3B%7D'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_PRIORITY' => 'u=0, i'
+    'PATH' => 'C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Windows\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files\\nodejs\\;C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn\\;C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\;C:\\Program Files\\dotnet\\;C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\;C:\\Program Files\\WSL\\;C:\\Program Files\\Git\\cmd;C:\\WINDOWS\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'COMSPEC' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'WINDIR' => 'C:\\WINDOWS'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 Server at localhost Port 8082</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '8082'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'SERVER_ADMIN' => 'postmaster@localhost'
+    'SCRIPT_FILENAME' => 'C:/xampp/htdocs/Clinic-Y.A.I/petugasbackend/web/index.php'
+    'REMOTE_PORT' => '55665'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => 'r=laporan%2Findex2'
+    'REQUEST_URI' => '/Clinic-Y.A.I/petugasBackend/web/index.php?r=laporan%2Findex2'
+    'SCRIPT_NAME' => '/Clinic-Y.A.I/petugasBackend/web/index.php'
+    'PHP_SELF' => '/Clinic-Y.A.I/petugasBackend/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1797095134.3488
+    'REQUEST_TIME' => 1797095134
+]
+2026-12-12 18:07:27 [::1][10][npuomn4bknql2sbcm3t5p4nm4d][error][yii\base\ErrorException:2] yii\base\ErrorException: Undefined variable $sidebarItems in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\_sidebar.php:27
+Stack trace:
+#0 C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\_sidebar.php(27): yii\base\ErrorHandler->handleError(2, 'Undefined varia...', 'C:\\xampp\\htdocs...', 27)
+#1 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\View.php(345): require('C:\\xampp\\htdocs...')
+#2 [internal function]: yii\base\View->yii\base\{closure}('C:\\xampp\\htdocs...', Array)
+#3 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\View.php(350): call_user_func_array(Object(Closure), Array)
+#4 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\View.php(257): yii\base\View->renderPhpFile('C:\\xampp\\htdocs...', Array)
+#5 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\View.php(156): yii\base\View->renderFile('C:\\xampp\\htdocs...', Array, NULL)
+#6 C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php(31): yii\base\View->render('_sidebar')
+#7 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\View.php(345): require('C:\\xampp\\htdocs...')
+#8 [internal function]: yii\base\View->yii\base\{closure}('C:\\xampp\\htdocs...', Array)
+#9 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\View.php(350): call_user_func_array(Object(Closure), Array)
+#10 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\View.php(257): yii\base\View->renderPhpFile('C:\\xampp\\htdocs...', Array)
+#11 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Controller.php(438): yii\base\View->renderFile('C:\\xampp\\htdocs...', Array, Object(petugasBackend\controllers\SiteController))
+#12 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Controller.php(424): yii\base\Controller->renderContent('<div class="sit...')
+#13 C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\SiteController.php(108): yii\base\Controller->render('index', Array)
+#14 [internal function]: petugasBackend\controllers\SiteController->actionIndex()
+#15 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#16 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Controller.php(182): yii\base\InlineAction->runWithParams(Array)
+#17 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Module.php(547): yii\base\Controller->runAction('index', Array)
+#18 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\web\Application.php(105): yii\base\Module->runAction('site/index', Array)
+#19 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Application.php(382): yii\web\Application->handleRequest(Object(yii\web\Request))
+#20 C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\web\index.php(19): yii\base\Application->run()
+#21 {main}
+2026-12-12 18:07:27 [::1][10][npuomn4bknql2sbcm3t5p4nm4d][info][application] $_GET = [
+    'r' => 'site/index'
+]
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_identity-frontend' => '215a453aadc0f11fc1e52e82fca857cb7ab45167451521b014ffb788b6680db3a:2:{i:0;s:18:\"_identity-frontend\";i:1;s:47:\"[10,\"-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G\",2592000]\";}'
+    '_identity-backend' => 'e6610987769f45e6f7d41573b8d1c67d8054f319b77a98f41be19e178c1e94a9a:2:{i:0;s:17:\"_identity-backend\";i:1;s:46:\"[1,\"pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy\",2592000]\";}'
+    '_identity-adminKlinik' => 'a46383121edcfd74faef80c56c794cf5e622c15f23705ceed2b1eb0563047ab3a:2:{i:0;s:21:\"_identity-adminKlinik\";i:1;s:46:\"[1,\"pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy\",2592000]\";}'
+    '_csrf-petugasBackend' => 'ba14537b9a4a6ef75a0354f194365e873c184dfb993f3e5d47bf1919a2b534e6a:2:{i:0;s:20:\"_csrf-petugasBackend\";i:1;s:32:\"ItsPRUud2fwEM_5qiW8KdxjHRHaTGd1p\";}'
+    'yai-petugas-pendaftaran' => 'npuomn4bknql2sbcm3t5p4nm4d'
+    'yai-klinik-pasien' => 'm6rgn57c2a8ng1rqpbikrmpkjj'
+    '_csrf-pasien' => '73dc4f645c64861a83efdce0621a56f67f01d257f0db413ed32049ebc3ec7ba8a:2:{i:0;s:12:\"_csrf-pasien\";i:1;s:32:\"Zaz9RYWi33nxC9URaGWACJnVvjX216AD\";}'
+    '_identity-petugasBackend' => 'fbbebf2de737281f6679bb9e9556d354c76dc0d9744b5b2a47ae42899f1ac780a:2:{i:0;s:24:\"_identity-petugasBackend\";i:1;s:47:\"[10,\"-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G\",2592000]\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__returnUrl' => 'http://localhost:8082/Clinic-Y.A.I/petugasBackend/web/index.php'
+    '__id' => 10
+    '__authKey' => '-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G'
+]
+
+$_SERVER = [
+    'MIBDIRS' => 'C:/xampp/php/extras/mibs'
+    'MYSQL_HOME' => '\\xampp\\mysql\\bin'
+    'OPENSSL_CONF' => 'C:/xampp/apache/bin/openssl.cnf'
+    'PHP_PEAR_SYSCONF_DIR' => '\\xampp\\php'
+    'PHPRC' => '\\xampp\\php'
+    'TMP' => '\\xampp\\tmp'
+    'HTTP_HOST' => 'localhost:8082'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_REFERER' => 'http://localhost:8082/Clinic-Y.A.I/petugasBackend/web/index.php?r=laporan%2Findex2'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_COOKIE' => '_identity-frontend=215a453aadc0f11fc1e52e82fca857cb7ab45167451521b014ffb788b6680db3a%3A2%3A%7Bi%3A0%3Bs%3A18%3A%22_identity-frontend%22%3Bi%3A1%3Bs%3A47%3A%22%5B10%2C%22-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G%22%2C2592000%5D%22%3B%7D; _identity-backend=e6610987769f45e6f7d41573b8d1c67d8054f319b77a98f41be19e178c1e94a9a%3A2%3A%7Bi%3A0%3Bs%3A17%3A%22_identity-backend%22%3Bi%3A1%3Bs%3A46%3A%22%5B1%2C%22pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy%22%2C2592000%5D%22%3B%7D; _identity-adminKlinik=a46383121edcfd74faef80c56c794cf5e622c15f23705ceed2b1eb0563047ab3a%3A2%3A%7Bi%3A0%3Bs%3A21%3A%22_identity-adminKlinik%22%3Bi%3A1%3Bs%3A46%3A%22%5B1%2C%22pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy%22%2C2592000%5D%22%3B%7D; _csrf-petugasBackend=ba14537b9a4a6ef75a0354f194365e873c184dfb993f3e5d47bf1919a2b534e6a%3A2%3A%7Bi%3A0%3Bs%3A20%3A%22_csrf-petugasBackend%22%3Bi%3A1%3Bs%3A32%3A%22ItsPRUud2fwEM_5qiW8KdxjHRHaTGd1p%22%3B%7D; yai-petugas-pendaftaran=npuomn4bknql2sbcm3t5p4nm4d; yai-klinik-pasien=m6rgn57c2a8ng1rqpbikrmpkjj; _csrf-pasien=73dc4f645c64861a83efdce0621a56f67f01d257f0db413ed32049ebc3ec7ba8a%3A2%3A%7Bi%3A0%3Bs%3A12%3A%22_csrf-pasien%22%3Bi%3A1%3Bs%3A32%3A%22Zaz9RYWi33nxC9URaGWACJnVvjX216AD%22%3B%7D; _identity-petugasBackend=fbbebf2de737281f6679bb9e9556d354c76dc0d9744b5b2a47ae42899f1ac780a%3A2%3A%7Bi%3A0%3Bs%3A24%3A%22_identity-petugasBackend%22%3Bi%3A1%3Bs%3A47%3A%22%5B10%2C%22-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G%22%2C2592000%5D%22%3B%7D'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_PRIORITY' => 'u=0, i'
+    'PATH' => 'C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Windows\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files\\nodejs\\;C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn\\;C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\;C:\\Program Files\\dotnet\\;C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\;C:\\Program Files\\WSL\\;C:\\Program Files\\Git\\cmd;C:\\WINDOWS\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'COMSPEC' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'WINDIR' => 'C:\\WINDOWS'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 Server at localhost Port 8082</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '8082'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'SERVER_ADMIN' => 'postmaster@localhost'
+    'SCRIPT_FILENAME' => 'C:/xampp/htdocs/Clinic-Y.A.I/petugasbackend/web/index.php'
+    'REMOTE_PORT' => '60342'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => 'r=site%2Findex'
+    'REQUEST_URI' => '/Clinic-Y.A.I/petugasBackend/web/index.php?r=site%2Findex'
+    'SCRIPT_NAME' => '/Clinic-Y.A.I/petugasBackend/web/index.php'
+    'PHP_SELF' => '/Clinic-Y.A.I/petugasBackend/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1797095247.23
+    'REQUEST_TIME' => 1797095247
+]
+2026-12-12 18:09:58 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:44
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:71
+2026-12-12 18:09:58 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:44
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:71
+2026-12-12 18:09:58 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:44
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:71
+2026-12-12 18:09:58 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:44
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:71
+2026-12-12 18:09:58 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:44
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:71
+2026-12-12 18:09:58 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:44
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:71
+2026-12-12 18:09:58 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:44
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:71
+2026-12-12 18:09:58 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:44
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:100
+2026-12-12 18:09:58 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:44
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:100
+2026-12-12 18:09:58 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:44
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:100
+2026-12-12 18:09:58 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:44
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:100
+2026-12-12 18:09:58 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:44
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:100
+2026-12-12 18:09:58 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:44
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:100
+2026-12-12 18:09:58 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:44
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:100
+2026-12-12 18:09:58 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:44
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:100
+2026-12-12 18:09:58 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:44
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:100
+2026-12-12 18:09:58 [][10][-][error][yii\base\InvalidRouteException] yii\base\InvalidRouteException: Unable to resolve the request "jadwal-dokter/index2". in C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Module.php:556
+Stack trace:
+#0 C:\Users\Asus\.gemini\antigravity\brain\684c7bde-2414-4635-9fc0-1e2af3705632\scratch\smoke_test.php(29): yii\base\Module->runAction('jadwal-dokter/i...')
+#1 {main}
+2026-12-12 18:09:58 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:44
+2026-12-12 18:09:58 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:44
+2026-12-12 18:09:58 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:44
+2026-12-12 18:09:58 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:44
+2026-12-12 18:09:58 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:44
+2026-12-12 18:09:58 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:44
+2026-12-12 18:09:58 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:44
+2026-12-12 18:09:57 [][10][-][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = []
+
+$_SERVER = [
+    'AGY_REQUIRE_AUTHENTICATED_UI_BOOTSTRAP' => '1'
+    'ALLUSERSPROFILE' => 'C:\\ProgramData'
+    'ANTIGRAVITY_AGENT' => '1'
+    'ANTIGRAVITY_AGENTAPI_EXE' => 'C:\\Users\\Asus\\AppData\\Local\\Programs\\Antigravity\\resources\\bin\\language_server.exe'
+    'ANTIGRAVITY_APP_DATA_DIR' => 'C:/Users/Asus/.gemini/antigravity'
+    'ANTIGRAVITY_CONVERSATION_ID' => '684c7bde-2414-4635-9fc0-1e2af3705632'
+    'ANTIGRAVITY_CSRF_TOKEN' => '4f4482ee-5079-4145-9d04-1f70797924df'
+    'ANTIGRAVITY_LS_ADDRESS' => 'localhost:59019'
+    'ANTIGRAVITY_LS_VERSION' => 'hub-2.39.0'
+    'ANTIGRAVITY_PROJECT_ID' => '38cbe901-7c9b-4222-9175-b84a1b2708a8'
+    'ANTIGRAVITY_SOURCE_METADATA' => '{\"tool\":{\"conversationId\":\"684c7bde-2414-4635-9fc0-1e2af3705632\",\"stepIndex\":200,\"toolCall\":{\"id\":\"call_15577425188887682148\",\"name\":\"run_command\",\"argumentsJson\":\"{\\\"CommandLine\\\":\\\"cd \\\\\\\"C:\\\\\\\\xampp\\\\\\\\htdocs\\\\\\\\Clinic-Y.A.I\\\\\\\"; $files = @(\\\\\\\"common/models/Pasien.php\\\\\\\",\\\\\\\"common/models/PetugasPendaftaran.php\\\\\\\",\\\\\\\"common/models/Reservasi.php\\\\\\\",\\\\\\\"petugasbackend/models/WalkInForm.php\\\\\\\",\\\\\\\"petugasbackend/controllers/AntreanController.php\\\\\\\",\\\\\\\"petugasbackend/controllers/SiteController.php\\\\\\\",\\\\\\\"petugasbackend/views/layouts/_header.php\\\\\\\",\\\\\\\"petugasbackend/views/layouts/_footer.php\\\\\\\",\\\\\\\"petugasbackend/views/layouts/main.php\\\\\\\",\\\\\\\"petugasbackend/views/site/index.php\\\\\\\",\\\\\\\"petugasbackend/views/site/login.php\\\\\\\",\\\\\\\"petugasbackend/views/antrean/_loket.php\\\\\\\",\\\\\\\"petugasbackend/views/antrean/index2.php\\\\\\\",\\\\\\\"petugasbackend/views/antrean/walk-in.php\\\\\\\",\\\\\\\"petugasbackend/views/antrean/view.php\\\\\\\"); foreach ($f in $files) { C:\\\\\\\\xampp\\\\\\\\php\\\\\\\\php.exe -l $f }; C:\\\\\\\\xampp\\\\\\\\php\\\\\\\\php.exe vendor/bin/phpcs --standard=phpcs.xml.dist common/models/Pasien.php common/models/PetugasPendaftaran.php common/models/Reservasi.php petugasbackend/models/WalkInForm.php petugasbackend/controllers/AntreanController.php petugasbackend/controllers/SiteController.php petugasbackend/views/site/index.php petugasbackend/views/antrean/_loket.php petugasbackend/views/antrean/index2.php petugasbackend/views/antrean/walk-in.php petugasbackend/views/antrean/view.php 2\\\\u003e\\\\u00261; C:\\\\\\\\xampp\\\\\\\\php\\\\\\\\php.exe \\\\\\\"C:\\\\\\\\Users\\\\\\\\Asus\\\\\\\\.gemini\\\\\\\\antigravity\\\\\\\\brain\\\\\\\\684c7bde-2414-4635-9fc0-1e2af3705632\\\\\\\\scratch\\\\\\\\smoke_test.php\\\\\\\" 2\\\\u003e\\\\u00261\\\",\\\"WaitMsBeforeAsync\\\":10000,\\\"toolSummary\\\":\\\"Run lint, phpcs, and Yii2 smoke test\\\"}\"}},\"conversationId\":\"684c7bde-2414-4635-9fc0-1e2af3705632\",\"stepIndex\":200,\"rootConversationId\":\"684c7bde-2414-4635-9fc0-1e2af3705632\",\"contentKind\":\"CONTENT_KIND_CONVERSATION\"}'
+    'ANTIGRAVITY_TRAJECTORY_ID' => 'f1d45527-9db4-441b-b468-2dc3f50baf69'
+    'APPDATA' => 'C:\\Users\\Asus\\AppData\\Roaming'
+    'CHROME_DEVTOOLS_MCP_JS' => 'C:\\Users\\Asus\\AppData\\Local\\Programs\\Antigravity\\resources\\app.asar.unpacked\\node_modules\\chrome-devtools-mcp\\build\\src\\bin\\chrome-devtools-mcp.js'
+    'CHROME_DEVTOOLS_MCP_NO_CONFIG_DISCOVERY' => '1'
+    'CHROME_DEVTOOLS_MCP_NO_UPDATE_CHECKS' => '1'
+    'CHROME_DEVTOOLS_MCP_NO_USAGE_STATISTICS' => '1'
+    'CommonProgramFiles' => 'C:\\Program Files\\Common Files'
+    'CommonProgramFiles(x86)' => 'C:\\Program Files (x86)\\Common Files'
+    'CommonProgramW6432' => 'C:\\Program Files\\Common Files'
+    'COMPUTERNAME' => 'JEANE'
+    'ComSpec' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'DriverData' => 'C:\\Windows\\System32\\Drivers\\DriverData'
+    'EFC_12328_1262719628' => '1'
+    'EFC_12328_1592913036' => '1'
+    'EFC_12328_2283032206' => '1'
+    'EFC_12328_2946480783' => '1'
+    'EFC_12328_344590478' => '1'
+    'EFC_12328_3789132940' => '1'
+    'EFC_12328_4126798990' => '1'
+    'FPS_BROWSER_APP_PROFILE_STRING' => 'Internet Explorer'
+    'FPS_BROWSER_USER_PROFILE_STRING' => 'Default'
+    'GIT_EDITOR' => 'false'
+    'GIT_PAGER' => 'cat'
+    'HOMEDRIVE' => 'C:'
+    'HOMEPATH' => '\\Users\\Asus'
+    'LOCALAPPDATA' => 'C:\\Users\\Asus\\AppData\\Local'
+    'LOGONSERVER' => '\\\\JEANE'
+    'NUMBER_OF_PROCESSORS' => '20'
+    'OneDrive' => 'C:\\Users\\Asus\\OneDrive'
+    'OneDriveConsumer' => 'C:\\Users\\Asus\\OneDrive'
+    'OS' => 'Windows_NT'
+    'PAGER' => 'cat'
+    'PATH' => 'C:/Users/Asus/.gemini/antigravity/bin;C:\\Users\\Asus\\AppData\\Roaming\\Antigravity\\bin;C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Windows\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files\\nodejs\\;C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn\\;C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\;C:\\Program Files\\dotnet\\;C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\;C:\\Program Files\\WSL\\;C:\\Program Files\\Git\\cmd;C:\\Users\\Asus\\scoop\\shims;C:\\Users\\Asus\\AppData\\Local\\com.LangflowDesktop\\uv;C:\\Users\\Asus\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\Asus\\AppData\\Local\\Programs\\Microsoft VS Code\\bin;C:\\Program Files\\JetBrains\\IntelliJ IDEA 2026.1.1\\bin;C:\\Users\\Asus\\AppData\\Local\\Programs\\Antigravity\\bin;C:\\Users\\Asus\\AppData\\Roaming\\npm;C:\\Users\\Asus\\AppData\\Local\\Programs\\Ollama;C:\\Users\\Asus\\AppData\\Local\\Programs\\Antigravity IDE\\bin;C:\\xampp\\php;C:\\Users\\Asus\\composer;C:\\Users\\Asus\\AppData\\Roaming\\Composer\\vendor\\bin;C:\\Users\\Asus\\.dotnet\\tools;C:\\Users\\Asus\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim;C:\\Users\\Asus\\AppData\\Local\\GitHubDesktop\\bin;C:\\Users\\Asus\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.CPL'
+    'PROCESSOR_ARCHITECTURE' => 'AMD64'
+    'PROCESSOR_IDENTIFIER' => 'Intel64 Family 6 Model 186 Stepping 2, GenuineIntel'
+    'PROCESSOR_LEVEL' => '6'
+    'PROCESSOR_REVISION' => 'ba02'
+    'ProgramData' => 'C:\\ProgramData'
+    'ProgramFiles' => 'C:\\Program Files'
+    'ProgramFiles(x86)' => 'C:\\Program Files (x86)'
+    'ProgramW6432' => 'C:\\Program Files'
+    'PSModulePath' => 'C:\\Users\\Asus\\OneDrive\\Documents\\WindowsPowerShell\\Modules;C:\\Program Files\\WindowsPowerShell\\Modules;C:\\WINDOWS\\system32\\WindowsPowerShell\\v1.0\\Modules'
+    'PUBLIC' => 'C:\\Users\\Public'
+    'PYTHONUTF8' => '1'
+    'SESSIONNAME' => 'Console'
+    'SystemDrive' => 'C:'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'TEMP' => 'C:\\Users\\Asus\\AppData\\Local\\Temp'
+    'TERM' => 'dumb'
+    'TMP' => 'C:\\Users\\Asus\\AppData\\Local\\Temp'
+    'USERDOMAIN' => 'JEANE'
+    'USERDOMAIN_ROAMINGPROFILE' => 'JEANE'
+    'USERNAME' => 'Asus'
+    'USERPROFILE' => 'C:\\Users\\Asus'
+    'VBOX_MSI_INSTALL_PATH' => 'C:\\Program Files\\Oracle\\VirtualBox\\'
+    'windir' => 'C:\\WINDOWS'
+    'ZES_ENABLE_SYSMAN' => '1'
+    'PHP_SELF' => 'C:\\Users\\Asus\\.gemini\\antigravity\\brain\\684c7bde-2414-4635-9fc0-1e2af3705632\\scratch\\smoke_test.php'
+    'SCRIPT_NAME' => 'C:\\Users\\Asus\\.gemini\\antigravity\\brain\\684c7bde-2414-4635-9fc0-1e2af3705632\\scratch\\smoke_test.php'
+    'SCRIPT_FILENAME' => 'C:\\Users\\Asus\\.gemini\\antigravity\\brain\\684c7bde-2414-4635-9fc0-1e2af3705632\\scratch\\smoke_test.php'
+    'PATH_TRANSLATED' => 'C:\\Users\\Asus\\.gemini\\antigravity\\brain\\684c7bde-2414-4635-9fc0-1e2af3705632\\scratch\\smoke_test.php'
+    'DOCUMENT_ROOT' => ''
+    'REQUEST_TIME_FLOAT' => 1797095397.7905
+    'REQUEST_TIME' => 1797095397
+    'argv' => [
+        0 => 'C:\\Users\\Asus\\.gemini\\antigravity\\brain\\684c7bde-2414-4635-9fc0-1e2af3705632\\scratch\\smoke_test.php'
+    ]
+    'argc' => 1
+    'REQUEST_URI' => '/Clinic-Y.A.I/petugasbackend/web/index.php'
+    'HTTP_HOST' => 'localhost'
+]
+2026-12-12 18:10:21 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:44
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:71
+2026-12-12 18:10:21 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:44
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:71
+2026-12-12 18:10:21 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:44
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:71
+2026-12-12 18:10:21 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:44
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:71
+2026-12-12 18:10:21 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:44
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:71
+2026-12-12 18:10:21 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:44
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:71
+2026-12-12 18:10:21 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:44
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:71
+2026-12-12 18:10:21 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:44
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:100
+2026-12-12 18:10:21 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:44
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:100
+2026-12-12 18:10:21 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:44
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:100
+2026-12-12 18:10:21 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:44
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:100
+2026-12-12 18:10:21 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:44
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:100
+2026-12-12 18:10:21 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:44
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:100
+2026-12-12 18:10:21 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:44
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:100
+2026-12-12 18:10:21 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:44
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:100
+2026-12-12 18:10:21 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:44
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:100
+2026-12-12 18:10:22 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:44
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:157
+2026-12-12 18:10:22 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:44
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:157
+2026-12-12 18:10:22 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:44
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:157
+2026-12-12 18:10:22 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:44
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:157
+2026-12-12 18:10:22 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:44
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:157
+2026-12-12 18:10:22 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:44
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:157
+2026-12-12 18:10:22 [][10][-][warning][application] You're trying to register a file after View::endPage() has been called.
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\views\layouts\main.php:44
+    in C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\AntreanController.php:157
+2026-12-12 18:10:21 [][10][-][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = []
+
+$_SERVER = [
+    'AGY_REQUIRE_AUTHENTICATED_UI_BOOTSTRAP' => '1'
+    'ALLUSERSPROFILE' => 'C:\\ProgramData'
+    'ANTIGRAVITY_AGENT' => '1'
+    'ANTIGRAVITY_AGENTAPI_EXE' => 'C:\\Users\\Asus\\AppData\\Local\\Programs\\Antigravity\\resources\\bin\\language_server.exe'
+    'ANTIGRAVITY_APP_DATA_DIR' => 'C:/Users/Asus/.gemini/antigravity'
+    'ANTIGRAVITY_CONVERSATION_ID' => '684c7bde-2414-4635-9fc0-1e2af3705632'
+    'ANTIGRAVITY_CSRF_TOKEN' => '4f4482ee-5079-4145-9d04-1f70797924df'
+    'ANTIGRAVITY_LS_ADDRESS' => 'localhost:59019'
+    'ANTIGRAVITY_LS_VERSION' => 'hub-2.39.0'
+    'ANTIGRAVITY_PROJECT_ID' => '38cbe901-7c9b-4222-9175-b84a1b2708a8'
+    'ANTIGRAVITY_SOURCE_METADATA' => '{\"tool\":{\"conversationId\":\"684c7bde-2414-4635-9fc0-1e2af3705632\",\"stepIndex\":205,\"toolCall\":{\"id\":\"call_12936139811745024420\",\"name\":\"run_command\",\"argumentsJson\":\"{\\\"CommandLine\\\":\\\"$code = @\'\\\\n\\\\u003c?php\\\\nob_start();\\\\n$_SERVER[\'REQUEST_URI\'] = \'/Clinic-Y.A.I/petugasbackend/web/index.php\';\\\\n$_SERVER[\'HTTP_HOST\'] = \'localhost\';\\\\ndefine(\'YII_DEBUG\', true);\\\\ndefine(\'YII_ENV\', \'dev\');\\\\nrequire \'C:/xampp/htdocs/Clinic-Y.A.I/vendor/autoload.php\';\\\\nrequire \'C:/xampp/htdocs/Clinic-Y.A.I/vendor/yiisoft/yii2/Yii.php\';\\\\nrequire \'C:/xampp/htdocs/Clinic-Y.A.I/common/config/bootstrap.php\';\\\\nrequire \'C:/xampp/htdocs/Clinic-Y.A.I/petugasbackend/config/bootstrap.php\';\\\\n\\\\n$config = yii\\\\\\\\helpers\\\\\\\\ArrayHelper::merge(\\\\n    require \'C:/xampp/htdocs/Clinic-Y.A.I/common/config/main.php\',\\\\n    require \'C:/xampp/htdocs/Clinic-Y.A.I/common/config/main-local.php\',\\\\n    require \'C:/xampp/htdocs/Clinic-Y.A.I/petugasbackend/config/main.php\'\\\\n);\\\\n$config[\'components\'][\'request\'][\'scriptFile\'] = \'C:/xampp/htdocs/Clinic-Y.A.I/petugasbackend/web/index.php\';\\\\n$config[\'components\'][\'request\'][\'scriptUrl\'] = \'/Clinic-Y.A.I/petugasbackend/web/index.php\';\\\\n$config[\'components\'][\'assetManager\'][\'basePath\'] = \'C:/xampp/htdocs/Clinic-Y.A.I/petugasbackend/web/assets\';\\\\n$config[\'components\'][\'assetManager\'][\'baseUrl\'] = \'/Clinic-Y.A.I/petugasbackend/web/assets\';\\\\n\\\\n$app = new yii\\\\\\\\web\\\\\\\\Application($config);\\\\n$petugas = common\\\\\\\\models\\\\\\\\User::findOne([\'role\' =\\\\u003e common\\\\\\\\models\\\\\\\\User::ROLE_PETUGAS]);\\\\nif (!$petugas) { echo \\\\\\\"NO PETUGAS USER\\\\\\\\n\\\\\\\"; exit(1); }\\\\n$app-\\\\u003euser-\\\\u003esetIdentity($petugas);\\\\n\\\\n$out = [];\\\\nforeach ([\'site/index\', \'antrean/index2\', \'antrean/walk-in\'] as $route) {\\\\n    $res = $app-\\\\u003erunAction($route);\\\\n    $out[] = $route . \' =\\\\u003e OK (len=\' . strlen((string)$res) . \')\';\\\\n}\\\\n\\\\n$tx = Yii::$app-\\\\u003edb-\\\\u003ebeginTransaction();\\\\n$jadwalId = common\\\\\\\\models\\\\\\\\JadwalDokter::find()-\\\\u003ewhere([\'aktif\' =\\\\u003e 1])-\\\\u003eselect(\'id_jadwal\')-\\\\u003escalar();\\\\n$form = new petugasBackend\\\\\\\\models\\\\\\\\WalkInForm([\\\\n    \'nik\' =\\\\u003e \'999888777\',\\\\n    \'nama\' =\\\\u003e \'Test Pasien Smoke\',\\\\n    \'no_telp\' =\\\\u003e \'812345678\',\\\\n    \'id_jadwal\' =\\\\u003e (string) $jadwalId,\\\\n    \'keluhan\' =\\\\u003e \'Demam ringan\',\\\\n]);\\\\n$rsv = $form-\\\\u003esimpanWalkIn((int) $petugas-\\\\u003eid);\\\\n$out[] = \'WalkInForm::simpanWalkIn =\\\\u003e \' . ($rsv ? \\\\\\\"OK ({$rsv-\\\\u003ekode_antrian}, status={$rsv-\\\\u003estatus})\\\\\\\" : \'ERR: \' . json_encode($form-\\\\u003eerrors));\\\\nif ($rsv) {\\\\n    $viewHtml = $app-\\\\u003erunAction(\'antrean/view\', [\'id\' =\\\\u003e (int) $rsv-\\\\u003eid_reservasi]);\\\\n    $out[] = \'antrean/view =\\\\u003e OK (len=\' . strlen((string)$viewHtml) . \')\';\\\\n}\\\\n$tx-\\\\u003erollBack();\\\\n\\\\nob_end_clean();\\\\necho implode(\\\\\\\"\\\\\\\\n\\\\\\\", $out) . \\\\\\\"\\\\\\\\n\\\\\\\";\\\\n\'@; $tmp = \\\\\\\"C:\\\\\\\\Users\\\\\\\\Asus\\\\\\\\.gemini\\\\\\\\antigravity\\\\\\\\brain\\\\\\\\684c7bde-2414-4635-9fc0-1e2af3705632\\\\\\\\scratch\\\\\\\\smoke_test.php\\\\\\\"; Set-Content -Path $tmp -Value $code; cd \\\\\\\"C:\\\\\\\\xampp\\\\\\\\htdocs\\\\\\\\Clinic-Y.A.I\\\\\\\"; C:\\\\\\\\xampp\\\\\\\\php\\\\\\\\php.exe -l petugasbackend/views/antrean/walk-in.php; C:\\\\\\\\xampp\\\\\\\\php\\\\\\\\php.exe vendor/bin/phpcs --standard=phpcs.xml.dist common/models/Pasien.php common/models/PetugasPendaftaran.php common/models/Reservasi.php petugasbackend/models/WalkInForm.php petugasbackend/controllers/AntreanController.php petugasbackend/controllers/SiteController.php petugasbackend/views/site/index.php petugasbackend/views/antrean/_loket.php petugasbackend/views/antrean/index2.php petugasbackend/views/antrean/walk-in.php petugasbackend/views/antrean/view.php 2\\\\u003e\\\\u00261; C:\\\\\\\\xampp\\\\\\\\php\\\\\\\\php.exe $tmp 2\\\\u003e\\\\u00261\\\",\\\"WaitMsBeforeAsync\\\":10000,\\\"toolSummary\\\":\\\"Verify lint, phpcs, and Beranda/Antrean smoke test\\\"}\"}},\"conversationId\":\"684c7bde-2414-4635-9fc0-1e2af3705632\",\"stepIndex\":205,\"rootConversationId\":\"684c7bde-2414-4635-9fc0-1e2af3705632\",\"contentKind\":\"CONTENT_KIND_CONVERSATION\"}'
+    'ANTIGRAVITY_TRAJECTORY_ID' => 'f1d45527-9db4-441b-b468-2dc3f50baf69'
+    'APPDATA' => 'C:\\Users\\Asus\\AppData\\Roaming'
+    'CHROME_DEVTOOLS_MCP_JS' => 'C:\\Users\\Asus\\AppData\\Local\\Programs\\Antigravity\\resources\\app.asar.unpacked\\node_modules\\chrome-devtools-mcp\\build\\src\\bin\\chrome-devtools-mcp.js'
+    'CHROME_DEVTOOLS_MCP_NO_CONFIG_DISCOVERY' => '1'
+    'CHROME_DEVTOOLS_MCP_NO_UPDATE_CHECKS' => '1'
+    'CHROME_DEVTOOLS_MCP_NO_USAGE_STATISTICS' => '1'
+    'CommonProgramFiles' => 'C:\\Program Files\\Common Files'
+    'CommonProgramFiles(x86)' => 'C:\\Program Files (x86)\\Common Files'
+    'CommonProgramW6432' => 'C:\\Program Files\\Common Files'
+    'COMPUTERNAME' => 'JEANE'
+    'ComSpec' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'DriverData' => 'C:\\Windows\\System32\\Drivers\\DriverData'
+    'EFC_12328_1262719628' => '1'
+    'EFC_12328_1592913036' => '1'
+    'EFC_12328_2283032206' => '1'
+    'EFC_12328_2946480783' => '1'
+    'EFC_12328_344590478' => '1'
+    'EFC_12328_3789132940' => '1'
+    'EFC_12328_4126798990' => '1'
+    'FPS_BROWSER_APP_PROFILE_STRING' => 'Internet Explorer'
+    'FPS_BROWSER_USER_PROFILE_STRING' => 'Default'
+    'GIT_EDITOR' => 'false'
+    'GIT_PAGER' => 'cat'
+    'HOMEDRIVE' => 'C:'
+    'HOMEPATH' => '\\Users\\Asus'
+    'LOCALAPPDATA' => 'C:\\Users\\Asus\\AppData\\Local'
+    'LOGONSERVER' => '\\\\JEANE'
+    'NUMBER_OF_PROCESSORS' => '20'
+    'OneDrive' => 'C:\\Users\\Asus\\OneDrive'
+    'OneDriveConsumer' => 'C:\\Users\\Asus\\OneDrive'
+    'OS' => 'Windows_NT'
+    'PAGER' => 'cat'
+    'PATH' => 'C:/Users/Asus/.gemini/antigravity/bin;C:\\Users\\Asus\\AppData\\Roaming\\Antigravity\\bin;C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Windows\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files\\nodejs\\;C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn\\;C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\;C:\\Program Files\\dotnet\\;C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\;C:\\Program Files\\WSL\\;C:\\Program Files\\Git\\cmd;C:\\Users\\Asus\\scoop\\shims;C:\\Users\\Asus\\AppData\\Local\\com.LangflowDesktop\\uv;C:\\Users\\Asus\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\Asus\\AppData\\Local\\Programs\\Microsoft VS Code\\bin;C:\\Program Files\\JetBrains\\IntelliJ IDEA 2026.1.1\\bin;C:\\Users\\Asus\\AppData\\Local\\Programs\\Antigravity\\bin;C:\\Users\\Asus\\AppData\\Roaming\\npm;C:\\Users\\Asus\\AppData\\Local\\Programs\\Ollama;C:\\Users\\Asus\\AppData\\Local\\Programs\\Antigravity IDE\\bin;C:\\xampp\\php;C:\\Users\\Asus\\composer;C:\\Users\\Asus\\AppData\\Roaming\\Composer\\vendor\\bin;C:\\Users\\Asus\\.dotnet\\tools;C:\\Users\\Asus\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim;C:\\Users\\Asus\\AppData\\Local\\GitHubDesktop\\bin;C:\\Users\\Asus\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.CPL'
+    'PROCESSOR_ARCHITECTURE' => 'AMD64'
+    'PROCESSOR_IDENTIFIER' => 'Intel64 Family 6 Model 186 Stepping 2, GenuineIntel'
+    'PROCESSOR_LEVEL' => '6'
+    'PROCESSOR_REVISION' => 'ba02'
+    'ProgramData' => 'C:\\ProgramData'
+    'ProgramFiles' => 'C:\\Program Files'
+    'ProgramFiles(x86)' => 'C:\\Program Files (x86)'
+    'ProgramW6432' => 'C:\\Program Files'
+    'PSModulePath' => 'C:\\Users\\Asus\\OneDrive\\Documents\\WindowsPowerShell\\Modules;C:\\Program Files\\WindowsPowerShell\\Modules;C:\\WINDOWS\\system32\\WindowsPowerShell\\v1.0\\Modules'
+    'PUBLIC' => 'C:\\Users\\Public'
+    'PYTHONUTF8' => '1'
+    'SESSIONNAME' => 'Console'
+    'SystemDrive' => 'C:'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'TEMP' => 'C:\\Users\\Asus\\AppData\\Local\\Temp'
+    'TERM' => 'dumb'
+    'TMP' => 'C:\\Users\\Asus\\AppData\\Local\\Temp'
+    'USERDOMAIN' => 'JEANE'
+    'USERDOMAIN_ROAMINGPROFILE' => 'JEANE'
+    'USERNAME' => 'Asus'
+    'USERPROFILE' => 'C:\\Users\\Asus'
+    'VBOX_MSI_INSTALL_PATH' => 'C:\\Program Files\\Oracle\\VirtualBox\\'
+    'windir' => 'C:\\WINDOWS'
+    'ZES_ENABLE_SYSMAN' => '1'
+    'PHP_SELF' => 'C:\\Users\\Asus\\.gemini\\antigravity\\brain\\684c7bde-2414-4635-9fc0-1e2af3705632\\scratch\\smoke_test.php'
+    'SCRIPT_NAME' => 'C:\\Users\\Asus\\.gemini\\antigravity\\brain\\684c7bde-2414-4635-9fc0-1e2af3705632\\scratch\\smoke_test.php'
+    'SCRIPT_FILENAME' => 'C:\\Users\\Asus\\.gemini\\antigravity\\brain\\684c7bde-2414-4635-9fc0-1e2af3705632\\scratch\\smoke_test.php'
+    'PATH_TRANSLATED' => 'C:\\Users\\Asus\\.gemini\\antigravity\\brain\\684c7bde-2414-4635-9fc0-1e2af3705632\\scratch\\smoke_test.php'
+    'DOCUMENT_ROOT' => ''
+    'REQUEST_TIME_FLOAT' => 1797095421.6198
+    'REQUEST_TIME' => 1797095421
+    'argv' => [
+        0 => 'C:\\Users\\Asus\\.gemini\\antigravity\\brain\\684c7bde-2414-4635-9fc0-1e2af3705632\\scratch\\smoke_test.php'
+    ]
+    'argc' => 1
+    'REQUEST_URI' => '/Clinic-Y.A.I/petugasbackend/web/index.php'
+    'HTTP_HOST' => 'localhost'
+]
