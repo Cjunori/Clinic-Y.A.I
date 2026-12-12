@@ -69,16 +69,7 @@ class Pasien extends ActiveRecord
     /**
      * {@inheritdoc}
      */
-    public function attributeLabels(): array
-    {
-        return [
-            'nik' => 'NIK',
-            'alamat' => 'Alamat',
-            'tgl_lahir' => 'Tanggal Lahir',
-            'no_telp' => 'No. Telepon',
-            'id_user' => 'Akun User',
-        ];
-    }
+
 
     /**
      * Relasi ke akun user pasien.
@@ -87,8 +78,8 @@ class Pasien extends ActiveRecord
     public function attributeLabels(): array
     {
         return [
-            'nik' => 'NIK / ID Pasien',
-            'alamat' => 'Alamat Singkat',
+            'nik' => 'NIK',
+            'alamat' => 'Alamat',
             'tgl_lahir' => 'Tanggal Lahir',
             'no_telp' => 'Nomor Telepon',
             'id_user' => 'Akun Pengguna',

@@ -2054,3 +2054,170 @@ $_SERVER = [
     'REQUEST_URI' => '/Clinic-Y.A.I/petugasbackend/web/index.php'
     'HTTP_HOST' => 'localhost'
 ]
+2026-12-12 20:08:26 [::1][10][npuomn4bknql2sbcm3t5p4nm4d][error][ParseError] ParseError: syntax error, unexpected token "*", expecting "function" or "const" in C:\xampp\htdocs\Clinic-Y.A.I\common\models\Reservasi.php:37
+Stack trace:
+#0 C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\controllers\SiteController.php(74): yii\BaseYii::autoload('common\\models\\R...')
+#1 [internal function]: petugasBackend\controllers\SiteController->actionIndex(NULL, NULL, NULL)
+#2 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#3 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Controller.php(182): yii\base\InlineAction->runWithParams(Array)
+#4 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Module.php(547): yii\base\Controller->runAction('index', Array)
+#5 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\web\Application.php(105): yii\base\Module->runAction('site/index', Array)
+#6 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Application.php(382): yii\web\Application->handleRequest(Object(yii\web\Request))
+#7 C:\xampp\htdocs\Clinic-Y.A.I\petugasbackend\web\index.php(19): yii\base\Application->run()
+#8 {main}
+2026-12-12 20:08:22 [::1][10][npuomn4bknql2sbcm3t5p4nm4d][info][application] $_GET = [
+    'r' => 'site/index'
+]
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_identity-frontend' => '215a453aadc0f11fc1e52e82fca857cb7ab45167451521b014ffb788b6680db3a:2:{i:0;s:18:\"_identity-frontend\";i:1;s:47:\"[10,\"-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G\",2592000]\";}'
+    '_identity-backend' => 'e6610987769f45e6f7d41573b8d1c67d8054f319b77a98f41be19e178c1e94a9a:2:{i:0;s:17:\"_identity-backend\";i:1;s:46:\"[1,\"pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy\",2592000]\";}'
+    '_identity-adminKlinik' => 'a46383121edcfd74faef80c56c794cf5e622c15f23705ceed2b1eb0563047ab3a:2:{i:0;s:21:\"_identity-adminKlinik\";i:1;s:46:\"[1,\"pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy\",2592000]\";}'
+    '_csrf-petugasBackend' => 'ba14537b9a4a6ef75a0354f194365e873c184dfb993f3e5d47bf1919a2b534e6a:2:{i:0;s:20:\"_csrf-petugasBackend\";i:1;s:32:\"ItsPRUud2fwEM_5qiW8KdxjHRHaTGd1p\";}'
+    'yai-petugas-pendaftaran' => 'npuomn4bknql2sbcm3t5p4nm4d'
+    'yai-klinik-pasien' => 'm6rgn57c2a8ng1rqpbikrmpkjj'
+    '_csrf-pasien' => '73dc4f645c64861a83efdce0621a56f67f01d257f0db413ed32049ebc3ec7ba8a:2:{i:0;s:12:\"_csrf-pasien\";i:1;s:32:\"Zaz9RYWi33nxC9URaGWACJnVvjX216AD\";}'
+    '_identity-petugasBackend' => 'fbbebf2de737281f6679bb9e9556d354c76dc0d9744b5b2a47ae42899f1ac780a:2:{i:0;s:24:\"_identity-petugasBackend\";i:1;s:47:\"[10,\"-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G\",2592000]\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__returnUrl' => 'http://localhost:8082/Clinic-Y.A.I/petugasBackend/web/index.php'
+    '__id' => 10
+    '__authKey' => '-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G'
+]
+
+$_SERVER = [
+    'MIBDIRS' => 'C:/xampp/php/extras/mibs'
+    'MYSQL_HOME' => '\\xampp\\mysql\\bin'
+    'OPENSSL_CONF' => 'C:/xampp/apache/bin/openssl.cnf'
+    'PHP_PEAR_SYSCONF_DIR' => '\\xampp\\php'
+    'PHPRC' => '\\xampp\\php'
+    'TMP' => '\\xampp\\tmp'
+    'HTTP_HOST' => 'localhost:8082'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_REFERER' => 'http://localhost:8082/Clinic-Y.A.I/petugasBackend/web/index.php?r=laporan%2Findex2'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_COOKIE' => '_identity-frontend=215a453aadc0f11fc1e52e82fca857cb7ab45167451521b014ffb788b6680db3a%3A2%3A%7Bi%3A0%3Bs%3A18%3A%22_identity-frontend%22%3Bi%3A1%3Bs%3A47%3A%22%5B10%2C%22-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G%22%2C2592000%5D%22%3B%7D; _identity-backend=e6610987769f45e6f7d41573b8d1c67d8054f319b77a98f41be19e178c1e94a9a%3A2%3A%7Bi%3A0%3Bs%3A17%3A%22_identity-backend%22%3Bi%3A1%3Bs%3A46%3A%22%5B1%2C%22pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy%22%2C2592000%5D%22%3B%7D; _identity-adminKlinik=a46383121edcfd74faef80c56c794cf5e622c15f23705ceed2b1eb0563047ab3a%3A2%3A%7Bi%3A0%3Bs%3A21%3A%22_identity-adminKlinik%22%3Bi%3A1%3Bs%3A46%3A%22%5B1%2C%22pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy%22%2C2592000%5D%22%3B%7D; _csrf-petugasBackend=ba14537b9a4a6ef75a0354f194365e873c184dfb993f3e5d47bf1919a2b534e6a%3A2%3A%7Bi%3A0%3Bs%3A20%3A%22_csrf-petugasBackend%22%3Bi%3A1%3Bs%3A32%3A%22ItsPRUud2fwEM_5qiW8KdxjHRHaTGd1p%22%3B%7D; yai-petugas-pendaftaran=npuomn4bknql2sbcm3t5p4nm4d; yai-klinik-pasien=m6rgn57c2a8ng1rqpbikrmpkjj; _csrf-pasien=73dc4f645c64861a83efdce0621a56f67f01d257f0db413ed32049ebc3ec7ba8a%3A2%3A%7Bi%3A0%3Bs%3A12%3A%22_csrf-pasien%22%3Bi%3A1%3Bs%3A32%3A%22Zaz9RYWi33nxC9URaGWACJnVvjX216AD%22%3B%7D; _identity-petugasBackend=fbbebf2de737281f6679bb9e9556d354c76dc0d9744b5b2a47ae42899f1ac780a%3A2%3A%7Bi%3A0%3Bs%3A24%3A%22_identity-petugasBackend%22%3Bi%3A1%3Bs%3A47%3A%22%5B10%2C%22-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G%22%2C2592000%5D%22%3B%7D'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_PRIORITY' => 'u=0, i'
+    'PATH' => 'C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Windows\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files\\nodejs\\;C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn\\;C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\;C:\\Program Files\\dotnet\\;C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\;C:\\Program Files\\WSL\\;C:\\Program Files\\Git\\cmd;C:\\WINDOWS\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'COMSPEC' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'WINDIR' => 'C:\\WINDOWS'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 Server at localhost Port 8082</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '8082'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'SERVER_ADMIN' => 'postmaster@localhost'
+    'SCRIPT_FILENAME' => 'C:/xampp/htdocs/Clinic-Y.A.I/petugasbackend/web/index.php'
+    'REMOTE_PORT' => '58466'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => 'r=site%2Findex'
+    'REQUEST_URI' => '/Clinic-Y.A.I/petugasBackend/web/index.php?r=site%2Findex'
+    'SCRIPT_NAME' => '/Clinic-Y.A.I/petugasBackend/web/index.php'
+    'PHP_SELF' => '/Clinic-Y.A.I/petugasBackend/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1797102502.7544
+    'REQUEST_TIME' => 1797102502
+]
+2026-12-12 20:15:59 [::1][10][npuomn4bknql2sbcm3t5p4nm4d][error][yii\base\ErrorException:64] yii\base\ErrorException: Cannot redeclare common\models\Pasien::attributeLabels() in C:\xampp\htdocs\Clinic-Y.A.I\common\models\Pasien.php:87
+Stack trace:
+#0 [internal function]: yii\base\ErrorHandler->handleFatalError()
+#1 {main}
+2026-12-12 20:15:59 [::1][10][npuomn4bknql2sbcm3t5p4nm4d][info][application] $_GET = [
+    'r' => 'site/index'
+]
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_identity-frontend' => '215a453aadc0f11fc1e52e82fca857cb7ab45167451521b014ffb788b6680db3a:2:{i:0;s:18:\"_identity-frontend\";i:1;s:47:\"[10,\"-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G\",2592000]\";}'
+    '_identity-backend' => 'e6610987769f45e6f7d41573b8d1c67d8054f319b77a98f41be19e178c1e94a9a:2:{i:0;s:17:\"_identity-backend\";i:1;s:46:\"[1,\"pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy\",2592000]\";}'
+    '_identity-adminKlinik' => 'a46383121edcfd74faef80c56c794cf5e622c15f23705ceed2b1eb0563047ab3a:2:{i:0;s:21:\"_identity-adminKlinik\";i:1;s:46:\"[1,\"pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy\",2592000]\";}'
+    '_csrf-petugasBackend' => 'ba14537b9a4a6ef75a0354f194365e873c184dfb993f3e5d47bf1919a2b534e6a:2:{i:0;s:20:\"_csrf-petugasBackend\";i:1;s:32:\"ItsPRUud2fwEM_5qiW8KdxjHRHaTGd1p\";}'
+    'yai-petugas-pendaftaran' => 'npuomn4bknql2sbcm3t5p4nm4d'
+    'yai-klinik-pasien' => 'm6rgn57c2a8ng1rqpbikrmpkjj'
+    '_csrf-pasien' => '73dc4f645c64861a83efdce0621a56f67f01d257f0db413ed32049ebc3ec7ba8a:2:{i:0;s:12:\"_csrf-pasien\";i:1;s:32:\"Zaz9RYWi33nxC9URaGWACJnVvjX216AD\";}'
+    '_identity-petugasBackend' => 'fbbebf2de737281f6679bb9e9556d354c76dc0d9744b5b2a47ae42899f1ac780a:2:{i:0;s:24:\"_identity-petugasBackend\";i:1;s:47:\"[10,\"-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G\",2592000]\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__returnUrl' => 'http://localhost:8082/Clinic-Y.A.I/petugasBackend/web/index.php'
+    '__id' => 10
+    '__authKey' => '-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G'
+]
+
+$_SERVER = [
+    'MIBDIRS' => 'C:/xampp/php/extras/mibs'
+    'MYSQL_HOME' => '\\xampp\\mysql\\bin'
+    'OPENSSL_CONF' => 'C:/xampp/apache/bin/openssl.cnf'
+    'PHP_PEAR_SYSCONF_DIR' => '\\xampp\\php'
+    'PHPRC' => '\\xampp\\php'
+    'TMP' => '\\xampp\\tmp'
+    'HTTP_HOST' => 'localhost:8082'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_REFERER' => 'http://localhost:8082/Clinic-Y.A.I/petugasBackend/web/index.php?r=laporan%2Findex2'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_COOKIE' => '_identity-frontend=215a453aadc0f11fc1e52e82fca857cb7ab45167451521b014ffb788b6680db3a%3A2%3A%7Bi%3A0%3Bs%3A18%3A%22_identity-frontend%22%3Bi%3A1%3Bs%3A47%3A%22%5B10%2C%22-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G%22%2C2592000%5D%22%3B%7D; _identity-backend=e6610987769f45e6f7d41573b8d1c67d8054f319b77a98f41be19e178c1e94a9a%3A2%3A%7Bi%3A0%3Bs%3A17%3A%22_identity-backend%22%3Bi%3A1%3Bs%3A46%3A%22%5B1%2C%22pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy%22%2C2592000%5D%22%3B%7D; _identity-adminKlinik=a46383121edcfd74faef80c56c794cf5e622c15f23705ceed2b1eb0563047ab3a%3A2%3A%7Bi%3A0%3Bs%3A21%3A%22_identity-adminKlinik%22%3Bi%3A1%3Bs%3A46%3A%22%5B1%2C%22pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy%22%2C2592000%5D%22%3B%7D; _csrf-petugasBackend=ba14537b9a4a6ef75a0354f194365e873c184dfb993f3e5d47bf1919a2b534e6a%3A2%3A%7Bi%3A0%3Bs%3A20%3A%22_csrf-petugasBackend%22%3Bi%3A1%3Bs%3A32%3A%22ItsPRUud2fwEM_5qiW8KdxjHRHaTGd1p%22%3B%7D; yai-petugas-pendaftaran=npuomn4bknql2sbcm3t5p4nm4d; yai-klinik-pasien=m6rgn57c2a8ng1rqpbikrmpkjj; _csrf-pasien=73dc4f645c64861a83efdce0621a56f67f01d257f0db413ed32049ebc3ec7ba8a%3A2%3A%7Bi%3A0%3Bs%3A12%3A%22_csrf-pasien%22%3Bi%3A1%3Bs%3A32%3A%22Zaz9RYWi33nxC9URaGWACJnVvjX216AD%22%3B%7D; _identity-petugasBackend=fbbebf2de737281f6679bb9e9556d354c76dc0d9744b5b2a47ae42899f1ac780a%3A2%3A%7Bi%3A0%3Bs%3A24%3A%22_identity-petugasBackend%22%3Bi%3A1%3Bs%3A47%3A%22%5B10%2C%22-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G%22%2C2592000%5D%22%3B%7D'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_PRIORITY' => 'u=0, i'
+    'PATH' => 'C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Windows\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files\\nodejs\\;C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn\\;C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\;C:\\Program Files\\dotnet\\;C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\;C:\\Program Files\\WSL\\;C:\\Program Files\\Git\\cmd;C:\\WINDOWS\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'COMSPEC' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'WINDIR' => 'C:\\WINDOWS'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 Server at localhost Port 8082</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '8082'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'SERVER_ADMIN' => 'postmaster@localhost'
+    'SCRIPT_FILENAME' => 'C:/xampp/htdocs/Clinic-Y.A.I/petugasbackend/web/index.php'
+    'REMOTE_PORT' => '56032'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => 'r=site%2Findex'
+    'REQUEST_URI' => '/Clinic-Y.A.I/petugasBackend/web/index.php?r=site%2Findex'
+    'SCRIPT_NAME' => '/Clinic-Y.A.I/petugasBackend/web/index.php'
+    'PHP_SELF' => '/Clinic-Y.A.I/petugasBackend/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1797102959.3075
+    'REQUEST_TIME' => 1797102959
+]
