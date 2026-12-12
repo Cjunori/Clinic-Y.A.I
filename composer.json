@@ -38,8 +38,12 @@
     "autoload-dev": {
         "psr-4": {
             "common\\tests\\": ["common/tests/", "common/tests/Support"],
+            "petugasBackend\\tests\\": ["petugasBackend/tests/", "petugasBackend/tests/Support"],
+            "frontend\\tests\\": ["frontend/tests/", "frontend/tests/Support"]
+
             "adminKlinik\\tests\\": ["adminKlinik/tests/", "adminKlinik/tests/Support"],
             "pasien\\tests\\": ["pasien/tests/", "pasien/tests/Support"]
+
         }
     },
     "config": {

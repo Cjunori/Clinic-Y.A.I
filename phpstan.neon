@@ -2,12 +2,20 @@ parameters:
     level: 5
 
     paths:
+        - petugasBackend/assets
+        - petugasBackend/controllers
+        - petugasBackend/models
+        - petugasBackend/views
+        - petugasBackend/tests/Functional
+        - petugasBackend/tests/Unit
+
         - adminKlinik/assets
         - adminKlinik/controllers
         - adminKlinik/models
         - adminKlinik/views
         - adminKlinik/tests/Functional
         - adminKlinik/tests/Unit
+
         - common/mail
         - common/models
         - common/widgets
@@ -23,7 +31,11 @@ parameters:
         - pasien/tests/Unit
 
     scanDirectories:
+
+        - petugasBackend/tests/Support
+
         - adminKlinik/tests/Support
+
         - common/tests/Support
         - pasien/tests/Support
 

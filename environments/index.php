@@ -33,39 +33,48 @@ return [
     'Development' => [
         'path' => 'dev',
         'setWritable' => [
-            'backend/runtime',
-            'backend/web/assets',
-            'console/runtime',
+            'petugasBackend/runtime',
+            'petugasBackend/web/assets',
+
             'pasien/runtime',
             'pasien/web/assets',
             'pasien/runtime',
             'pasien/web/assets',
+
         ],
         'setExecutable' => [
             'yii',
             'yii_test',
         ],
         'setCookieValidationKey' => [
-            'backend/config/main-local.php',
+            'petugasBackend/config/main-local.php',
             'common/config/codeception-local.php',
+
             'pasien/config/main-local.php',
+
         ],
     ],
     'Production' => [
         'path' => 'prod',
         'setWritable' => [
-            'backend/runtime',
-            'backend/web/assets',
+            'petugasBackend/runtime',
+            'petugasBackend/web/assets',
             'console/runtime',
+
             'pasien/runtime',
             'pasien/web/assets',
+
         ],
         'setExecutable' => [
             'yii',
         ],
         'setCookieValidationKey' => [
+
+            'petugasBackend/config/main-local.php',
+
             'backend/config/main-local.php',
             'pasien/config/main-local.php',
+
         ],
     ],
 ];

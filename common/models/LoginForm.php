@@ -75,7 +75,7 @@ class LoginForm extends Model
     protected function getUser(): ?User
     {
         if ($this->_user === null) {
-            $this->_user = User::findByEmail($this->email, User::ROLE_ADMIN);
+            $this->_user = User::findByEmail($this->email, User::ROLE_PETUGAS);
         }
 
         return $this->_user;
