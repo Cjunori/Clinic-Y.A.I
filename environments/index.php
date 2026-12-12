@@ -36,8 +36,6 @@ return [
             'petugasBackend/runtime',
             'petugasBackend/web/assets',
             'console/runtime',
-            'frontend/runtime',
-            'frontend/web/assets',
         ],
         'setExecutable' => [
             'yii',
@@ -46,7 +44,6 @@ return [
         'setCookieValidationKey' => [
             'petugasBackend/config/main-local.php',
             'common/config/codeception-local.php',
-            'frontend/config/main-local.php',
         ],
     ],
     'Production' => [
@@ -55,15 +52,13 @@ return [
             'petugasBackend/runtime',
             'petugasBackend/web/assets',
             'console/runtime',
-            'frontend/runtime',
-            'frontend/web/assets',
         ],
         'setExecutable' => [
             'yii',
         ],
         'setCookieValidationKey' => [
             'petugasBackend/config/main-local.php',
-            'frontend/config/main-local.php',
+            
         ],
     ],
 ];

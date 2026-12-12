@@ -9,7 +9,7 @@ declare(strict_types=1);
 use yii\bootstrap5\ActiveForm;
 use yii\bootstrap5\Html;
 
-$this->title = 'Masuk Portal Admin Klinik';
+$this->title = 'Masuk Portal Petugas Pendaftaran';
 $htmlIcon = <<<HTML
 {label}<div class="input-group"><span class="input-group-text" aria-hidden="true">%s</span>{input}</div>{error}{hint}
 HTML;
@@ -34,7 +34,7 @@ $labelOptions = ['class' => 'form-label fw-semibold small'];
                 </div>
                 <div>
                     <h2 class="fw-bold mb-3 login-brand-title">
-                        Portal<br>Admin Klinik
+                        Portal<br>Petugas Pendaftaran
                     </h2>
                     <p class="opacity-75 mb-0 login-brand-text">
                         Kelola jadwal praktik dokter, laporan kunjungan pasien, dan tiket layanan pelanggan Y.A.I KLINIK.
@@ -57,7 +57,7 @@ $labelOptions = ['class' => 'form-label fw-semibold small'];
                         ) ?>
                     </div>
                     <h1 class="h3 fw-bold mb-1"><?= Html::encode($this->title) ?></h1>
-                    <p class="text-body-secondary small">Masukkan akun Admin Klinik Anda untuk melanjutkan</p>
+                    <p class="text-body-secondary small">Masukkan akun Petugas Pendaftaran Anda untuk melanjutkan</p>
                 </div>
 
                 <?php $form = ActiveForm::begin(['id' => 'login-form']); ?>
@@ -98,6 +98,8 @@ $labelOptions = ['class' => 'form-label fw-semibold small'];
                         ],
                     ) ?>
                 </div>
+
+                 <div class="text-center small text-body-secondary">
 
                 <?php ActiveForm::end(); ?>
 

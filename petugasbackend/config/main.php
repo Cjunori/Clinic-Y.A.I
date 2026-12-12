@@ -19,6 +19,7 @@ return [
     'modules' => [],
     'components' => [
         'request' => [
+            'cookieValidationKey' => '$2y$13$U2aQCahTJrj9pIMDM.',  
             'csrfParam' => '_csrf-petugasBackend',
         ],
         'user' => [
@@ -27,7 +28,7 @@ return [
             'identityCookie' => ['name' => '_identity-petugasBackend', 'httpOnly' => true],
         ],
         'session' => [
-            'name' => 'yai-klinik-admin',
+            'name' => 'yai-petugas-pendaftaran',
         ],
         'log' => [
             'traceLevel' => YII_DEBUG ? 3 : 0,

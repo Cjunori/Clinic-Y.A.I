@@ -10,6 +10,7 @@ use common\models\LoginForm;
 use common\models\User;
 use common\models\TiketCs;
 use common\services\LaporanService;
+use petugasBackend\models\SignupForm;
 use Yii;
 use yii\filters\AccessControl;
 use yii\filters\VerbFilter;
@@ -83,18 +84,12 @@ class SiteController extends Controller
         $laporanService = new LaporanService();
         $laporan = $laporanService->getLaporanKunjungan($start, $end);
 
-        $tiketBaru = (int) TiketCs::find()->where(['status' => TiketCs::STATUS_BARU])->count();
-        $tiketDiproses = (int) TiketCs::find()->where(['status' => TiketCs::STATUS_DIPROSES])->count();
-        $tiketTotal = (int) TiketCs::find()->count();
 
         return $this->render('index', [
             'totalDokter' => $totalDokter,
             'totalJadwal' => $totalJadwal,
             'totalJadwalAktif' => $totalJadwalAktif,
             'laporan' => $laporan,
-            'tiketBaru' => $tiketBaru,
-            'tiketDiproses' => $tiketDiproses,
-            'tiketTotal' => $tiketTotal,
         ]);
     }
 

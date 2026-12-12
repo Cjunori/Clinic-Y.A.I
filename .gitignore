@@ -44,9 +44,7 @@ phpunit.phar
 /.vagrant
 
 # ignore generated files
-/frontend/web/index.php
-/frontend/web/index-test.php
-/frontend/web/robots.txt
+
 /petugasBackend/web/index.php
 /petugasBackend/web/index-test.php
 /petugasBackend/web/robots.txt
