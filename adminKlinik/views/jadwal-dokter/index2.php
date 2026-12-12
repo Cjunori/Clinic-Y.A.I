@@ -31,7 +31,7 @@ $this->params['breadcrumbs'][] = $this->title;
     <thead><tr><th>Dokter</th><th>Poli / layanan</th><th>Tanggal</th><th>Jam</th><th>Kuota</th><th>Tersisa</th><th>Status</th><th class="text-end">Aksi</th></tr></thead>
     <tbody><?php if ($data === []): ?><tr><td colspan="8" class="text-center text-body-secondary py-4">Belum ada jadwal pada tanggal ini.</td></tr><?php else: ?><?php foreach ($data as $jadwal): ?><tr>
       <td><?= Html::encode($jadwal->dokter->user->username ?? 'Dokter') ?></td>
-      <td><?= Html::encode($jadwal->layanan->poli->username_poli ?? 'Poli') ?><div class="small text-body-secondary"><?= Html::encode($jadwal->layanan->username_layanan ?? '') ?></div></td>
+      <td><?= Html::encode($jadwal->layanan->poli->nama_poli ?? 'Poli') ?><div class="small text-body-secondary"><?= Html::encode($jadwal->layanan->nama_layanan ?? '') ?></div></td>
       <td><?= Yii::$app->formatter->asDate($jadwal->tanggal, 'php:d M Y') ?></td>
       <td><code><?= Html::encode(substr($jadwal->jam_mulai, 0, 5)) ?>–<?= Html::encode(substr($jadwal->jam_selesai, 0, 5)) ?></code></td>
       <td><?= (int) $jadwal->kuota ?></td><td><?= $jadwal->getSisaKuota() ?></td>

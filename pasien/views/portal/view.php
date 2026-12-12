@@ -54,7 +54,7 @@ $rekam = $model->rekamMedis[0] ?? null;
             ],
             [
                 'label' => 'Poli / Layanan',
-                'value' => ($model->jadwal->layanan->poli->username_poli ?? '-') . ' — ' . ($model->jadwal->layanan->username_layanan ?? '-'),
+                'value' => ($model->jadwal->layanan->poli->nama_poli ?? '-') . ' — ' . ($model->jadwal->layanan->nama_layanan ?? '-'),
             ],
             [
                 'label' => 'Tanggal Kunjungan',

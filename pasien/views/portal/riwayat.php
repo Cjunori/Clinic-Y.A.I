@@ -41,7 +41,7 @@ $this->params['breadcrumbs'][] = 'Riwayat';
                     <div class="card-header d-flex flex-wrap justify-content-between align-items-center gap-2">
                         <div>
                             <strong><?= Html::encode($visit->jadwal->dokter->user->username ?? 'Dokter') ?></strong>
-                            · <?= Html::encode($visit->jadwal->layanan->poli->username_poli ?? 'Poli') ?>
+                            · <?= Html::encode($visit->jadwal->layanan->poli->nama_poli ?? 'Poli') ?>
                             <div class="small text-body-secondary">
                                 Tanggal: <?= Html::encode(Yii::$app->formatter->asDate($visit->jadwal->tanggal ?? '', 'php:d M Y')) ?>
                                 (<?= Html::encode(substr((string) ($visit->jadwal->jam_mulai ?? ''), 0, 5)) ?>–<?= Html::encode(substr((string) ($visit->jadwal->jam_selesai ?? ''), 0, 5)) ?> WIB)

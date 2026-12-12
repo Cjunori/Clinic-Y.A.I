@@ -17,7 +17,7 @@ $matchedLayananId = null;
 $keyword = strtolower((string) ($data['filterKeyword'] ?? ''));
 if ($keyword !== '') {
     foreach ($layananDb as $item) {
-        if (str_contains(strtolower($item->username_layanan), $keyword) || str_contains(strtolower($item->poli->username_poli ?? ''), $keyword)) {
+        if (str_contains(strtolower($item->nama_layanan), $keyword) || str_contains(strtolower($item->poli->nama_poli ?? ''), $keyword)) {
             $matchedLayananId = (int) $item->id_layanan;
             break;
         }
@@ -128,8 +128,8 @@ $reservasiUrl = $matchedLayananId !== null
                 <tbody>
                     <?php foreach ($layananDb as $layanan): ?>
                         <tr>
-                            <td><?= Html::encode($layanan->poli->username_poli ?? '-') ?></td>
-                            <td><?= Html::encode($layanan->username_layanan) ?></td>
+                            <td><?= Html::encode($layanan->poli->nama_poli ?? '-') ?></td>
+                            <td><?= Html::encode($layanan->nama_layanan) ?></td>
                             <td class="text-end">
                                 <?= Html::a(
                                     'Cek Jadwal',

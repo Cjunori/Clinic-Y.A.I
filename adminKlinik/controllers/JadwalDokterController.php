@@ -183,9 +183,9 @@ class JadwalDokterController extends Controller
     private function getLayananItems(): array
     {
         return ArrayHelper::map(
-            Layanan::find()->alias('l')->joinWith('poli')->where(['l.aktif' => 1])->orderBy(['poli.username_poli' => SORT_ASC])->all(),
+            Layanan::find()->alias('l')->joinWith('poli')->where(['l.aktif' => 1])->orderBy(['poli.nama_poli' => SORT_ASC])->all(),
             'id_layanan',
-            static fn (Layanan $item): string => ($item->poli->username_poli ?? 'Poli') . ' — ' . $item->username_layanan,
+            static fn (Layanan $item): string => ($item->poli->nama_poli ?? 'Poli') . ' — ' . $item->nama_layanan,
         );
     }
 }

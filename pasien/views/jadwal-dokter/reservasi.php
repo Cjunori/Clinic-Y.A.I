@@ -39,7 +39,7 @@ $this->params['breadcrumbs'][] = $this->title;
                             ],
                             [
                                 'label' => 'Poli / Layanan',
-                                'value' => ($jadwal->layanan->poli->username_poli ?? '-') . ' — ' . ($jadwal->layanan->username_layanan ?? '-'),
+                                'value' => ($jadwal->layanan->poli->nama_poli ?? '-') . ' — ' . ($jadwal->layanan->nama_layanan ?? '-'),
                             ],
                             [
                                 'label' => 'Tanggal Kunjungan',

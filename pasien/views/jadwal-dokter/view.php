@@ -36,11 +36,11 @@ $sisa = $model->getSisaKuota();
             ],
             [
                 'label' => 'Poli',
-                'value' => $model->layanan->poli->username_poli ?? '-',
+                'value' => $model->layanan->poli->nama_poli ?? '-',
             ],
             [
                 'label' => 'Layanan',
-                'value' => $model->layanan->username_layanan ?? '-',
+                'value' => $model->layanan->nama_layanan ?? '-',
             ],
             [
                 'attribute' => 'tanggal',

@@ -61,7 +61,7 @@ $isGuest = Yii::$app->user->isGuest;
                                         <div>
                                             <div class="fw-semibold small">
                                                 <?= Html::encode($q->getNomorAntreanFormatted()) ?>
-                                                · <?= Html::encode($q->jadwal->layanan->poli->username_poli ?? 'Poli') ?>
+                                                · <?= Html::encode($q->jadwal->layanan->poli->nama_poli ?? 'Poli') ?>
                                             </div>
                                             <div class="text-body-secondary small">
                                                 <?= Html::encode($q->jadwal->dokter->user->username ?? 'Dokter') ?>
