@@ -2,30 +2,22 @@ parameters:
     level: 5
 
     paths:
-        - backend/assets
-        - backend/controllers
-        - backend/models
-        - backend/views
-        - backend/tests/Functional
-        - backend/tests/Unit
+        - dokterBackend/assets
+        - dokterBackend/controllers
+        - dokterBackend/models
+        - dokterBackend/views
+        - dokterBackend/tests/Functional
+        - dokterBackend/tests/Unit
         - common/mail
         - common/models
         - common/widgets
         - common/tests/Unit
         - console/controllers
         - console/models
-        - frontend/assets
-        - frontend/controllers
-        - frontend/models
-        - frontend/views
-        - frontend/tests/Acceptance
-        - frontend/tests/Functional
-        - frontend/tests/Unit
 
     scanDirectories:
-        - backend/tests/Support
+        - dokterBackend/tests/Support
         - common/tests/Support
-        - frontend/tests/Support
 
     bootstrapFiles:
         - phpstan-bootstrap.php

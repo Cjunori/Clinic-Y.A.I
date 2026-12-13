@@ -33,37 +33,31 @@ return [
     'Development' => [
         'path' => 'dev',
         'setWritable' => [
-            'backend/runtime',
-            'backend/web/assets',
-            'console/runtime',
-            'frontend/runtime',
-            'frontend/web/assets',
+            'dokterBackend/runtime',
+            'dokterBackend/web/assets',
+            'console/runtime',,
         ],
         'setExecutable' => [
             'yii',
             'yii_test',
         ],
         'setCookieValidationKey' => [
-            'backend/config/main-local.php',
+            'dokterBackend/config/main-local.php',
             'common/config/codeception-local.php',
-            'frontend/config/main-local.php',
         ],
     ],
     'Production' => [
         'path' => 'prod',
         'setWritable' => [
-            'backend/runtime',
-            'backend/web/assets',
+            'dokterBackend/runtime',
+            'dokterBackend/web/assets',
             'console/runtime',
-            'frontend/runtime',
-            'frontend/web/assets',
         ],
         'setExecutable' => [
             'yii',
         ],
         'setCookieValidationKey' => [
-            'backend/config/main-local.php',
-            'frontend/config/main-local.php',
+            'dokterBackend/config/main-local.php',
         ],
     ],
 ];
