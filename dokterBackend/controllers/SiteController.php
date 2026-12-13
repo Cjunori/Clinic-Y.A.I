@@ -7,9 +7,8 @@ namespace dokterBackend\controllers;
 use common\models\Dokter;
 use common\models\JadwalDokter;
 use common\models\LoginForm;
+use common\models\Reservasi;
 use common\models\User;
-use common\models\TiketCs;
-use common\services\LaporanService;
 use Yii;
 use yii\filters\AccessControl;
 use yii\filters\VerbFilter;
@@ -18,7 +17,7 @@ use yii\web\ErrorAction;
 use yii\web\Response;
 
 /**
- * SiteController untuk Portal Admin Klinik Y.A.I KLINIK.
+ * SiteController untuk Portal Dokter Y.A.I KLINIK.
  */
 class SiteController extends Controller
 {
@@ -69,37 +68,80 @@ class SiteController extends Controller
     }
 
     /**
-     * Menampilkan Beranda Admin Klinik sesuai tugasnya
-     * (Jadwal Dokter, Laporan Kunjungan, dan Tiket Customer Service).
+     * Menampilkan Beranda Dokter sesuai fungsi portal pribadi dokter pada y.a.i-klinik
+     * (hanya Jadwal Praktik dan Konsultasi).
      */
     public function actionIndex(): string
     {
-        $totalDokter = (int) Dokter::find()->count();
-        $totalJadwal = (int) JadwalDokter::find()->count();
-        $totalJadwalAktif = (int) JadwalDokter::find()->where(['aktif' => 1])->count();
+        $dokter = Dokter::findOne(['id_user' => Yii::$app->user->id]);
+        $today = date('Y-m-d');
 
-        $start = date('Y-m-d', strtotime('-14 days'));
-        $end = date('Y-m-d', strtotime('+7 days'));
-        $laporanService = new LaporanService();
-        $laporan = $laporanService->getLaporanKunjungan($start, $end);
+        $totalJadwal = 0;
+        $totalJadwalAktif = 0;
+        $konsultasiHariIni = 0;
+        $konsultasiMenunggu = 0;
+        $konsultasiDiperiksa = 0;
+        $konsultasiSelesai = 0;
 
-        $tiketBaru = (int) TiketCs::find()->where(['status' => TiketCs::STATUS_BARU])->count();
-        $tiketDiproses = (int) TiketCs::find()->where(['status' => TiketCs::STATUS_DIPROSES])->count();
-        $tiketTotal = (int) TiketCs::find()->count();
+        if ($dokter !== null) {
+            $totalJadwal = (int) JadwalDokter::find()
+                ->where(['id_dokter' => $dokter->id_dokter])
+                ->count();
+            $totalJadwalAktif = (int) JadwalDokter::find()
+                ->where(['id_dokter' => $dokter->id_dokter, 'aktif' => 1])
+                ->count();
+
+            $konsultasiHariIni = (int) Reservasi::find()
+                ->alias('r')
+                ->innerJoin('{{%jadwal_dokter}} jd', 'jd.id_jadwal = r.id_jadwal')
+                ->where(['jd.id_dokter' => $dokter->id_dokter, 'jd.tanggal' => $today])
+                ->andWhere(['not in', 'r.status', [Reservasi::STATUS_BATAL, Reservasi::STATUS_TIDAK_HADIR]])
+                ->count();
+
+            $konsultasiMenunggu = (int) Reservasi::find()
+                ->alias('r')
+                ->innerJoin('{{%jadwal_dokter}} jd', 'jd.id_jadwal = r.id_jadwal')
+                ->where([
+                    'jd.id_dokter' => $dokter->id_dokter,
+                    'jd.tanggal' => $today,
+                    'r.status' => Reservasi::STATUS_MENUNGGU,
+                ])
+                ->count();
+
+            $konsultasiDiperiksa = (int) Reservasi::find()
+                ->alias('r')
+                ->innerJoin('{{%jadwal_dokter}} jd', 'jd.id_jadwal = r.id_jadwal')
+                ->where([
+                    'jd.id_dokter' => $dokter->id_dokter,
+                    'jd.tanggal' => $today,
+                    'r.status' => Reservasi::STATUS_PEMERIKSAAN,
+                ])
+                ->count();
+
+            $konsultasiSelesai = (int) Reservasi::find()
+                ->alias('r')
+                ->innerJoin('{{%jadwal_dokter}} jd', 'jd.id_jadwal = r.id_jadwal')
+                ->where([
+                    'jd.id_dokter' => $dokter->id_dokter,
+                    'jd.tanggal' => $today,
+                    'r.status' => Reservasi::STATUS_SELESAI,
+                ])
+                ->count();
+        }
 
         return $this->render('index', [
-            'totalDokter' => $totalDokter,
+            'dokter' => $dokter,
             'totalJadwal' => $totalJadwal,
             'totalJadwalAktif' => $totalJadwalAktif,
-            'laporan' => $laporan,
-            'tiketBaru' => $tiketBaru,
-            'tiketDiproses' => $tiketDiproses,
-            'tiketTotal' => $tiketTotal,
+            'konsultasiHariIni' => $konsultasiHariIni,
+            'konsultasiMenunggu' => $konsultasiMenunggu,
+            'konsultasiDiperiksa' => $konsultasiDiperiksa,
+            'konsultasiSelesai' => $konsultasiSelesai,
         ]);
     }
 
     /**
-     * Login Admin Klinik.
+     * Login Dokter.
      */
     public function actionLogin(): string|Response
     {
@@ -122,7 +164,7 @@ class SiteController extends Controller
     }
 
     /**
-     * Logout Admin Klinik.
+     * Logout Dokter.
      */
     public function actionLogout(): Response
     {

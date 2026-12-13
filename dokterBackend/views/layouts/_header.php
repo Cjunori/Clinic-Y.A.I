@@ -14,16 +14,16 @@ $isLoggedIn = !Yii::$app->user->isGuest;
 
 $items = [
     [
+        'label' => 'Jadwal Praktik',
+        'url' => ['/jadwal-dokter/index2'],
+        'visible' => $isLoggedIn,
+        'active' => $controllerId === 'jadwal-dokter',
+    ],
+    [
         'label' => 'Konsultasi',
         'url' => ['/dokter/index2'],
         'visible' => $isLoggedIn,
         'active' => $controllerId === 'dokter',
-    ],    
-    [
-        'label' => 'Jadwal Praktik',
-        'visible' => $isLoggedIn,
-        'active' => $controllerId === 'jadwal-dokter',
-        
     ],
     [
         'label' => 'Masuk',

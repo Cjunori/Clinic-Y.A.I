@@ -9,7 +9,7 @@ declare(strict_types=1);
 use yii\bootstrap5\ActiveForm;
 use yii\bootstrap5\Html;
 
-$this->title = 'Masuk Portal Admin Klinik';
+$this->title = 'Masuk Portal Dokter';
 $htmlIcon = <<<HTML
 {label}<div class="input-group"><span class="input-group-text" aria-hidden="true">%s</span>{input}</div>{error}{hint}
 HTML;
@@ -34,10 +34,10 @@ $labelOptions = ['class' => 'form-label fw-semibold small'];
                 </div>
                 <div>
                     <h2 class="fw-bold mb-3 login-brand-title">
-                        Portal<br>Admin Klinik
+                        Portal<br>Dokter
                     </h2>
                     <p class="opacity-75 mb-0 login-brand-text">
-                        Kelola jadwal praktik dokter, laporan kunjungan pasien, dan tiket layanan pelanggan Y.A.I KLINIK.
+                        Kelola jadwal praktik pribadi Anda, panggil pasien konsultasi, dan catat hasil pemeriksaan ke rekam medis Y.A.I KLINIK.
                     </p>
                 </div>
             </div>
@@ -57,7 +57,7 @@ $labelOptions = ['class' => 'form-label fw-semibold small'];
                         ) ?>
                     </div>
                     <h1 class="h3 fw-bold mb-1"><?= Html::encode($this->title) ?></h1>
-                    <p class="text-body-secondary small">Masukkan akun Admin Klinik Anda untuk melanjutkan</p>
+                    <p class="text-body-secondary small">Masukkan akun Dokter Anda untuk melanjutkan</p>
                 </div>
 
                 <?php $form = ActiveForm::begin(['id' => 'login-form']); ?>
@@ -68,10 +68,10 @@ $labelOptions = ['class' => 'form-label fw-semibold small'];
                         'template' => sprintf($htmlIcon, '<i class="fa-regular fa-envelope"></i>'),
                         'inputOptions' => [
                             'class' => 'form-control',
-                            'placeholder' => 'admin@yaiklinik.id',
+                            'placeholder' => 'dr.nama@yaiklinik.id',
                             'autofocus' => true,
                         ],
-                    ])->input('email')->label('Alamat Email Admin', $labelOptions) ?>
+                    ])->input('email')->label('Alamat Email Dokter', $labelOptions) ?>
                 </div>
 
                 <div class="mb-3">
@@ -91,7 +91,7 @@ $labelOptions = ['class' => 'form-label fw-semibold small'];
 
                 <div class="d-grid">
                     <?= Html::submitButton(
-                        'Masuk ke Portal Admin',
+                        'Masuk ke Portal Dokter',
                         [
                             'class' => 'btn login-btn btn-lg rounded-3 text-white',
                             'name' => 'login-button',

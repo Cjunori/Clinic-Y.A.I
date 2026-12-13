@@ -28,7 +28,7 @@ return [
             'identityCookie' => ['name' => '_identity-dokterBackend', 'httpOnly' => true],
         ],
         'session' => [
-            'name' => 'yai-klinik-admin',
+            'name' => 'yai-klinik-dokter',
         ],
         'log' => [
             'traceLevel' => YII_DEBUG ? 3 : 0,

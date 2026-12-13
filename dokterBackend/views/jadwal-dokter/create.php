@@ -10,4 +10,4 @@ $this->title = 'Tambah Jadwal Dokter';
 $this->params['breadcrumbs'][] = ['label' => 'Jadwal Dokter', 'url' => ['index2']];
 $this->params['breadcrumbs'][] = $this->title;
 ?>
-<div class="jadwal-dokter-create"><h1 class="h3 fw-bold mb-3"><?= Html::encode($this->title) ?></h1><?= $this->render('_form', ['model' => $model, 'dokterItems' => $dokterItems, 'layananItems' => $layananItems]) ?></div>
+<div class="jadwal-dokter-create"><h1 class="h3 fw-bold mb-3"><?= Html::encode($this->title) ?></h1><?= $this->render('_form', ['model' => $model, 'layananItems' => $layananItems]) ?></div>
