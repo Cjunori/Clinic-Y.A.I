@@ -21,7 +21,6 @@ nbproject
 Thumbs.db
 
 # composer vendor dir
-/vendor
 
 # composer itself is not needed
 composer.phar
@@ -41,7 +40,6 @@ phpunit.phar
 /phpunit.xml
 
 # vagrant runtime
-/.vagrant
 
 # ignore generated files
 
