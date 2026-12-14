@@ -27,27 +27,21 @@ use yii\db\ActiveRecord;
  *
  * @property Pasien $pasien
  * @property JadwalDokter $jadwal
- * @property User|null $pembuat
+ * @property User|null $dibuatOleh
+ * @property RekamMedis[] $rekamMedis
+ * @property RekamMedis|null $rekamMedisUtama
  */
 class Reservasi extends ActiveRecord
 {
     public const JENIS_ONLINE = 'online';
     public const JENIS_WALK_IN = 'walk_in';
+
     public const STATUS_TERJADWAL = 'terjadwal';
     public const STATUS_MENUNGGU = 'menunggu';
     public const STATUS_PEMERIKSAAN = 'pemeriksaan';
     public const STATUS_SELESAI = 'selesai';
     public const STATUS_BATAL = 'batal';
     public const STATUS_TIDAK_HADIR = 'tidak_hadir';
-    public const JENIS_PENDAFTARAN_ONLINE = 'online';
-    public const JENIS_PENDAFTARAN_WALK_IN = 'walk_in';
- /**
-  * @property User|null $dibuatOleh
-  * @property JadwalDokter $jadwal
-  * @property Pasien $pasien
-  * @property Pasien $nik0
-  * @property RekamMedis[] $rekamMedis
-  */
 
     /**
      * {@inheritdoc}
@@ -63,46 +57,15 @@ class Reservasi extends ActiveRecord
     public function rules(): array
     {
         return [
-
             [['kode_antrian', 'nomor_antrian', 'nik', 'id_jadwal'], 'required', 'message' => '{attribute} wajib diisi.'],
             [['nomor_antrian', 'nik', 'id_jadwal', 'dibuat_oleh'], 'integer'],
             [['keluhan'], 'string'],
             [['kode_antrian'], 'string', 'max' => 32],
             [['waktu_check_in', 'waktu_dipanggil', 'waktu_selesai'], 'safe'],
             [['jenis_pendaftaran'], 'default', 'value' => self::JENIS_ONLINE],
-            [['jenis_pendaftaran'], 'in', 'range' => [self::JENIS_ONLINE, self::JENIS_WALK_IN]],
+            [['jenis_pendaftaran'], 'in', 'range' => array_keys(self::optsJenisPendaftaran())],
             [['status'], 'default', 'value' => self::STATUS_TERJADWAL],
-            [
-                ['status'],
-                'in',
-                'range' => [
-                    self::STATUS_TERJADWAL,
-                    self::STATUS_MENUNGGU,
-                    self::STATUS_PEMERIKSAAN,
-                    self::STATUS_SELESAI,
-                    self::STATUS_BATAL,
-                    self::STATUS_TIDAK_HADIR,
-                ],
-
-            [['keluhan', 'waktu_check_in', 'waktu_dipanggil', 'waktu_selesai', 'dibuat_oleh'], 'default', 'value' => null],
-            [['jenis_pendaftaran'], 'default', 'value' => self::JENIS_PENDAFTARAN_ONLINE],
-            [['status'], 'default', 'value' => self::STATUS_TERJADWAL],
-            [['kode_antrian', 'nomor_antrian', 'nik', 'id_jadwal'], 'required', 'message' => '{attribute} wajib diisi.'],
-            [['nomor_antrian', 'nik', 'id_jadwal', 'dibuat_oleh'], 'integer'],
-            [['keluhan'], 'string'],
-            [['keluhan'], 'trim'],
-            [['waktu_check_in', 'waktu_dipanggil', 'waktu_selesai', 'dibuat_pada', 'diubah_pada'], 'safe'],
-            [['kode_antrian'], 'string', 'max' => 32],
-            ['jenis_pendaftaran', 'in', 'range' => array_keys(self::optsJenisPendaftaran())],
-            ['status', 'in', 'range' => array_keys(self::optsStatus())],
-            [
-                ['id_jadwal'],
-                'exist',
-                'skipOnError' => true,
-                'targetClass' => JadwalDokter::class,
-                'targetAttribute' => ['id_jadwal' => 'id_jadwal'],
-
-            ],
+            [['status'], 'in', 'range' => array_keys(self::optsStatus())],
             [
                 ['nik'],
                 'exist',
@@ -111,7 +74,6 @@ class Reservasi extends ActiveRecord
                 'targetAttribute' => ['nik' => 'nik'],
             ],
             [
-
                 ['id_jadwal'],
                 'exist',
                 'skipOnError' => true,
@@ -119,15 +81,12 @@ class Reservasi extends ActiveRecord
                 'targetAttribute' => ['id_jadwal' => 'id_jadwal'],
             ],
             [
-
-
                 ['dibuat_oleh'],
                 'exist',
                 'skipOnError' => true,
                 'targetClass' => User::class,
                 'targetAttribute' => ['dibuat_oleh' => 'id'],
             ],
-        ]
         ];
     }
 
@@ -139,12 +98,12 @@ class Reservasi extends ActiveRecord
         return [
             'id_reservasi' => 'ID Reservasi',
             'kode_antrian' => 'Kode Antrean',
+            'nomor_antrian' => 'No. Antrean',
             'nik' => 'NIK Pasien',
+            'id_jadwal' => 'Jadwal Praktik',
             'keluhan' => 'Keluhan',
+            'jenis_pendaftaran' => 'Sumber',
             'status' => 'Status',
-            'nomor_antrian' => 'Nomor Antrean',
-            'id_jadwal' => 'Jadwal Dokter',
-            'jenis_pendaftaran' => 'Jenis Pendaftaran',
             'waktu_check_in' => 'Waktu Check-In',
             'waktu_dipanggil' => 'Waktu Dipanggil',
             'waktu_selesai' => 'Waktu Selesai',
@@ -154,33 +113,12 @@ class Reservasi extends ActiveRecord
         ];
     }
 
-    public function getDibuatOleh(): ActiveQuery
-    {
-        return $this->hasOne(User::class, ['id' => 'dibuat_oleh']);
-    }
-
-    public function getJadwal(): ActiveQuery
-    {
-        return $this->hasOne(JadwalDokter::class, ['id_jadwal' => 'id_jadwal']);
-    }
-
-    /** Alias relasi untuk kompatibilitas kode hasil generator Gii. */
-    public function getNik0(): ActiveQuery
-    {
-        return $this->getPasien();
-    }
-
-    public function getRekamMedis(): ActiveQuery
-    {
-        return $this->hasMany(RekamMedis::class, ['id_reservasi' => 'id_reservasi']);
-    }
-
     /**
      * Daftar label status antrean.
      *
      * @return array<string, string>
      */
-    public static function statusList(): array
+    public static function optsStatus(): array
     {
         return [
             self::STATUS_TERJADWAL => 'Terjadwal',
@@ -193,11 +131,11 @@ class Reservasi extends ActiveRecord
     }
 
     /**
-     * Daftar label jenis pendaftaran.
+     * Daftar label sumber pendaftaran.
      *
      * @return array<string, string>
      */
-    public static function jenisList(): array
+    public static function optsJenisPendaftaran(): array
     {
         return [
             self::JENIS_ONLINE => 'Online',
@@ -214,72 +152,51 @@ class Reservasi extends ActiveRecord
     }
 
     /**
-     * Relasi ke jadwal dokter.
-
-     * @return array<string, string>
+     * Relasi ke jadwal praktik dokter.
      */
-    public static function optsJenisPendaftaran(): array
+    public function getJadwal(): ActiveQuery
     {
-        return [
-            self::JENIS_PENDAFTARAN_ONLINE => 'Online',
-            self::JENIS_PENDAFTARAN_WALK_IN => 'Walk-In',
-        ];
-    }
-
-    /**
-     * @return array<string, string>
-     */
-    public static function optsStatus(): array
-    {
-        return [
-            self::STATUS_TERJADWAL => 'Terjadwal',
-            self::STATUS_MENUNGGU => 'Menunggu',
-            self::STATUS_PEMERIKSAAN => 'Diperiksa',
-            self::STATUS_SELESAI => 'Selesai',
-            self::STATUS_BATAL => 'Dibatalkan',
-            self::STATUS_TIDAK_HADIR => 'Tidak Hadir',
-        ];
-    }
-
-    public function getStatusLabel(): string
-    {
-        return self::optsStatus()[$this->status] ?? $this->status;
-    }
-
-
-    public function isEditableByPatient(): bool
-    {
-        return in_array($this->status, [self::STATUS_TERJADWAL, self::STATUS_MENUNGGU], true);
-    }
-
-    /**
-     * Format nomor antrean seperti A-001 berdasarkan poli jadwal.
-
-     */
-    public function getNomorAntreanFormatted(): string
-    {
-
         return $this->hasOne(JadwalDokter::class, ['id_jadwal' => 'id_jadwal']);
     }
 
     /**
-     * Relasi ke pembuat reservasi.
+     * Relasi ke akun pembuat reservasi.
      */
-    public function getPembuat(): ActiveQuery
+    public function getDibuatOleh(): ActiveQuery
     {
         return $this->hasOne(User::class, ['id' => 'dibuat_oleh']);
     }
 
     /**
+     * Relasi ke seluruh catatan rekam medis reservasi.
+     */
+    public function getRekamMedis(): ActiveQuery
+    {
+        return $this->hasMany(RekamMedis::class, ['id_reservasi' => 'id_reservasi']);
+    }
+
+    /**
+     * Relasi ke hasil rekam medis utama reservasi ini.
+     */
+    public function getRekamMedisUtama(): ActiveQuery
+    {
+        return $this->hasOne(RekamMedis::class, ['id_reservasi' => 'id_reservasi']);
+    }
+
+    /**
      * Label status berbahasa Indonesia sesuai y.a.i-klinik.
      */
+    public function getStatusLabel(): string
+    {
+        return self::optsStatus()[$this->status] ?? $this->status;
+    }
 
     /**
      * Label sumber pendaftaran.
      */
     public function getJenisLabel(): string
     {
-        return self::jenisList()[$this->jenis_pendaftaran] ?? $this->jenis_pendaftaran;
+        return self::optsJenisPendaftaran()[$this->jenis_pendaftaran] ?? $this->jenis_pendaftaran;
     }
 
     /**
@@ -297,89 +214,6 @@ class Reservasi extends ActiveRecord
     }
 
     /**
-     * Menentukan prefix huruf kode antrean per poli sesuai logika y.a.i-klinik.
-     */
-    public static function resolvePrefixPoli(string $namaPoli): string
-    {
-        $lower = strtolower($namaPoli);
-        if (str_contains($lower, 'dalam') || str_contains($lower, 'mcu') || str_contains($lower, 'check')) {
-            return 'A';
-        }
-        if (str_contains($lower, 'umum') || str_contains($lower, 'vaksin')) {
-            return 'B';
-        }
-        if (str_contains($lower, 'gigi')) {
-            return 'C';
-        }
-        if (str_contains($lower, 'anak')) {
-            return 'D';
-        }
-
-        return 'K';
-    }
-
-    /**
-     * Menghitung nomor antrean berikutnya pada tanggal jadwal tertentu.
-     */
-    public static function generateNomorAntrianBerikutnya(string $tanggal): int
-    {
-        $max = (int) static::find()
-            ->alias('r')
-            ->innerJoin('{{%jadwal_dokter}} jd', 'jd.id_jadwal = r.id_jadwal')
-            ->where(['jd.tanggal' => $tanggal])
-            ->max('r.nomor_antrian');
-
-        return $max + 1;
-    }
-
-    /**
-     * Membentuk kode antrean (mis. B-001) dari nama poli dan nomor urut.
-     */
-    public static function formatKodeAntrian(string $namaPoli, int $nomor): string
-    {
-        $prefix = self::resolvePrefixPoli($namaPoli);
-        return $prefix . '-' . str_pad((string) $nomor, 3, '0', STR_PAD_LEFT);
-    }
-
-    /**
-     * Mengambil daftar reservasi/antrean untuk loket petugas berdasarkan filter tanggal dan kata kunci.
-     *
-     * @return self[]
-     */
-    public static function cariUntukLoket(string $tanggalFilter, bool $semua, string $search): array
-    {
-        $query = static::find()
-            ->alias('r')
-            ->joinWith([
-                'pasien.user upas',
-                'jadwal jd',
-                'jadwal.dokter.user udok',
-                'jadwal.layanan.poli p',
-            ])
-            ->orderBy([
-                'jd.tanggal' => SORT_DESC,
-                'r.nomor_antrian' => SORT_ASC,
-                'r.id_reservasi' => SORT_DESC,
-            ]);
-
-        if (!$semua && $tanggalFilter !== '') {
-            $query->andWhere(['jd.tanggal' => $tanggalFilter]);
-        }
-
-        if ($search !== '') {
-            $query->andWhere([
-                'or',
-                ['like', 'r.kode_antrian', $search],
-                ['like', 'CAST(r.nik AS CHAR)', $search],
-                ['like', 'upas.username', $search],
-                ['like', 'udok.username', $search],
-            ]);
-        }
-
-        return $query->all();
-    }
-
-    /**
      * Menormalisasi format tanggal Y-m-d dengan fallback hari ini.
      */
     public static function normalizeTanggal(?string $tanggal): string
@@ -390,20 +224,5 @@ class Reservasi extends ActiveRecord
 
         $date = \DateTimeImmutable::createFromFormat('!Y-m-d', $tanggal);
         return $date !== false && $date->format('Y-m-d') === $tanggal ? $tanggal : date('Y-m-d');
-
-        $poli = strtolower((string) ($this->jadwal->layanan->poli->nama_poli ?? ''));
-        $prefix = 'K';
-        if (str_contains($poli, 'dalam') || str_contains($poli, 'check')) {
-            $prefix = 'A';
-        } elseif (str_contains($poli, 'umum') || str_contains($poli, 'vaksin')) {
-            $prefix = 'B';
-        } elseif (str_contains($poli, 'gigi')) {
-            $prefix = 'C';
-        } elseif (str_contains($poli, 'anak') || str_contains($poli, 'imunisasi')) {
-            $prefix = 'D';
-        }
-
-        return sprintf('%s-%03d', $prefix, (int) $this->nomor_antrian);
-
     }
 }
