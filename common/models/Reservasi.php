@@ -27,7 +27,7 @@ use yii\db\ActiveRecord;
  *
  * @property User|null $dibuatOleh
  * @property JadwalDokter $jadwal
- * @property Pasien $pasien
+ * @property Pasien $PasienBackend
  * @property Pasien $nik0
  * @property RekamMedis[] $rekamMedis
  */
@@ -193,7 +193,7 @@ class Reservasi extends ActiveRecord
      */
     public function getNomorAntreanFormatted(): string
     {
-        $poli = strtolower((string) ($this->jadwal->layanan->poli->username_poli ?? ''));
+        $poli = strtolower((string) ($this->jadwal->layanan->poli->nama_poli ?? ''));
         $prefix = 'K';
         if (str_contains($poli, 'dalam') || str_contains($poli, 'check')) {
             $prefix = 'A';

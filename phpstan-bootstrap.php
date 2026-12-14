@@ -9,6 +9,6 @@ require_once __DIR__ . '/vendor/autoload.php';
 require_once __DIR__ . '/vendor/yiisoft/yii2/Yii.php';
 
 Yii::setAlias('@common', __DIR__ . '/common');
-Yii::setAlias('@pasien', __DIR__ . '/pasien');
+Yii::setAlias('@PasienBackend', __DIR__ . '/PasienBackend');
 Yii::setAlias('@adminKlinik', __DIR__ . '/adminKlinik');
 Yii::setAlias('@console', __DIR__ . '/console');

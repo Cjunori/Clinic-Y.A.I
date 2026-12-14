@@ -8,7 +8,7 @@ use yii\db\ActiveQuery;
 use yii\db\ActiveRecord;
 
 /**
- * Profil pasien dengan kunci NIK pada tabel `pasien`.
+ * Profil PasienBackend dengan kunci NIK pada tabel `PasienBackend`.
  *
  * @property int $nik
  * @property string|null $alamat
@@ -24,7 +24,7 @@ class Pasien extends ActiveRecord
 {
     public static function tableName(): string
     {
-        return '{{%pasien}}';
+        return '{{%PasienBackend}}';
     }
 
     public function rules(): array
@@ -32,7 +32,7 @@ class Pasien extends ActiveRecord
         return [
             [['nik'], 'required', 'message' => '{attribute} wajib diisi.'],
             [['nik'], 'integer', 'min' => 1, 'max' => 2147483647, 'message' => 'NIK harus berupa angka antara 1 sampai 2147483647.'],
-            [['nik'], 'unique', 'message' => 'NIK sudah terdaftar pada akun pasien lain.'],
+            [['nik'], 'unique', 'message' => 'NIK sudah terdaftar pada akun PasienBackend lain.'],
             [['no_telp'], 'integer', 'min' => 0, 'max' => 2147483647],
             [['id_user'], 'integer'],
             [['alamat'], 'string', 'max' => 32],

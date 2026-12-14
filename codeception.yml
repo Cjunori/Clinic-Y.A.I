@@ -1,7 +1,7 @@
 # global codeception file to run tests from all apps
 include:
     - common
-    - pasien
+    - PasienBackend
     - adminKlinik
 paths:
     output: console/runtime/output

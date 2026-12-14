@@ -13,7 +13,7 @@ use yii\web\IdentityInterface;
 /** Identity akun yang disimpan di tabel user XAMPP. */
 class User extends ActiveRecord implements IdentityInterface
 {
-    public const ROLE_PASIEN = 'pasien';
+    public const ROLE_PASIEN = 'PasienBackend';
     public const ROLE_DOKTER = 'dokter';
     public const ROLE_ADMIN = 'admin';
     public const ROLE_PETUGAS = 'petugas';
@@ -103,7 +103,7 @@ class User extends ActiveRecord implements IdentityInterface
 
     public function getNoHp(): string
     {
-        return $this->pasien?->no_telp !== null ? (string) $this->pasien->no_telp : '';
+        return $this->PasienBackend?->no_telp !== null ? (string) $this->PasienBackend->no_telp : '';
     }
 
     public function getPasien(): ActiveQuery

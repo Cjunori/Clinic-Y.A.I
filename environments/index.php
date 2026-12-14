@@ -36,10 +36,10 @@ return [
             'backend/runtime',
             'backend/web/assets',
             'console/runtime',
-            'pasien/runtime',
-            'pasien/web/assets',
-            'pasien/runtime',
-            'pasien/web/assets',
+            'PasienBackend/runtime',
+            'PasienBackend/web/assets',
+            'PasienBackend/runtime',
+            'PasienBackend/web/assets',
         ],
         'setExecutable' => [
             'yii',
@@ -48,7 +48,7 @@ return [
         'setCookieValidationKey' => [
             'backend/config/main-local.php',
             'common/config/codeception-local.php',
-            'pasien/config/main-local.php',
+            'PasienBackend/config/main-local.php',
         ],
     ],
     'Production' => [
@@ -57,15 +57,15 @@ return [
             'backend/runtime',
             'backend/web/assets',
             'console/runtime',
-            'pasien/runtime',
-            'pasien/web/assets',
+            'PasienBackend/runtime',
+            'PasienBackend/web/assets',
         ],
         'setExecutable' => [
             'yii',
         ],
         'setCookieValidationKey' => [
             'backend/config/main-local.php',
-            'pasien/config/main-local.php',
+            'PasienBackend/config/main-local.php',
         ],
     ],
 ];

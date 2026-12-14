@@ -10,7 +10,7 @@ use yii\web\View;
 /**
  * Color mode toggle asset bundle.
  *
- * Provides the Bootstrap 5.3+ dark/light theme toggle script shared by pasien and adminKlinik.
+ * Provides the Bootstrap 5.3+ dark/light theme toggle script shared by PasienBackend and adminKlinik.
  */
 class ColorModeAsset extends AssetBundle
 {

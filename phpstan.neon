@@ -14,18 +14,18 @@ parameters:
         - common/tests/Unit
         - console/controllers
         - console/models
-        - pasien/assets
-        - pasien/controllers
-        - pasien/models
-        - pasien/views
-        - pasien/tests/Acceptance
-        - pasien/tests/Functional
-        - pasien/tests/Unit
+        - PasienBackend/assets
+        - PasienBackend/controllers
+        - PasienBackend/models
+        - PasienBackend/views
+        - PasienBackend/tests/Acceptance
+        - PasienBackend/tests/Functional
+        - PasienBackend/tests/Unit
 
     scanDirectories:
         - adminKlinik/tests/Support
         - common/tests/Support
-        - pasien/tests/Support
+        - PasienBackend/tests/Support
 
     bootstrapFiles:
         - phpstan-bootstrap.php

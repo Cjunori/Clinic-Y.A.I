@@ -39,7 +39,7 @@
         "psr-4": {
             "common\\tests\\": ["common/tests/", "common/tests/Support"],
             "adminKlinik\\tests\\": ["adminKlinik/tests/", "adminKlinik/tests/Support"],
-            "pasien\\tests\\": ["pasien/tests/", "pasien/tests/Support"]
+            "PasienBackend\\tests\\": ["PasienBackend/tests/", "PasienBackend/tests/Support"]
         }
     },
     "config": {
