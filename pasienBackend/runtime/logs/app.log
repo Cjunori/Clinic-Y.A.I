@@ -4426,3 +4426,1195 @@ $_SERVER = [
     'REQUEST_TIME_FLOAT' => 1797268606.4604
     'REQUEST_TIME' => 1797268606
 ]
+2026-12-14 19:20:26 [127.0.0.1][-][-][error][yii\web\HttpException:404] yii\base\InvalidRouteException: Unable to resolve the request "customer-service/index2". in C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Module.php:556
+Stack trace:
+#0 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\web\Application.php(105): yii\base\Module->runAction('customer-servic...', Array)
+#1 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Application.php(382): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 C:\xampp\htdocs\Clinic-Y.A.I\pasienBackend\web\index.php(17): yii\base\Application->run()
+#3 {main}
+
+Next yii\web\NotFoundHttpException: Halaman tidak ditemukan. in C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\web\Application.php:117
+Stack trace:
+#0 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Application.php(382): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 C:\xampp\htdocs\Clinic-Y.A.I\pasienBackend\web\index.php(17): yii\base\Application->run()
+#2 {main}
+2026-12-14 19:20:25 [127.0.0.1][-][-][info][application] $_GET = [
+    'r' => 'customer-service/index2'
+]
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_identity-backend' => 'ee533487f3babfd9d751b5460865c1cee34b5dca7bdad1674241b9f478348ee0a:2:{i:0;s:17:\"_identity-backend\";i:1;s:46:\"[1,\"pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy\",2592000]\";}'
+    '_identity-adminKlinik' => 'a46383121edcfd74faef80c56c794cf5e622c15f23705ceed2b1eb0563047ab3a:2:{i:0;s:21:\"_identity-adminKlinik\";i:1;s:46:\"[1,\"pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy\",2592000]\";}'
+    '_identity-petugasBackend' => 'fbbebf2de737281f6679bb9e9556d354c76dc0d9744b5b2a47ae42899f1ac780a:2:{i:0;s:24:\"_identity-petugasBackend\";i:1;s:47:\"[10,\"-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G\",2592000]\";}'
+    '_identity-dokterBackend' => 'b7f72d0a13bc991427b198a693763a9bd2645f59244baba9fbb6094f9901f902a:2:{i:0;s:23:\"_identity-dokterBackend\";i:1;s:46:\"[2,\"Vxe-vtRF-1N2p7Ik3Go7-6UgVlOdLmVi\",2592000]\";}'
+    'yai-klinik-dokter' => 'r01da28bsguvqgvb1f1vciesln'
+    '_csrf-dokterBackend' => 'd63da6e82271493fcb284cfe81bcbac0616a45cbdb7b4bfac29b1be39f891d78a:2:{i:0;s:19:\"_csrf-dokterBackend\";i:1;s:32:\"eQaEUWQeWNKn7IiRhuaXa2QOxA4sVcVg\";}'
+    'yai-petugas-pendaftaran' => 'v7vhotlskihq9o6ortrkk1u0ut'
+    'yai-klinik-admin' => '9otgr0osif824ut1vuvh4p0r2j'
+    '_csrf-adminKlinik' => '3e6f4e5be6b73a40b17ad97bdb115b9d76975b7647453281101e42596120f0e1a:2:{i:0;s:17:\"_csrf-adminKlinik\";i:1;s:32:\"TEiJcQ4oXc1f4FIVWnENuPsVBrIQj3fj\";}'
+    'advanced-backend' => '6hga1dbe88kc1m1kteiedbe4es'
+    '_csrf-backend' => '86e032cbb60c488dbcbb7828eef33d8f90240586ccb30b6ef10d563f9c3bafc5a:2:{i:0;s:13:\"_csrf-backend\";i:1;s:32:\"I8E_J9qkaeNU6Y0XChvT6Xf5LVAa29eY\";}'
+    '_csrf-pasien' => '89b7fea70e9775b3b3c965fcdcfd7941b9b030941640c7b5e28f2f731fc1e228a:2:{i:0;s:12:\"_csrf-pasien\";i:1;s:32:\"uFlMmLnmxwpHJou3ky0JOtlvisCLsZ34\";}'
+    'yai-klinik-pasien' => 'p67b1tof07s3vfuq3rlqvkaat6'
+    '_csrf-PasienBackend' => '0484f1d26d0f5ef07a73eaeb13ed09dd33ea6ae58a70fc5599a141f4cbcce995a:2:{i:0;s:19:\"_csrf-PasienBackend\";i:1;s:32:\"AolgAidtkODYtz_laBZnl1hO_fDKUsOv\";}'
+]
+
+$_SERVER = [
+    'MIBDIRS' => 'C:/xampp/php/extras/mibs'
+    'MYSQL_HOME' => '\\xampp\\mysql\\bin'
+    'OPENSSL_CONF' => 'C:/xampp/apache/bin/openssl.cnf'
+    'PHP_PEAR_SYSCONF_DIR' => '\\xampp\\php'
+    'PHPRC' => '\\xampp\\php'
+    'TMP' => '\\xampp\\tmp'
+    'HTTP_HOST' => 'localhost:8082'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_COOKIE' => '_identity-backend=ee533487f3babfd9d751b5460865c1cee34b5dca7bdad1674241b9f478348ee0a%3A2%3A%7Bi%3A0%3Bs%3A17%3A%22_identity-backend%22%3Bi%3A1%3Bs%3A46%3A%22%5B1%2C%22pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy%22%2C2592000%5D%22%3B%7D; _identity-adminKlinik=a46383121edcfd74faef80c56c794cf5e622c15f23705ceed2b1eb0563047ab3a%3A2%3A%7Bi%3A0%3Bs%3A21%3A%22_identity-adminKlinik%22%3Bi%3A1%3Bs%3A46%3A%22%5B1%2C%22pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy%22%2C2592000%5D%22%3B%7D; _identity-petugasBackend=fbbebf2de737281f6679bb9e9556d354c76dc0d9744b5b2a47ae42899f1ac780a%3A2%3A%7Bi%3A0%3Bs%3A24%3A%22_identity-petugasBackend%22%3Bi%3A1%3Bs%3A47%3A%22%5B10%2C%22-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G%22%2C2592000%5D%22%3B%7D; _identity-dokterBackend=b7f72d0a13bc991427b198a693763a9bd2645f59244baba9fbb6094f9901f902a%3A2%3A%7Bi%3A0%3Bs%3A23%3A%22_identity-dokterBackend%22%3Bi%3A1%3Bs%3A46%3A%22%5B2%2C%22Vxe-vtRF-1N2p7Ik3Go7-6UgVlOdLmVi%22%2C2592000%5D%22%3B%7D; yai-klinik-dokter=r01da28bsguvqgvb1f1vciesln; _csrf-dokterBackend=d63da6e82271493fcb284cfe81bcbac0616a45cbdb7b4bfac29b1be39f891d78a%3A2%3A%7Bi%3A0%3Bs%3A19%3A%22_csrf-dokterBackend%22%3Bi%3A1%3Bs%3A32%3A%22eQaEUWQeWNKn7IiRhuaXa2QOxA4sVcVg%22%3B%7D; yai-petugas-pendaftaran=v7vhotlskihq9o6ortrkk1u0ut; yai-klinik-admin=9otgr0osif824ut1vuvh4p0r2j; _csrf-adminKlinik=3e6f4e5be6b73a40b17ad97bdb115b9d76975b7647453281101e42596120f0e1a%3A2%3A%7Bi%3A0%3Bs%3A17%3A%22_csrf-adminKlinik%22%3Bi%3A1%3Bs%3A32%3A%22TEiJcQ4oXc1f4FIVWnENuPsVBrIQj3fj%22%3B%7D; advanced-backend=6hga1dbe88kc1m1kteiedbe4es; _csrf-backend=86e032cbb60c488dbcbb7828eef33d8f90240586ccb30b6ef10d563f9c3bafc5a%3A2%3A%7Bi%3A0%3Bs%3A13%3A%22_csrf-backend%22%3Bi%3A1%3Bs%3A32%3A%22I8E_J9qkaeNU6Y0XChvT6Xf5LVAa29eY%22%3B%7D; _csrf-pasien=89b7fea70e9775b3b3c965fcdcfd7941b9b030941640c7b5e28f2f731fc1e228a%3A2%3A%7Bi%3A0%3Bs%3A12%3A%22_csrf-pasien%22%3Bi%3A1%3Bs%3A32%3A%22uFlMmLnmxwpHJou3ky0JOtlvisCLsZ34%22%3B%7D; yai-klinik-pasien=p67b1tof07s3vfuq3rlqvkaat6; _csrf-PasienBackend=0484f1d26d0f5ef07a73eaeb13ed09dd33ea6ae58a70fc5599a141f4cbcce995a%3A2%3A%7Bi%3A0%3Bs%3A19%3A%22_csrf-PasienBackend%22%3Bi%3A1%3Bs%3A32%3A%22AolgAidtkODYtz_laBZnl1hO_fDKUsOv%22%3B%7D'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_PRIORITY' => 'u=0, i'
+    'PATH' => 'C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Windows\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files\\nodejs\\;C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn\\;C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\;C:\\Program Files\\dotnet\\;C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\;C:\\Program Files\\WSL\\;C:\\Program Files\\Git\\cmd;C:\\WINDOWS\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'COMSPEC' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'WINDIR' => 'C:\\WINDOWS'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 Server at localhost Port 8082</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '127.0.0.1'
+    'SERVER_PORT' => '8082'
+    'REMOTE_ADDR' => '127.0.0.1'
+    'DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'SERVER_ADMIN' => 'postmaster@localhost'
+    'SCRIPT_FILENAME' => 'C:/xampp/htdocs/Clinic-Y.A.I/pasienBackend/web/index.php'
+    'REMOTE_PORT' => '65205'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => 'r=customer-service%2Findex2'
+    'REQUEST_URI' => '/Clinic-Y.A.I/pasienBackend/web/index.php?r=customer-service%2Findex2'
+    'SCRIPT_NAME' => '/Clinic-Y.A.I/pasienBackend/web/index.php'
+    'PHP_SELF' => '/Clinic-Y.A.I/pasienBackend/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1797272423.6154
+    'REQUEST_TIME' => 1797272423
+]
+2026-12-14 19:22:07 [127.0.0.1][-][-][error][yii\web\HttpException:404] yii\base\InvalidRouteException: Unable to resolve the request "". in C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Module.php:556
+Stack trace:
+#0 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\web\Application.php(105): yii\base\Module->runAction('', Array)
+#1 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Application.php(382): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 C:\xampp\htdocs\Clinic-Y.A.I\pasienBackend\web\index.php(17): yii\base\Application->run()
+#3 {main}
+
+Next yii\web\NotFoundHttpException: Halaman tidak ditemukan. in C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\web\Application.php:117
+Stack trace:
+#0 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Application.php(382): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 C:\xampp\htdocs\Clinic-Y.A.I\pasienBackend\web\index.php(17): yii\base\Application->run()
+#2 {main}
+2026-12-14 19:22:07 [127.0.0.1][-][-][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_identity-backend' => 'ee533487f3babfd9d751b5460865c1cee34b5dca7bdad1674241b9f478348ee0a:2:{i:0;s:17:\"_identity-backend\";i:1;s:46:\"[1,\"pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy\",2592000]\";}'
+    '_identity-adminKlinik' => 'a46383121edcfd74faef80c56c794cf5e622c15f23705ceed2b1eb0563047ab3a:2:{i:0;s:21:\"_identity-adminKlinik\";i:1;s:46:\"[1,\"pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy\",2592000]\";}'
+    '_identity-petugasBackend' => 'fbbebf2de737281f6679bb9e9556d354c76dc0d9744b5b2a47ae42899f1ac780a:2:{i:0;s:24:\"_identity-petugasBackend\";i:1;s:47:\"[10,\"-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G\",2592000]\";}'
+    '_identity-dokterBackend' => 'b7f72d0a13bc991427b198a693763a9bd2645f59244baba9fbb6094f9901f902a:2:{i:0;s:23:\"_identity-dokterBackend\";i:1;s:46:\"[2,\"Vxe-vtRF-1N2p7Ik3Go7-6UgVlOdLmVi\",2592000]\";}'
+    'yai-klinik-dokter' => 'r01da28bsguvqgvb1f1vciesln'
+    '_csrf-dokterBackend' => 'd63da6e82271493fcb284cfe81bcbac0616a45cbdb7b4bfac29b1be39f891d78a:2:{i:0;s:19:\"_csrf-dokterBackend\";i:1;s:32:\"eQaEUWQeWNKn7IiRhuaXa2QOxA4sVcVg\";}'
+    'yai-petugas-pendaftaran' => 'v7vhotlskihq9o6ortrkk1u0ut'
+    'yai-klinik-admin' => '9otgr0osif824ut1vuvh4p0r2j'
+    '_csrf-adminKlinik' => '3e6f4e5be6b73a40b17ad97bdb115b9d76975b7647453281101e42596120f0e1a:2:{i:0;s:17:\"_csrf-adminKlinik\";i:1;s:32:\"TEiJcQ4oXc1f4FIVWnENuPsVBrIQj3fj\";}'
+    'advanced-backend' => '6hga1dbe88kc1m1kteiedbe4es'
+    '_csrf-backend' => '86e032cbb60c488dbcbb7828eef33d8f90240586ccb30b6ef10d563f9c3bafc5a:2:{i:0;s:13:\"_csrf-backend\";i:1;s:32:\"I8E_J9qkaeNU6Y0XChvT6Xf5LVAa29eY\";}'
+    '_csrf-pasien' => '89b7fea70e9775b3b3c965fcdcfd7941b9b030941640c7b5e28f2f731fc1e228a:2:{i:0;s:12:\"_csrf-pasien\";i:1;s:32:\"uFlMmLnmxwpHJou3ky0JOtlvisCLsZ34\";}'
+    'yai-klinik-pasien' => 'p67b1tof07s3vfuq3rlqvkaat6'
+    '_csrf-PasienBackend' => '0484f1d26d0f5ef07a73eaeb13ed09dd33ea6ae58a70fc5599a141f4cbcce995a:2:{i:0;s:19:\"_csrf-PasienBackend\";i:1;s:32:\"AolgAidtkODYtz_laBZnl1hO_fDKUsOv\";}'
+]
+
+$_SERVER = [
+    'MIBDIRS' => 'C:/xampp/php/extras/mibs'
+    'MYSQL_HOME' => '\\xampp\\mysql\\bin'
+    'OPENSSL_CONF' => 'C:/xampp/apache/bin/openssl.cnf'
+    'PHP_PEAR_SYSCONF_DIR' => '\\xampp\\php'
+    'PHPRC' => '\\xampp\\php'
+    'TMP' => '\\xampp\\tmp'
+    'HTTP_HOST' => 'localhost:8082'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_COOKIE' => '_identity-backend=ee533487f3babfd9d751b5460865c1cee34b5dca7bdad1674241b9f478348ee0a%3A2%3A%7Bi%3A0%3Bs%3A17%3A%22_identity-backend%22%3Bi%3A1%3Bs%3A46%3A%22%5B1%2C%22pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy%22%2C2592000%5D%22%3B%7D; _identity-adminKlinik=a46383121edcfd74faef80c56c794cf5e622c15f23705ceed2b1eb0563047ab3a%3A2%3A%7Bi%3A0%3Bs%3A21%3A%22_identity-adminKlinik%22%3Bi%3A1%3Bs%3A46%3A%22%5B1%2C%22pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy%22%2C2592000%5D%22%3B%7D; _identity-petugasBackend=fbbebf2de737281f6679bb9e9556d354c76dc0d9744b5b2a47ae42899f1ac780a%3A2%3A%7Bi%3A0%3Bs%3A24%3A%22_identity-petugasBackend%22%3Bi%3A1%3Bs%3A47%3A%22%5B10%2C%22-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G%22%2C2592000%5D%22%3B%7D; _identity-dokterBackend=b7f72d0a13bc991427b198a693763a9bd2645f59244baba9fbb6094f9901f902a%3A2%3A%7Bi%3A0%3Bs%3A23%3A%22_identity-dokterBackend%22%3Bi%3A1%3Bs%3A46%3A%22%5B2%2C%22Vxe-vtRF-1N2p7Ik3Go7-6UgVlOdLmVi%22%2C2592000%5D%22%3B%7D; yai-klinik-dokter=r01da28bsguvqgvb1f1vciesln; _csrf-dokterBackend=d63da6e82271493fcb284cfe81bcbac0616a45cbdb7b4bfac29b1be39f891d78a%3A2%3A%7Bi%3A0%3Bs%3A19%3A%22_csrf-dokterBackend%22%3Bi%3A1%3Bs%3A32%3A%22eQaEUWQeWNKn7IiRhuaXa2QOxA4sVcVg%22%3B%7D; yai-petugas-pendaftaran=v7vhotlskihq9o6ortrkk1u0ut; yai-klinik-admin=9otgr0osif824ut1vuvh4p0r2j; _csrf-adminKlinik=3e6f4e5be6b73a40b17ad97bdb115b9d76975b7647453281101e42596120f0e1a%3A2%3A%7Bi%3A0%3Bs%3A17%3A%22_csrf-adminKlinik%22%3Bi%3A1%3Bs%3A32%3A%22TEiJcQ4oXc1f4FIVWnENuPsVBrIQj3fj%22%3B%7D; advanced-backend=6hga1dbe88kc1m1kteiedbe4es; _csrf-backend=86e032cbb60c488dbcbb7828eef33d8f90240586ccb30b6ef10d563f9c3bafc5a%3A2%3A%7Bi%3A0%3Bs%3A13%3A%22_csrf-backend%22%3Bi%3A1%3Bs%3A32%3A%22I8E_J9qkaeNU6Y0XChvT6Xf5LVAa29eY%22%3B%7D; _csrf-pasien=89b7fea70e9775b3b3c965fcdcfd7941b9b030941640c7b5e28f2f731fc1e228a%3A2%3A%7Bi%3A0%3Bs%3A12%3A%22_csrf-pasien%22%3Bi%3A1%3Bs%3A32%3A%22uFlMmLnmxwpHJou3ky0JOtlvisCLsZ34%22%3B%7D; yai-klinik-pasien=p67b1tof07s3vfuq3rlqvkaat6; _csrf-PasienBackend=0484f1d26d0f5ef07a73eaeb13ed09dd33ea6ae58a70fc5599a141f4cbcce995a%3A2%3A%7Bi%3A0%3Bs%3A19%3A%22_csrf-PasienBackend%22%3Bi%3A1%3Bs%3A32%3A%22AolgAidtkODYtz_laBZnl1hO_fDKUsOv%22%3B%7D'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_PRIORITY' => 'u=0, i'
+    'PATH' => 'C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Windows\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files\\nodejs\\;C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn\\;C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\;C:\\Program Files\\dotnet\\;C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\;C:\\Program Files\\WSL\\;C:\\Program Files\\Git\\cmd;C:\\WINDOWS\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'COMSPEC' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'WINDIR' => 'C:\\WINDOWS'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 Server at localhost Port 8082</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '127.0.0.1'
+    'SERVER_PORT' => '8082'
+    'REMOTE_ADDR' => '127.0.0.1'
+    'DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'SERVER_ADMIN' => 'postmaster@localhost'
+    'SCRIPT_FILENAME' => 'C:/xampp/htdocs/Clinic-Y.A.I/pasienBackend/web/index.php'
+    'REMOTE_PORT' => '60216'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => ''
+    'REQUEST_URI' => '/Clinic-Y.A.I/pasienBackend/web/index.php'
+    'SCRIPT_NAME' => '/Clinic-Y.A.I/pasienBackend/web/index.php'
+    'PHP_SELF' => '/Clinic-Y.A.I/pasienBackend/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1797272527.4149
+    'REQUEST_TIME' => 1797272527
+]
+2026-12-14 19:27:04 [127.0.0.1][-][-][error][yii\base\UnknownClassException] yii\base\UnknownClassException: Unable to find 'pasienBackend\controllers\SiteController' in file: C:\xampp\htdocs\Clinic-Y.A.I/pasienBackend/controllers/SiteController.php. Namespace missing? in C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\BaseYii.php:299
+Stack trace:
+#0 [internal function]: yii\BaseYii::autoload('pasienBackend\\c...')
+#1 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Module.php(662): class_exists('pasienBackend\\c...')
+#2 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Module.php(618): yii\base\Module->createControllerByID('site')
+#3 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Module.php(542): yii\base\Module->createController('')
+#4 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\web\Application.php(105): yii\base\Module->runAction('', Array)
+#5 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Application.php(382): yii\web\Application->handleRequest(Object(yii\web\Request))
+#6 C:\xampp\htdocs\Clinic-Y.A.I\pasienBackend\web\index.php(17): yii\base\Application->run()
+#7 {main}
+2026-12-14 19:27:04 [127.0.0.1][-][-][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_identity-backend' => 'ee533487f3babfd9d751b5460865c1cee34b5dca7bdad1674241b9f478348ee0a:2:{i:0;s:17:\"_identity-backend\";i:1;s:46:\"[1,\"pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy\",2592000]\";}'
+    '_identity-adminKlinik' => 'a46383121edcfd74faef80c56c794cf5e622c15f23705ceed2b1eb0563047ab3a:2:{i:0;s:21:\"_identity-adminKlinik\";i:1;s:46:\"[1,\"pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy\",2592000]\";}'
+    '_identity-petugasBackend' => 'fbbebf2de737281f6679bb9e9556d354c76dc0d9744b5b2a47ae42899f1ac780a:2:{i:0;s:24:\"_identity-petugasBackend\";i:1;s:47:\"[10,\"-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G\",2592000]\";}'
+    '_identity-dokterBackend' => 'b7f72d0a13bc991427b198a693763a9bd2645f59244baba9fbb6094f9901f902a:2:{i:0;s:23:\"_identity-dokterBackend\";i:1;s:46:\"[2,\"Vxe-vtRF-1N2p7Ik3Go7-6UgVlOdLmVi\",2592000]\";}'
+    'yai-klinik-dokter' => 'r01da28bsguvqgvb1f1vciesln'
+    '_csrf-dokterBackend' => 'd63da6e82271493fcb284cfe81bcbac0616a45cbdb7b4bfac29b1be39f891d78a:2:{i:0;s:19:\"_csrf-dokterBackend\";i:1;s:32:\"eQaEUWQeWNKn7IiRhuaXa2QOxA4sVcVg\";}'
+    'yai-petugas-pendaftaran' => 'v7vhotlskihq9o6ortrkk1u0ut'
+    'yai-klinik-admin' => '9otgr0osif824ut1vuvh4p0r2j'
+    '_csrf-adminKlinik' => '3e6f4e5be6b73a40b17ad97bdb115b9d76975b7647453281101e42596120f0e1a:2:{i:0;s:17:\"_csrf-adminKlinik\";i:1;s:32:\"TEiJcQ4oXc1f4FIVWnENuPsVBrIQj3fj\";}'
+    'advanced-backend' => '6hga1dbe88kc1m1kteiedbe4es'
+    '_csrf-backend' => '86e032cbb60c488dbcbb7828eef33d8f90240586ccb30b6ef10d563f9c3bafc5a:2:{i:0;s:13:\"_csrf-backend\";i:1;s:32:\"I8E_J9qkaeNU6Y0XChvT6Xf5LVAa29eY\";}'
+    '_csrf-pasien' => '89b7fea70e9775b3b3c965fcdcfd7941b9b030941640c7b5e28f2f731fc1e228a:2:{i:0;s:12:\"_csrf-pasien\";i:1;s:32:\"uFlMmLnmxwpHJou3ky0JOtlvisCLsZ34\";}'
+    'yai-klinik-pasien' => 'p67b1tof07s3vfuq3rlqvkaat6'
+    '_csrf-PasienBackend' => '0484f1d26d0f5ef07a73eaeb13ed09dd33ea6ae58a70fc5599a141f4cbcce995a:2:{i:0;s:19:\"_csrf-PasienBackend\";i:1;s:32:\"AolgAidtkODYtz_laBZnl1hO_fDKUsOv\";}'
+]
+
+$_SERVER = [
+    'MIBDIRS' => 'C:/xampp/php/extras/mibs'
+    'MYSQL_HOME' => '\\xampp\\mysql\\bin'
+    'OPENSSL_CONF' => 'C:/xampp/apache/bin/openssl.cnf'
+    'PHP_PEAR_SYSCONF_DIR' => '\\xampp\\php'
+    'PHPRC' => '\\xampp\\php'
+    'TMP' => '\\xampp\\tmp'
+    'HTTP_HOST' => 'localhost:8082'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_COOKIE' => '_identity-backend=ee533487f3babfd9d751b5460865c1cee34b5dca7bdad1674241b9f478348ee0a%3A2%3A%7Bi%3A0%3Bs%3A17%3A%22_identity-backend%22%3Bi%3A1%3Bs%3A46%3A%22%5B1%2C%22pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy%22%2C2592000%5D%22%3B%7D; _identity-adminKlinik=a46383121edcfd74faef80c56c794cf5e622c15f23705ceed2b1eb0563047ab3a%3A2%3A%7Bi%3A0%3Bs%3A21%3A%22_identity-adminKlinik%22%3Bi%3A1%3Bs%3A46%3A%22%5B1%2C%22pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy%22%2C2592000%5D%22%3B%7D; _identity-petugasBackend=fbbebf2de737281f6679bb9e9556d354c76dc0d9744b5b2a47ae42899f1ac780a%3A2%3A%7Bi%3A0%3Bs%3A24%3A%22_identity-petugasBackend%22%3Bi%3A1%3Bs%3A47%3A%22%5B10%2C%22-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G%22%2C2592000%5D%22%3B%7D; _identity-dokterBackend=b7f72d0a13bc991427b198a693763a9bd2645f59244baba9fbb6094f9901f902a%3A2%3A%7Bi%3A0%3Bs%3A23%3A%22_identity-dokterBackend%22%3Bi%3A1%3Bs%3A46%3A%22%5B2%2C%22Vxe-vtRF-1N2p7Ik3Go7-6UgVlOdLmVi%22%2C2592000%5D%22%3B%7D; yai-klinik-dokter=r01da28bsguvqgvb1f1vciesln; _csrf-dokterBackend=d63da6e82271493fcb284cfe81bcbac0616a45cbdb7b4bfac29b1be39f891d78a%3A2%3A%7Bi%3A0%3Bs%3A19%3A%22_csrf-dokterBackend%22%3Bi%3A1%3Bs%3A32%3A%22eQaEUWQeWNKn7IiRhuaXa2QOxA4sVcVg%22%3B%7D; yai-petugas-pendaftaran=v7vhotlskihq9o6ortrkk1u0ut; yai-klinik-admin=9otgr0osif824ut1vuvh4p0r2j; _csrf-adminKlinik=3e6f4e5be6b73a40b17ad97bdb115b9d76975b7647453281101e42596120f0e1a%3A2%3A%7Bi%3A0%3Bs%3A17%3A%22_csrf-adminKlinik%22%3Bi%3A1%3Bs%3A32%3A%22TEiJcQ4oXc1f4FIVWnENuPsVBrIQj3fj%22%3B%7D; advanced-backend=6hga1dbe88kc1m1kteiedbe4es; _csrf-backend=86e032cbb60c488dbcbb7828eef33d8f90240586ccb30b6ef10d563f9c3bafc5a%3A2%3A%7Bi%3A0%3Bs%3A13%3A%22_csrf-backend%22%3Bi%3A1%3Bs%3A32%3A%22I8E_J9qkaeNU6Y0XChvT6Xf5LVAa29eY%22%3B%7D; _csrf-pasien=89b7fea70e9775b3b3c965fcdcfd7941b9b030941640c7b5e28f2f731fc1e228a%3A2%3A%7Bi%3A0%3Bs%3A12%3A%22_csrf-pasien%22%3Bi%3A1%3Bs%3A32%3A%22uFlMmLnmxwpHJou3ky0JOtlvisCLsZ34%22%3B%7D; yai-klinik-pasien=p67b1tof07s3vfuq3rlqvkaat6; _csrf-PasienBackend=0484f1d26d0f5ef07a73eaeb13ed09dd33ea6ae58a70fc5599a141f4cbcce995a%3A2%3A%7Bi%3A0%3Bs%3A19%3A%22_csrf-PasienBackend%22%3Bi%3A1%3Bs%3A32%3A%22AolgAidtkODYtz_laBZnl1hO_fDKUsOv%22%3B%7D'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_PRIORITY' => 'u=0, i'
+    'PATH' => 'C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Windows\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files\\nodejs\\;C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn\\;C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\;C:\\Program Files\\dotnet\\;C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\;C:\\Program Files\\WSL\\;C:\\Program Files\\Git\\cmd;C:\\WINDOWS\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'COMSPEC' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'WINDIR' => 'C:\\WINDOWS'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 Server at localhost Port 8082</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '127.0.0.1'
+    'SERVER_PORT' => '8082'
+    'REMOTE_ADDR' => '127.0.0.1'
+    'DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'SERVER_ADMIN' => 'postmaster@localhost'
+    'SCRIPT_FILENAME' => 'C:/xampp/htdocs/Clinic-Y.A.I/pasienBackend/web/index.php'
+    'REMOTE_PORT' => '55523'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => ''
+    'REQUEST_URI' => '/Clinic-Y.A.I/pasienBackend/web/index.php'
+    'SCRIPT_NAME' => '/Clinic-Y.A.I/pasienBackend/web/index.php'
+    'PHP_SELF' => '/Clinic-Y.A.I/pasienBackend/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1797272824.3779
+    'REQUEST_TIME' => 1797272824
+]
+2026-12-14 19:27:58 [127.0.0.1][-][-][error][Error] Error: Class "pasien\assets\AppAsset" not found in C:\xampp\htdocs\Clinic-Y.A.I\pasienBackend\views\layouts\_head.php:9
+Stack trace:
+#0 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\View.php(345): require()
+#1 [internal function]: yii\base\View->yii\base\{closure}('C:\\xampp\\htdocs...', Array)
+#2 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\View.php(350): call_user_func_array(Object(Closure), Array)
+#3 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\View.php(257): yii\base\View->renderPhpFile('C:\\xampp\\htdocs...', Array)
+#4 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\View.php(156): yii\base\View->renderFile('C:\\xampp\\htdocs...', Array, NULL)
+#5 C:\xampp\htdocs\Clinic-Y.A.I\pasienBackend\views\layouts\main.php(12): yii\base\View->render('_head')
+#6 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\View.php(345): require('C:\\xampp\\htdocs...')
+#7 [internal function]: yii\base\View->yii\base\{closure}('C:\\xampp\\htdocs...', Array)
+#8 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\View.php(350): call_user_func_array(Object(Closure), Array)
+#9 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\View.php(257): yii\base\View->renderPhpFile('C:\\xampp\\htdocs...', Array)
+#10 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Controller.php(438): yii\base\View->renderFile('C:\\xampp\\htdocs...', Array, Object(pasienBackend\controllers\SiteController))
+#11 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Controller.php(424): yii\base\Controller->renderContent('<div class="sit...')
+#12 C:\xampp\htdocs\Clinic-Y.A.I\pasienBackend\controllers\SiteController.php(99): yii\base\Controller->render('index', Array)
+#13 [internal function]: pasienBackend\controllers\SiteController->actionIndex()
+#14 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#15 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Controller.php(182): yii\base\InlineAction->runWithParams(Array)
+#16 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Module.php(547): yii\base\Controller->runAction('', Array)
+#17 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\web\Application.php(105): yii\base\Module->runAction('', Array)
+#18 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Application.php(382): yii\web\Application->handleRequest(Object(yii\web\Request))
+#19 C:\xampp\htdocs\Clinic-Y.A.I\pasienBackend\web\index.php(17): yii\base\Application->run()
+#20 {main}
+2026-12-14 19:27:58 [127.0.0.1][-][-][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_identity-backend' => 'ee533487f3babfd9d751b5460865c1cee34b5dca7bdad1674241b9f478348ee0a:2:{i:0;s:17:\"_identity-backend\";i:1;s:46:\"[1,\"pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy\",2592000]\";}'
+    '_identity-adminKlinik' => 'a46383121edcfd74faef80c56c794cf5e622c15f23705ceed2b1eb0563047ab3a:2:{i:0;s:21:\"_identity-adminKlinik\";i:1;s:46:\"[1,\"pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy\",2592000]\";}'
+    '_identity-petugasBackend' => 'fbbebf2de737281f6679bb9e9556d354c76dc0d9744b5b2a47ae42899f1ac780a:2:{i:0;s:24:\"_identity-petugasBackend\";i:1;s:47:\"[10,\"-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G\",2592000]\";}'
+    '_identity-dokterBackend' => 'b7f72d0a13bc991427b198a693763a9bd2645f59244baba9fbb6094f9901f902a:2:{i:0;s:23:\"_identity-dokterBackend\";i:1;s:46:\"[2,\"Vxe-vtRF-1N2p7Ik3Go7-6UgVlOdLmVi\",2592000]\";}'
+    'yai-klinik-dokter' => 'r01da28bsguvqgvb1f1vciesln'
+    '_csrf-dokterBackend' => 'd63da6e82271493fcb284cfe81bcbac0616a45cbdb7b4bfac29b1be39f891d78a:2:{i:0;s:19:\"_csrf-dokterBackend\";i:1;s:32:\"eQaEUWQeWNKn7IiRhuaXa2QOxA4sVcVg\";}'
+    'yai-petugas-pendaftaran' => 'v7vhotlskihq9o6ortrkk1u0ut'
+    'yai-klinik-admin' => '9otgr0osif824ut1vuvh4p0r2j'
+    '_csrf-adminKlinik' => '3e6f4e5be6b73a40b17ad97bdb115b9d76975b7647453281101e42596120f0e1a:2:{i:0;s:17:\"_csrf-adminKlinik\";i:1;s:32:\"TEiJcQ4oXc1f4FIVWnENuPsVBrIQj3fj\";}'
+    'advanced-backend' => '6hga1dbe88kc1m1kteiedbe4es'
+    '_csrf-backend' => '86e032cbb60c488dbcbb7828eef33d8f90240586ccb30b6ef10d563f9c3bafc5a:2:{i:0;s:13:\"_csrf-backend\";i:1;s:32:\"I8E_J9qkaeNU6Y0XChvT6Xf5LVAa29eY\";}'
+    '_csrf-pasien' => '89b7fea70e9775b3b3c965fcdcfd7941b9b030941640c7b5e28f2f731fc1e228a:2:{i:0;s:12:\"_csrf-pasien\";i:1;s:32:\"uFlMmLnmxwpHJou3ky0JOtlvisCLsZ34\";}'
+    'yai-klinik-pasien' => 'p67b1tof07s3vfuq3rlqvkaat6'
+    '_csrf-PasienBackend' => '0484f1d26d0f5ef07a73eaeb13ed09dd33ea6ae58a70fc5599a141f4cbcce995a:2:{i:0;s:19:\"_csrf-PasienBackend\";i:1;s:32:\"AolgAidtkODYtz_laBZnl1hO_fDKUsOv\";}'
+]
+
+$_SERVER = [
+    'MIBDIRS' => 'C:/xampp/php/extras/mibs'
+    'MYSQL_HOME' => '\\xampp\\mysql\\bin'
+    'OPENSSL_CONF' => 'C:/xampp/apache/bin/openssl.cnf'
+    'PHP_PEAR_SYSCONF_DIR' => '\\xampp\\php'
+    'PHPRC' => '\\xampp\\php'
+    'TMP' => '\\xampp\\tmp'
+    'HTTP_HOST' => 'localhost:8082'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_COOKIE' => '_identity-backend=ee533487f3babfd9d751b5460865c1cee34b5dca7bdad1674241b9f478348ee0a%3A2%3A%7Bi%3A0%3Bs%3A17%3A%22_identity-backend%22%3Bi%3A1%3Bs%3A46%3A%22%5B1%2C%22pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy%22%2C2592000%5D%22%3B%7D; _identity-adminKlinik=a46383121edcfd74faef80c56c794cf5e622c15f23705ceed2b1eb0563047ab3a%3A2%3A%7Bi%3A0%3Bs%3A21%3A%22_identity-adminKlinik%22%3Bi%3A1%3Bs%3A46%3A%22%5B1%2C%22pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy%22%2C2592000%5D%22%3B%7D; _identity-petugasBackend=fbbebf2de737281f6679bb9e9556d354c76dc0d9744b5b2a47ae42899f1ac780a%3A2%3A%7Bi%3A0%3Bs%3A24%3A%22_identity-petugasBackend%22%3Bi%3A1%3Bs%3A47%3A%22%5B10%2C%22-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G%22%2C2592000%5D%22%3B%7D; _identity-dokterBackend=b7f72d0a13bc991427b198a693763a9bd2645f59244baba9fbb6094f9901f902a%3A2%3A%7Bi%3A0%3Bs%3A23%3A%22_identity-dokterBackend%22%3Bi%3A1%3Bs%3A46%3A%22%5B2%2C%22Vxe-vtRF-1N2p7Ik3Go7-6UgVlOdLmVi%22%2C2592000%5D%22%3B%7D; yai-klinik-dokter=r01da28bsguvqgvb1f1vciesln; _csrf-dokterBackend=d63da6e82271493fcb284cfe81bcbac0616a45cbdb7b4bfac29b1be39f891d78a%3A2%3A%7Bi%3A0%3Bs%3A19%3A%22_csrf-dokterBackend%22%3Bi%3A1%3Bs%3A32%3A%22eQaEUWQeWNKn7IiRhuaXa2QOxA4sVcVg%22%3B%7D; yai-petugas-pendaftaran=v7vhotlskihq9o6ortrkk1u0ut; yai-klinik-admin=9otgr0osif824ut1vuvh4p0r2j; _csrf-adminKlinik=3e6f4e5be6b73a40b17ad97bdb115b9d76975b7647453281101e42596120f0e1a%3A2%3A%7Bi%3A0%3Bs%3A17%3A%22_csrf-adminKlinik%22%3Bi%3A1%3Bs%3A32%3A%22TEiJcQ4oXc1f4FIVWnENuPsVBrIQj3fj%22%3B%7D; advanced-backend=6hga1dbe88kc1m1kteiedbe4es; _csrf-backend=86e032cbb60c488dbcbb7828eef33d8f90240586ccb30b6ef10d563f9c3bafc5a%3A2%3A%7Bi%3A0%3Bs%3A13%3A%22_csrf-backend%22%3Bi%3A1%3Bs%3A32%3A%22I8E_J9qkaeNU6Y0XChvT6Xf5LVAa29eY%22%3B%7D; _csrf-pasien=89b7fea70e9775b3b3c965fcdcfd7941b9b030941640c7b5e28f2f731fc1e228a%3A2%3A%7Bi%3A0%3Bs%3A12%3A%22_csrf-pasien%22%3Bi%3A1%3Bs%3A32%3A%22uFlMmLnmxwpHJou3ky0JOtlvisCLsZ34%22%3B%7D; yai-klinik-pasien=p67b1tof07s3vfuq3rlqvkaat6; _csrf-PasienBackend=0484f1d26d0f5ef07a73eaeb13ed09dd33ea6ae58a70fc5599a141f4cbcce995a%3A2%3A%7Bi%3A0%3Bs%3A19%3A%22_csrf-PasienBackend%22%3Bi%3A1%3Bs%3A32%3A%22AolgAidtkODYtz_laBZnl1hO_fDKUsOv%22%3B%7D'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_PRIORITY' => 'u=0, i'
+    'PATH' => 'C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Windows\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files\\nodejs\\;C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn\\;C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\;C:\\Program Files\\dotnet\\;C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\;C:\\Program Files\\WSL\\;C:\\Program Files\\Git\\cmd;C:\\WINDOWS\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'COMSPEC' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'WINDIR' => 'C:\\WINDOWS'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 Server at localhost Port 8082</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '127.0.0.1'
+    'SERVER_PORT' => '8082'
+    'REMOTE_ADDR' => '127.0.0.1'
+    'DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'SERVER_ADMIN' => 'postmaster@localhost'
+    'SCRIPT_FILENAME' => 'C:/xampp/htdocs/Clinic-Y.A.I/pasienBackend/web/index.php'
+    'REMOTE_PORT' => '55062'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => ''
+    'REQUEST_URI' => '/Clinic-Y.A.I/pasienBackend/web/index.php'
+    'SCRIPT_NAME' => '/Clinic-Y.A.I/pasienBackend/web/index.php'
+    'PHP_SELF' => '/Clinic-Y.A.I/pasienBackend/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1797272878.1655
+    'REQUEST_TIME' => 1797272878
+]
+2026-12-14 19:28:45 [127.0.0.1][-][-][error][yii\base\UnknownClassException] yii\base\UnknownClassException: Unable to find 'pasienBackend\controllers\JadwalDokterController' in file: C:\xampp\htdocs\Clinic-Y.A.I/pasienBackend/controllers/JadwalDokterController.php. Namespace missing? in C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\BaseYii.php:299
+Stack trace:
+#0 [internal function]: yii\BaseYii::autoload('pasienBackend\\c...')
+#1 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Module.php(662): class_exists('pasienBackend\\c...')
+#2 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Module.php(618): yii\base\Module->createControllerByID('jadwal-dokter')
+#3 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Module.php(542): yii\base\Module->createController('index2')
+#4 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\web\Application.php(105): yii\base\Module->runAction('jadwal-dokter/i...', Array)
+#5 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Application.php(382): yii\web\Application->handleRequest(Object(yii\web\Request))
+#6 C:\xampp\htdocs\Clinic-Y.A.I\pasienBackend\web\index.php(17): yii\base\Application->run()
+#7 {main}
+2026-12-14 19:28:45 [127.0.0.1][-][-][info][application] $_GET = [
+    'r' => 'jadwal-dokter/index2'
+]
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_identity-backend' => 'ee533487f3babfd9d751b5460865c1cee34b5dca7bdad1674241b9f478348ee0a:2:{i:0;s:17:\"_identity-backend\";i:1;s:46:\"[1,\"pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy\",2592000]\";}'
+    '_identity-adminKlinik' => 'a46383121edcfd74faef80c56c794cf5e622c15f23705ceed2b1eb0563047ab3a:2:{i:0;s:21:\"_identity-adminKlinik\";i:1;s:46:\"[1,\"pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy\",2592000]\";}'
+    '_identity-petugasBackend' => 'fbbebf2de737281f6679bb9e9556d354c76dc0d9744b5b2a47ae42899f1ac780a:2:{i:0;s:24:\"_identity-petugasBackend\";i:1;s:47:\"[10,\"-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G\",2592000]\";}'
+    '_identity-dokterBackend' => 'b7f72d0a13bc991427b198a693763a9bd2645f59244baba9fbb6094f9901f902a:2:{i:0;s:23:\"_identity-dokterBackend\";i:1;s:46:\"[2,\"Vxe-vtRF-1N2p7Ik3Go7-6UgVlOdLmVi\",2592000]\";}'
+    'yai-klinik-dokter' => 'r01da28bsguvqgvb1f1vciesln'
+    '_csrf-dokterBackend' => 'd63da6e82271493fcb284cfe81bcbac0616a45cbdb7b4bfac29b1be39f891d78a:2:{i:0;s:19:\"_csrf-dokterBackend\";i:1;s:32:\"eQaEUWQeWNKn7IiRhuaXa2QOxA4sVcVg\";}'
+    'yai-petugas-pendaftaran' => 'v7vhotlskihq9o6ortrkk1u0ut'
+    'yai-klinik-admin' => '9otgr0osif824ut1vuvh4p0r2j'
+    '_csrf-adminKlinik' => '3e6f4e5be6b73a40b17ad97bdb115b9d76975b7647453281101e42596120f0e1a:2:{i:0;s:17:\"_csrf-adminKlinik\";i:1;s:32:\"TEiJcQ4oXc1f4FIVWnENuPsVBrIQj3fj\";}'
+    'advanced-backend' => '6hga1dbe88kc1m1kteiedbe4es'
+    '_csrf-backend' => '86e032cbb60c488dbcbb7828eef33d8f90240586ccb30b6ef10d563f9c3bafc5a:2:{i:0;s:13:\"_csrf-backend\";i:1;s:32:\"I8E_J9qkaeNU6Y0XChvT6Xf5LVAa29eY\";}'
+    '_csrf-pasien' => '89b7fea70e9775b3b3c965fcdcfd7941b9b030941640c7b5e28f2f731fc1e228a:2:{i:0;s:12:\"_csrf-pasien\";i:1;s:32:\"uFlMmLnmxwpHJou3ky0JOtlvisCLsZ34\";}'
+    'yai-klinik-pasien' => 'p67b1tof07s3vfuq3rlqvkaat6'
+    '_csrf-PasienBackend' => '0484f1d26d0f5ef07a73eaeb13ed09dd33ea6ae58a70fc5599a141f4cbcce995a:2:{i:0;s:19:\"_csrf-PasienBackend\";i:1;s:32:\"AolgAidtkODYtz_laBZnl1hO_fDKUsOv\";}'
+    '_csrf-pasienBackend' => 'a825fea6afefe81c8dd38db60cdb7e71d3c1900fb480dc7d33b4426c12a0fcb6a:2:{i:0;s:19:\"_csrf-pasienBackend\";i:1;s:32:\"1KWan491K7xv43yJf31F5c6DdA6Nx3LZ\";}'
+]
+
+$_SERVER = [
+    'MIBDIRS' => 'C:/xampp/php/extras/mibs'
+    'MYSQL_HOME' => '\\xampp\\mysql\\bin'
+    'OPENSSL_CONF' => 'C:/xampp/apache/bin/openssl.cnf'
+    'PHP_PEAR_SYSCONF_DIR' => '\\xampp\\php'
+    'PHPRC' => '\\xampp\\php'
+    'TMP' => '\\xampp\\tmp'
+    'HTTP_HOST' => 'localhost:8082'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_REFERER' => 'http://localhost:8082/Clinic-Y.A.I/pasienBackend/web/index.php'
+    'HTTP_COOKIE' => '_identity-backend=ee533487f3babfd9d751b5460865c1cee34b5dca7bdad1674241b9f478348ee0a%3A2%3A%7Bi%3A0%3Bs%3A17%3A%22_identity-backend%22%3Bi%3A1%3Bs%3A46%3A%22%5B1%2C%22pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy%22%2C2592000%5D%22%3B%7D; _identity-adminKlinik=a46383121edcfd74faef80c56c794cf5e622c15f23705ceed2b1eb0563047ab3a%3A2%3A%7Bi%3A0%3Bs%3A21%3A%22_identity-adminKlinik%22%3Bi%3A1%3Bs%3A46%3A%22%5B1%2C%22pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy%22%2C2592000%5D%22%3B%7D; _identity-petugasBackend=fbbebf2de737281f6679bb9e9556d354c76dc0d9744b5b2a47ae42899f1ac780a%3A2%3A%7Bi%3A0%3Bs%3A24%3A%22_identity-petugasBackend%22%3Bi%3A1%3Bs%3A47%3A%22%5B10%2C%22-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G%22%2C2592000%5D%22%3B%7D; _identity-dokterBackend=b7f72d0a13bc991427b198a693763a9bd2645f59244baba9fbb6094f9901f902a%3A2%3A%7Bi%3A0%3Bs%3A23%3A%22_identity-dokterBackend%22%3Bi%3A1%3Bs%3A46%3A%22%5B2%2C%22Vxe-vtRF-1N2p7Ik3Go7-6UgVlOdLmVi%22%2C2592000%5D%22%3B%7D; yai-klinik-dokter=r01da28bsguvqgvb1f1vciesln; _csrf-dokterBackend=d63da6e82271493fcb284cfe81bcbac0616a45cbdb7b4bfac29b1be39f891d78a%3A2%3A%7Bi%3A0%3Bs%3A19%3A%22_csrf-dokterBackend%22%3Bi%3A1%3Bs%3A32%3A%22eQaEUWQeWNKn7IiRhuaXa2QOxA4sVcVg%22%3B%7D; yai-petugas-pendaftaran=v7vhotlskihq9o6ortrkk1u0ut; yai-klinik-admin=9otgr0osif824ut1vuvh4p0r2j; _csrf-adminKlinik=3e6f4e5be6b73a40b17ad97bdb115b9d76975b7647453281101e42596120f0e1a%3A2%3A%7Bi%3A0%3Bs%3A17%3A%22_csrf-adminKlinik%22%3Bi%3A1%3Bs%3A32%3A%22TEiJcQ4oXc1f4FIVWnENuPsVBrIQj3fj%22%3B%7D; advanced-backend=6hga1dbe88kc1m1kteiedbe4es; _csrf-backend=86e032cbb60c488dbcbb7828eef33d8f90240586ccb30b6ef10d563f9c3bafc5a%3A2%3A%7Bi%3A0%3Bs%3A13%3A%22_csrf-backend%22%3Bi%3A1%3Bs%3A32%3A%22I8E_J9qkaeNU6Y0XChvT6Xf5LVAa29eY%22%3B%7D; _csrf-pasien=89b7fea70e9775b3b3c965fcdcfd7941b9b030941640c7b5e28f2f731fc1e228a%3A2%3A%7Bi%3A0%3Bs%3A12%3A%22_csrf-pasien%22%3Bi%3A1%3Bs%3A32%3A%22uFlMmLnmxwpHJou3ky0JOtlvisCLsZ34%22%3B%7D; yai-klinik-pasien=p67b1tof07s3vfuq3rlqvkaat6; _csrf-PasienBackend=0484f1d26d0f5ef07a73eaeb13ed09dd33ea6ae58a70fc5599a141f4cbcce995a%3A2%3A%7Bi%3A0%3Bs%3A19%3A%22_csrf-PasienBackend%22%3Bi%3A1%3Bs%3A32%3A%22AolgAidtkODYtz_laBZnl1hO_fDKUsOv%22%3B%7D; _csrf-pasienBackend=a825fea6afefe81c8dd38db60cdb7e71d3c1900fb480dc7d33b4426c12a0fcb6a%3A2%3A%7Bi%3A0%3Bs%3A19%3A%22_csrf-pasienBackend%22%3Bi%3A1%3Bs%3A32%3A%221KWan491K7xv43yJf31F5c6DdA6Nx3LZ%22%3B%7D'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_PRIORITY' => 'u=0, i'
+    'PATH' => 'C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Windows\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files\\nodejs\\;C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn\\;C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\;C:\\Program Files\\dotnet\\;C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\;C:\\Program Files\\WSL\\;C:\\Program Files\\Git\\cmd;C:\\WINDOWS\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'COMSPEC' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'WINDIR' => 'C:\\WINDOWS'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 Server at localhost Port 8082</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '127.0.0.1'
+    'SERVER_PORT' => '8082'
+    'REMOTE_ADDR' => '127.0.0.1'
+    'DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'SERVER_ADMIN' => 'postmaster@localhost'
+    'SCRIPT_FILENAME' => 'C:/xampp/htdocs/Clinic-Y.A.I/pasienBackend/web/index.php'
+    'REMOTE_PORT' => '62697'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => 'r=jadwal-dokter%2Findex2'
+    'REQUEST_URI' => '/Clinic-Y.A.I/pasienBackend/web/index.php?r=jadwal-dokter%2Findex2'
+    'SCRIPT_NAME' => '/Clinic-Y.A.I/pasienBackend/web/index.php'
+    'PHP_SELF' => '/Clinic-Y.A.I/pasienBackend/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1797272925.2651
+    'REQUEST_TIME' => 1797272925
+]
+2026-12-14 19:32:20 [127.0.0.1][-][-][error][Error] Error: Class "pasien\models\TiketCsForm" not found in C:\xampp\htdocs\Clinic-Y.A.I\pasienBackend\controllers\CustomerServiceController.php:66
+Stack trace:
+#0 [internal function]: pasienBackend\controllers\CustomerServiceController->actionIndex2()
+#1 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#2 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Controller.php(182): yii\base\InlineAction->runWithParams(Array)
+#3 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Module.php(547): yii\base\Controller->runAction('index2', Array)
+#4 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\web\Application.php(105): yii\base\Module->runAction('customer-servic...', Array)
+#5 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Application.php(382): yii\web\Application->handleRequest(Object(yii\web\Request))
+#6 C:\xampp\htdocs\Clinic-Y.A.I\pasienBackend\web\index.php(17): yii\base\Application->run()
+#7 {main}
+2026-12-14 19:32:20 [127.0.0.1][-][-][info][application] $_GET = [
+    'r' => 'customer-service/index2'
+]
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_identity-backend' => 'ee533487f3babfd9d751b5460865c1cee34b5dca7bdad1674241b9f478348ee0a:2:{i:0;s:17:\"_identity-backend\";i:1;s:46:\"[1,\"pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy\",2592000]\";}'
+    '_identity-adminKlinik' => 'a46383121edcfd74faef80c56c794cf5e622c15f23705ceed2b1eb0563047ab3a:2:{i:0;s:21:\"_identity-adminKlinik\";i:1;s:46:\"[1,\"pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy\",2592000]\";}'
+    '_identity-petugasBackend' => 'fbbebf2de737281f6679bb9e9556d354c76dc0d9744b5b2a47ae42899f1ac780a:2:{i:0;s:24:\"_identity-petugasBackend\";i:1;s:47:\"[10,\"-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G\",2592000]\";}'
+    '_identity-dokterBackend' => 'b7f72d0a13bc991427b198a693763a9bd2645f59244baba9fbb6094f9901f902a:2:{i:0;s:23:\"_identity-dokterBackend\";i:1;s:46:\"[2,\"Vxe-vtRF-1N2p7Ik3Go7-6UgVlOdLmVi\",2592000]\";}'
+    'yai-klinik-dokter' => 'r01da28bsguvqgvb1f1vciesln'
+    '_csrf-dokterBackend' => 'd63da6e82271493fcb284cfe81bcbac0616a45cbdb7b4bfac29b1be39f891d78a:2:{i:0;s:19:\"_csrf-dokterBackend\";i:1;s:32:\"eQaEUWQeWNKn7IiRhuaXa2QOxA4sVcVg\";}'
+    'yai-petugas-pendaftaran' => 'v7vhotlskihq9o6ortrkk1u0ut'
+    'yai-klinik-admin' => '9otgr0osif824ut1vuvh4p0r2j'
+    '_csrf-adminKlinik' => '3e6f4e5be6b73a40b17ad97bdb115b9d76975b7647453281101e42596120f0e1a:2:{i:0;s:17:\"_csrf-adminKlinik\";i:1;s:32:\"TEiJcQ4oXc1f4FIVWnENuPsVBrIQj3fj\";}'
+    'advanced-backend' => '6hga1dbe88kc1m1kteiedbe4es'
+    '_csrf-backend' => '86e032cbb60c488dbcbb7828eef33d8f90240586ccb30b6ef10d563f9c3bafc5a:2:{i:0;s:13:\"_csrf-backend\";i:1;s:32:\"I8E_J9qkaeNU6Y0XChvT6Xf5LVAa29eY\";}'
+    '_csrf-pasien' => '89b7fea70e9775b3b3c965fcdcfd7941b9b030941640c7b5e28f2f731fc1e228a:2:{i:0;s:12:\"_csrf-pasien\";i:1;s:32:\"uFlMmLnmxwpHJou3ky0JOtlvisCLsZ34\";}'
+    'yai-klinik-pasien' => 'p67b1tof07s3vfuq3rlqvkaat6'
+    '_csrf-PasienBackend' => '0484f1d26d0f5ef07a73eaeb13ed09dd33ea6ae58a70fc5599a141f4cbcce995a:2:{i:0;s:19:\"_csrf-PasienBackend\";i:1;s:32:\"AolgAidtkODYtz_laBZnl1hO_fDKUsOv\";}'
+    '_csrf-pasienBackend' => 'a825fea6afefe81c8dd38db60cdb7e71d3c1900fb480dc7d33b4426c12a0fcb6a:2:{i:0;s:19:\"_csrf-pasienBackend\";i:1;s:32:\"1KWan491K7xv43yJf31F5c6DdA6Nx3LZ\";}'
+]
+
+$_SERVER = [
+    'MIBDIRS' => 'C:/xampp/php/extras/mibs'
+    'MYSQL_HOME' => '\\xampp\\mysql\\bin'
+    'OPENSSL_CONF' => 'C:/xampp/apache/bin/openssl.cnf'
+    'PHP_PEAR_SYSCONF_DIR' => '\\xampp\\php'
+    'PHPRC' => '\\xampp\\php'
+    'TMP' => '\\xampp\\tmp'
+    'HTTP_HOST' => 'localhost:8082'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_REFERER' => 'http://localhost:8082/Clinic-Y.A.I/pasienBackend/web/index.php?r=site%2Ftentang'
+    'HTTP_COOKIE' => '_identity-backend=ee533487f3babfd9d751b5460865c1cee34b5dca7bdad1674241b9f478348ee0a%3A2%3A%7Bi%3A0%3Bs%3A17%3A%22_identity-backend%22%3Bi%3A1%3Bs%3A46%3A%22%5B1%2C%22pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy%22%2C2592000%5D%22%3B%7D; _identity-adminKlinik=a46383121edcfd74faef80c56c794cf5e622c15f23705ceed2b1eb0563047ab3a%3A2%3A%7Bi%3A0%3Bs%3A21%3A%22_identity-adminKlinik%22%3Bi%3A1%3Bs%3A46%3A%22%5B1%2C%22pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy%22%2C2592000%5D%22%3B%7D; _identity-petugasBackend=fbbebf2de737281f6679bb9e9556d354c76dc0d9744b5b2a47ae42899f1ac780a%3A2%3A%7Bi%3A0%3Bs%3A24%3A%22_identity-petugasBackend%22%3Bi%3A1%3Bs%3A47%3A%22%5B10%2C%22-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G%22%2C2592000%5D%22%3B%7D; _identity-dokterBackend=b7f72d0a13bc991427b198a693763a9bd2645f59244baba9fbb6094f9901f902a%3A2%3A%7Bi%3A0%3Bs%3A23%3A%22_identity-dokterBackend%22%3Bi%3A1%3Bs%3A46%3A%22%5B2%2C%22Vxe-vtRF-1N2p7Ik3Go7-6UgVlOdLmVi%22%2C2592000%5D%22%3B%7D; yai-klinik-dokter=r01da28bsguvqgvb1f1vciesln; _csrf-dokterBackend=d63da6e82271493fcb284cfe81bcbac0616a45cbdb7b4bfac29b1be39f891d78a%3A2%3A%7Bi%3A0%3Bs%3A19%3A%22_csrf-dokterBackend%22%3Bi%3A1%3Bs%3A32%3A%22eQaEUWQeWNKn7IiRhuaXa2QOxA4sVcVg%22%3B%7D; yai-petugas-pendaftaran=v7vhotlskihq9o6ortrkk1u0ut; yai-klinik-admin=9otgr0osif824ut1vuvh4p0r2j; _csrf-adminKlinik=3e6f4e5be6b73a40b17ad97bdb115b9d76975b7647453281101e42596120f0e1a%3A2%3A%7Bi%3A0%3Bs%3A17%3A%22_csrf-adminKlinik%22%3Bi%3A1%3Bs%3A32%3A%22TEiJcQ4oXc1f4FIVWnENuPsVBrIQj3fj%22%3B%7D; advanced-backend=6hga1dbe88kc1m1kteiedbe4es; _csrf-backend=86e032cbb60c488dbcbb7828eef33d8f90240586ccb30b6ef10d563f9c3bafc5a%3A2%3A%7Bi%3A0%3Bs%3A13%3A%22_csrf-backend%22%3Bi%3A1%3Bs%3A32%3A%22I8E_J9qkaeNU6Y0XChvT6Xf5LVAa29eY%22%3B%7D; _csrf-pasien=89b7fea70e9775b3b3c965fcdcfd7941b9b030941640c7b5e28f2f731fc1e228a%3A2%3A%7Bi%3A0%3Bs%3A12%3A%22_csrf-pasien%22%3Bi%3A1%3Bs%3A32%3A%22uFlMmLnmxwpHJou3ky0JOtlvisCLsZ34%22%3B%7D; yai-klinik-pasien=p67b1tof07s3vfuq3rlqvkaat6; _csrf-PasienBackend=0484f1d26d0f5ef07a73eaeb13ed09dd33ea6ae58a70fc5599a141f4cbcce995a%3A2%3A%7Bi%3A0%3Bs%3A19%3A%22_csrf-PasienBackend%22%3Bi%3A1%3Bs%3A32%3A%22AolgAidtkODYtz_laBZnl1hO_fDKUsOv%22%3B%7D; _csrf-pasienBackend=a825fea6afefe81c8dd38db60cdb7e71d3c1900fb480dc7d33b4426c12a0fcb6a%3A2%3A%7Bi%3A0%3Bs%3A19%3A%22_csrf-pasienBackend%22%3Bi%3A1%3Bs%3A32%3A%221KWan491K7xv43yJf31F5c6DdA6Nx3LZ%22%3B%7D'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_PRIORITY' => 'u=0, i'
+    'PATH' => 'C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Windows\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files\\nodejs\\;C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn\\;C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\;C:\\Program Files\\dotnet\\;C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\;C:\\Program Files\\WSL\\;C:\\Program Files\\Git\\cmd;C:\\WINDOWS\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'COMSPEC' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'WINDIR' => 'C:\\WINDOWS'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 Server at localhost Port 8082</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '127.0.0.1'
+    'SERVER_PORT' => '8082'
+    'REMOTE_ADDR' => '127.0.0.1'
+    'DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'SERVER_ADMIN' => 'postmaster@localhost'
+    'SCRIPT_FILENAME' => 'C:/xampp/htdocs/Clinic-Y.A.I/pasienBackend/web/index.php'
+    'REMOTE_PORT' => '53118'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => 'r=customer-service%2Findex2'
+    'REQUEST_URI' => '/Clinic-Y.A.I/pasienBackend/web/index.php?r=customer-service%2Findex2'
+    'SCRIPT_NAME' => '/Clinic-Y.A.I/pasienBackend/web/index.php'
+    'PHP_SELF' => '/Clinic-Y.A.I/pasienBackend/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1797273140.2253
+    'REQUEST_TIME' => 1797273140
+]
+2026-12-14 19:33:00 [127.0.0.1][-][-][error][Error] Error: Class "pasien\models\TiketCsForm" not found in C:\xampp\htdocs\Clinic-Y.A.I\pasienBackend\controllers\CustomerServiceController.php:66
+Stack trace:
+#0 [internal function]: pasienBackend\controllers\CustomerServiceController->actionIndex2()
+#1 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#2 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Controller.php(182): yii\base\InlineAction->runWithParams(Array)
+#3 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Module.php(547): yii\base\Controller->runAction('index2', Array)
+#4 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\web\Application.php(105): yii\base\Module->runAction('customer-servic...', Array)
+#5 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Application.php(382): yii\web\Application->handleRequest(Object(yii\web\Request))
+#6 C:\xampp\htdocs\Clinic-Y.A.I\pasienBackend\web\index.php(17): yii\base\Application->run()
+#7 {main}
+2026-12-14 19:33:00 [127.0.0.1][-][-][info][application] $_GET = [
+    'r' => 'customer-service/index2'
+]
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_identity-backend' => 'ee533487f3babfd9d751b5460865c1cee34b5dca7bdad1674241b9f478348ee0a:2:{i:0;s:17:\"_identity-backend\";i:1;s:46:\"[1,\"pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy\",2592000]\";}'
+    '_identity-adminKlinik' => 'a46383121edcfd74faef80c56c794cf5e622c15f23705ceed2b1eb0563047ab3a:2:{i:0;s:21:\"_identity-adminKlinik\";i:1;s:46:\"[1,\"pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy\",2592000]\";}'
+    '_identity-petugasBackend' => 'fbbebf2de737281f6679bb9e9556d354c76dc0d9744b5b2a47ae42899f1ac780a:2:{i:0;s:24:\"_identity-petugasBackend\";i:1;s:47:\"[10,\"-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G\",2592000]\";}'
+    '_identity-dokterBackend' => 'b7f72d0a13bc991427b198a693763a9bd2645f59244baba9fbb6094f9901f902a:2:{i:0;s:23:\"_identity-dokterBackend\";i:1;s:46:\"[2,\"Vxe-vtRF-1N2p7Ik3Go7-6UgVlOdLmVi\",2592000]\";}'
+    'yai-klinik-dokter' => 'r01da28bsguvqgvb1f1vciesln'
+    '_csrf-dokterBackend' => 'd63da6e82271493fcb284cfe81bcbac0616a45cbdb7b4bfac29b1be39f891d78a:2:{i:0;s:19:\"_csrf-dokterBackend\";i:1;s:32:\"eQaEUWQeWNKn7IiRhuaXa2QOxA4sVcVg\";}'
+    'yai-petugas-pendaftaran' => 'v7vhotlskihq9o6ortrkk1u0ut'
+    'yai-klinik-admin' => '9otgr0osif824ut1vuvh4p0r2j'
+    '_csrf-adminKlinik' => '3e6f4e5be6b73a40b17ad97bdb115b9d76975b7647453281101e42596120f0e1a:2:{i:0;s:17:\"_csrf-adminKlinik\";i:1;s:32:\"TEiJcQ4oXc1f4FIVWnENuPsVBrIQj3fj\";}'
+    'advanced-backend' => '6hga1dbe88kc1m1kteiedbe4es'
+    '_csrf-backend' => '86e032cbb60c488dbcbb7828eef33d8f90240586ccb30b6ef10d563f9c3bafc5a:2:{i:0;s:13:\"_csrf-backend\";i:1;s:32:\"I8E_J9qkaeNU6Y0XChvT6Xf5LVAa29eY\";}'
+    '_csrf-pasien' => '89b7fea70e9775b3b3c965fcdcfd7941b9b030941640c7b5e28f2f731fc1e228a:2:{i:0;s:12:\"_csrf-pasien\";i:1;s:32:\"uFlMmLnmxwpHJou3ky0JOtlvisCLsZ34\";}'
+    'yai-klinik-pasien' => 'p67b1tof07s3vfuq3rlqvkaat6'
+    '_csrf-PasienBackend' => '0484f1d26d0f5ef07a73eaeb13ed09dd33ea6ae58a70fc5599a141f4cbcce995a:2:{i:0;s:19:\"_csrf-PasienBackend\";i:1;s:32:\"AolgAidtkODYtz_laBZnl1hO_fDKUsOv\";}'
+    '_csrf-pasienBackend' => 'a825fea6afefe81c8dd38db60cdb7e71d3c1900fb480dc7d33b4426c12a0fcb6a:2:{i:0;s:19:\"_csrf-pasienBackend\";i:1;s:32:\"1KWan491K7xv43yJf31F5c6DdA6Nx3LZ\";}'
+]
+
+$_SERVER = [
+    'MIBDIRS' => 'C:/xampp/php/extras/mibs'
+    'MYSQL_HOME' => '\\xampp\\mysql\\bin'
+    'OPENSSL_CONF' => 'C:/xampp/apache/bin/openssl.cnf'
+    'PHP_PEAR_SYSCONF_DIR' => '\\xampp\\php'
+    'PHPRC' => '\\xampp\\php'
+    'TMP' => '\\xampp\\tmp'
+    'HTTP_HOST' => 'localhost:8082'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_REFERER' => 'http://localhost:8082/Clinic-Y.A.I/pasienBackend/web/index.php?r=site%2Ftentang'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_COOKIE' => '_identity-backend=ee533487f3babfd9d751b5460865c1cee34b5dca7bdad1674241b9f478348ee0a%3A2%3A%7Bi%3A0%3Bs%3A17%3A%22_identity-backend%22%3Bi%3A1%3Bs%3A46%3A%22%5B1%2C%22pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy%22%2C2592000%5D%22%3B%7D; _identity-adminKlinik=a46383121edcfd74faef80c56c794cf5e622c15f23705ceed2b1eb0563047ab3a%3A2%3A%7Bi%3A0%3Bs%3A21%3A%22_identity-adminKlinik%22%3Bi%3A1%3Bs%3A46%3A%22%5B1%2C%22pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy%22%2C2592000%5D%22%3B%7D; _identity-petugasBackend=fbbebf2de737281f6679bb9e9556d354c76dc0d9744b5b2a47ae42899f1ac780a%3A2%3A%7Bi%3A0%3Bs%3A24%3A%22_identity-petugasBackend%22%3Bi%3A1%3Bs%3A47%3A%22%5B10%2C%22-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G%22%2C2592000%5D%22%3B%7D; _identity-dokterBackend=b7f72d0a13bc991427b198a693763a9bd2645f59244baba9fbb6094f9901f902a%3A2%3A%7Bi%3A0%3Bs%3A23%3A%22_identity-dokterBackend%22%3Bi%3A1%3Bs%3A46%3A%22%5B2%2C%22Vxe-vtRF-1N2p7Ik3Go7-6UgVlOdLmVi%22%2C2592000%5D%22%3B%7D; yai-klinik-dokter=r01da28bsguvqgvb1f1vciesln; _csrf-dokterBackend=d63da6e82271493fcb284cfe81bcbac0616a45cbdb7b4bfac29b1be39f891d78a%3A2%3A%7Bi%3A0%3Bs%3A19%3A%22_csrf-dokterBackend%22%3Bi%3A1%3Bs%3A32%3A%22eQaEUWQeWNKn7IiRhuaXa2QOxA4sVcVg%22%3B%7D; yai-petugas-pendaftaran=v7vhotlskihq9o6ortrkk1u0ut; yai-klinik-admin=9otgr0osif824ut1vuvh4p0r2j; _csrf-adminKlinik=3e6f4e5be6b73a40b17ad97bdb115b9d76975b7647453281101e42596120f0e1a%3A2%3A%7Bi%3A0%3Bs%3A17%3A%22_csrf-adminKlinik%22%3Bi%3A1%3Bs%3A32%3A%22TEiJcQ4oXc1f4FIVWnENuPsVBrIQj3fj%22%3B%7D; advanced-backend=6hga1dbe88kc1m1kteiedbe4es; _csrf-backend=86e032cbb60c488dbcbb7828eef33d8f90240586ccb30b6ef10d563f9c3bafc5a%3A2%3A%7Bi%3A0%3Bs%3A13%3A%22_csrf-backend%22%3Bi%3A1%3Bs%3A32%3A%22I8E_J9qkaeNU6Y0XChvT6Xf5LVAa29eY%22%3B%7D; _csrf-pasien=89b7fea70e9775b3b3c965fcdcfd7941b9b030941640c7b5e28f2f731fc1e228a%3A2%3A%7Bi%3A0%3Bs%3A12%3A%22_csrf-pasien%22%3Bi%3A1%3Bs%3A32%3A%22uFlMmLnmxwpHJou3ky0JOtlvisCLsZ34%22%3B%7D; yai-klinik-pasien=p67b1tof07s3vfuq3rlqvkaat6; _csrf-PasienBackend=0484f1d26d0f5ef07a73eaeb13ed09dd33ea6ae58a70fc5599a141f4cbcce995a%3A2%3A%7Bi%3A0%3Bs%3A19%3A%22_csrf-PasienBackend%22%3Bi%3A1%3Bs%3A32%3A%22AolgAidtkODYtz_laBZnl1hO_fDKUsOv%22%3B%7D; _csrf-pasienBackend=a825fea6afefe81c8dd38db60cdb7e71d3c1900fb480dc7d33b4426c12a0fcb6a%3A2%3A%7Bi%3A0%3Bs%3A19%3A%22_csrf-pasienBackend%22%3Bi%3A1%3Bs%3A32%3A%221KWan491K7xv43yJf31F5c6DdA6Nx3LZ%22%3B%7D'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_PRIORITY' => 'u=0, i'
+    'PATH' => 'C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Windows\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files\\nodejs\\;C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn\\;C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\;C:\\Program Files\\dotnet\\;C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\;C:\\Program Files\\WSL\\;C:\\Program Files\\Git\\cmd;C:\\WINDOWS\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'COMSPEC' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'WINDIR' => 'C:\\WINDOWS'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 Server at localhost Port 8082</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '127.0.0.1'
+    'SERVER_PORT' => '8082'
+    'REMOTE_ADDR' => '127.0.0.1'
+    'DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'SERVER_ADMIN' => 'postmaster@localhost'
+    'SCRIPT_FILENAME' => 'C:/xampp/htdocs/Clinic-Y.A.I/pasienBackend/web/index.php'
+    'REMOTE_PORT' => '63916'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => 'r=customer-service%2Findex2'
+    'REQUEST_URI' => '/Clinic-Y.A.I/pasienBackend/web/index.php?r=customer-service%2Findex2'
+    'SCRIPT_NAME' => '/Clinic-Y.A.I/pasienBackend/web/index.php'
+    'PHP_SELF' => '/Clinic-Y.A.I/pasienBackend/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1797273180.3697
+    'REQUEST_TIME' => 1797273180
+]
+2026-12-14 19:33:46 [127.0.0.1][-][host9sbleg2103ju4troj8fqbi][error][Error] Error: Class "pasien\models\PatientLoginForm" not found in C:\xampp\htdocs\Clinic-Y.A.I\pasienBackend\controllers\SiteController.php:139
+Stack trace:
+#0 [internal function]: pasienBackend\controllers\SiteController->actionLogin()
+#1 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#2 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Controller.php(182): yii\base\InlineAction->runWithParams(Array)
+#3 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Module.php(547): yii\base\Controller->runAction('login', Array)
+#4 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\web\Application.php(105): yii\base\Module->runAction('site/login', Array)
+#5 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Application.php(382): yii\web\Application->handleRequest(Object(yii\web\Request))
+#6 C:\xampp\htdocs\Clinic-Y.A.I\pasienBackend\web\index.php(17): yii\base\Application->run()
+#7 {main}
+2026-12-14 19:33:46 [127.0.0.1][-][host9sbleg2103ju4troj8fqbi][info][application] $_GET = [
+    'r' => 'site/login'
+]
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_identity-backend' => 'ee533487f3babfd9d751b5460865c1cee34b5dca7bdad1674241b9f478348ee0a:2:{i:0;s:17:\"_identity-backend\";i:1;s:46:\"[1,\"pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy\",2592000]\";}'
+    '_identity-adminKlinik' => 'a46383121edcfd74faef80c56c794cf5e622c15f23705ceed2b1eb0563047ab3a:2:{i:0;s:21:\"_identity-adminKlinik\";i:1;s:46:\"[1,\"pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy\",2592000]\";}'
+    '_identity-petugasBackend' => 'fbbebf2de737281f6679bb9e9556d354c76dc0d9744b5b2a47ae42899f1ac780a:2:{i:0;s:24:\"_identity-petugasBackend\";i:1;s:47:\"[10,\"-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G\",2592000]\";}'
+    '_identity-dokterBackend' => 'b7f72d0a13bc991427b198a693763a9bd2645f59244baba9fbb6094f9901f902a:2:{i:0;s:23:\"_identity-dokterBackend\";i:1;s:46:\"[2,\"Vxe-vtRF-1N2p7Ik3Go7-6UgVlOdLmVi\",2592000]\";}'
+    'yai-klinik-dokter' => 'r01da28bsguvqgvb1f1vciesln'
+    '_csrf-dokterBackend' => 'd63da6e82271493fcb284cfe81bcbac0616a45cbdb7b4bfac29b1be39f891d78a:2:{i:0;s:19:\"_csrf-dokterBackend\";i:1;s:32:\"eQaEUWQeWNKn7IiRhuaXa2QOxA4sVcVg\";}'
+    'yai-petugas-pendaftaran' => 'v7vhotlskihq9o6ortrkk1u0ut'
+    'yai-klinik-admin' => '9otgr0osif824ut1vuvh4p0r2j'
+    '_csrf-adminKlinik' => '3e6f4e5be6b73a40b17ad97bdb115b9d76975b7647453281101e42596120f0e1a:2:{i:0;s:17:\"_csrf-adminKlinik\";i:1;s:32:\"TEiJcQ4oXc1f4FIVWnENuPsVBrIQj3fj\";}'
+    'advanced-backend' => '6hga1dbe88kc1m1kteiedbe4es'
+    '_csrf-backend' => '86e032cbb60c488dbcbb7828eef33d8f90240586ccb30b6ef10d563f9c3bafc5a:2:{i:0;s:13:\"_csrf-backend\";i:1;s:32:\"I8E_J9qkaeNU6Y0XChvT6Xf5LVAa29eY\";}'
+    '_csrf-pasien' => '89b7fea70e9775b3b3c965fcdcfd7941b9b030941640c7b5e28f2f731fc1e228a:2:{i:0;s:12:\"_csrf-pasien\";i:1;s:32:\"uFlMmLnmxwpHJou3ky0JOtlvisCLsZ34\";}'
+    'yai-klinik-pasien' => 'p67b1tof07s3vfuq3rlqvkaat6'
+    '_csrf-PasienBackend' => '0484f1d26d0f5ef07a73eaeb13ed09dd33ea6ae58a70fc5599a141f4cbcce995a:2:{i:0;s:19:\"_csrf-PasienBackend\";i:1;s:32:\"AolgAidtkODYtz_laBZnl1hO_fDKUsOv\";}'
+    '_csrf-pasienBackend' => 'a825fea6afefe81c8dd38db60cdb7e71d3c1900fb480dc7d33b4426c12a0fcb6a:2:{i:0;s:19:\"_csrf-pasienBackend\";i:1;s:32:\"1KWan491K7xv43yJf31F5c6DdA6Nx3LZ\";}'
+    'yai-klinik-pasienBackend' => 'host9sbleg2103ju4troj8fqbi'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__returnUrl' => 'http://localhost:8082/Clinic-Y.A.I/pasienBackend/web/index.php?r=portal%2Fantrean'
+]
+
+$_SERVER = [
+    'MIBDIRS' => 'C:/xampp/php/extras/mibs'
+    'MYSQL_HOME' => '\\xampp\\mysql\\bin'
+    'OPENSSL_CONF' => 'C:/xampp/apache/bin/openssl.cnf'
+    'PHP_PEAR_SYSCONF_DIR' => '\\xampp\\php'
+    'PHPRC' => '\\xampp\\php'
+    'TMP' => '\\xampp\\tmp'
+    'HTTP_HOST' => 'localhost:8082'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_REFERER' => 'http://localhost:8082/Clinic-Y.A.I/pasienBackend/web/index.php?r=customer-service%2Findex2'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_COOKIE' => '_identity-backend=ee533487f3babfd9d751b5460865c1cee34b5dca7bdad1674241b9f478348ee0a%3A2%3A%7Bi%3A0%3Bs%3A17%3A%22_identity-backend%22%3Bi%3A1%3Bs%3A46%3A%22%5B1%2C%22pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy%22%2C2592000%5D%22%3B%7D; _identity-adminKlinik=a46383121edcfd74faef80c56c794cf5e622c15f23705ceed2b1eb0563047ab3a%3A2%3A%7Bi%3A0%3Bs%3A21%3A%22_identity-adminKlinik%22%3Bi%3A1%3Bs%3A46%3A%22%5B1%2C%22pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy%22%2C2592000%5D%22%3B%7D; _identity-petugasBackend=fbbebf2de737281f6679bb9e9556d354c76dc0d9744b5b2a47ae42899f1ac780a%3A2%3A%7Bi%3A0%3Bs%3A24%3A%22_identity-petugasBackend%22%3Bi%3A1%3Bs%3A47%3A%22%5B10%2C%22-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G%22%2C2592000%5D%22%3B%7D; _identity-dokterBackend=b7f72d0a13bc991427b198a693763a9bd2645f59244baba9fbb6094f9901f902a%3A2%3A%7Bi%3A0%3Bs%3A23%3A%22_identity-dokterBackend%22%3Bi%3A1%3Bs%3A46%3A%22%5B2%2C%22Vxe-vtRF-1N2p7Ik3Go7-6UgVlOdLmVi%22%2C2592000%5D%22%3B%7D; yai-klinik-dokter=r01da28bsguvqgvb1f1vciesln; _csrf-dokterBackend=d63da6e82271493fcb284cfe81bcbac0616a45cbdb7b4bfac29b1be39f891d78a%3A2%3A%7Bi%3A0%3Bs%3A19%3A%22_csrf-dokterBackend%22%3Bi%3A1%3Bs%3A32%3A%22eQaEUWQeWNKn7IiRhuaXa2QOxA4sVcVg%22%3B%7D; yai-petugas-pendaftaran=v7vhotlskihq9o6ortrkk1u0ut; yai-klinik-admin=9otgr0osif824ut1vuvh4p0r2j; _csrf-adminKlinik=3e6f4e5be6b73a40b17ad97bdb115b9d76975b7647453281101e42596120f0e1a%3A2%3A%7Bi%3A0%3Bs%3A17%3A%22_csrf-adminKlinik%22%3Bi%3A1%3Bs%3A32%3A%22TEiJcQ4oXc1f4FIVWnENuPsVBrIQj3fj%22%3B%7D; advanced-backend=6hga1dbe88kc1m1kteiedbe4es; _csrf-backend=86e032cbb60c488dbcbb7828eef33d8f90240586ccb30b6ef10d563f9c3bafc5a%3A2%3A%7Bi%3A0%3Bs%3A13%3A%22_csrf-backend%22%3Bi%3A1%3Bs%3A32%3A%22I8E_J9qkaeNU6Y0XChvT6Xf5LVAa29eY%22%3B%7D; _csrf-pasien=89b7fea70e9775b3b3c965fcdcfd7941b9b030941640c7b5e28f2f731fc1e228a%3A2%3A%7Bi%3A0%3Bs%3A12%3A%22_csrf-pasien%22%3Bi%3A1%3Bs%3A32%3A%22uFlMmLnmxwpHJou3ky0JOtlvisCLsZ34%22%3B%7D; yai-klinik-pasien=p67b1tof07s3vfuq3rlqvkaat6; _csrf-PasienBackend=0484f1d26d0f5ef07a73eaeb13ed09dd33ea6ae58a70fc5599a141f4cbcce995a%3A2%3A%7Bi%3A0%3Bs%3A19%3A%22_csrf-PasienBackend%22%3Bi%3A1%3Bs%3A32%3A%22AolgAidtkODYtz_laBZnl1hO_fDKUsOv%22%3B%7D; _csrf-pasienBackend=a825fea6afefe81c8dd38db60cdb7e71d3c1900fb480dc7d33b4426c12a0fcb6a%3A2%3A%7Bi%3A0%3Bs%3A19%3A%22_csrf-pasienBackend%22%3Bi%3A1%3Bs%3A32%3A%221KWan491K7xv43yJf31F5c6DdA6Nx3LZ%22%3B%7D; yai-klinik-pasienBackend=host9sbleg2103ju4troj8fqbi'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_PRIORITY' => 'u=0, i'
+    'PATH' => 'C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Windows\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files\\nodejs\\;C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn\\;C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\;C:\\Program Files\\dotnet\\;C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\;C:\\Program Files\\WSL\\;C:\\Program Files\\Git\\cmd;C:\\WINDOWS\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'COMSPEC' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'WINDIR' => 'C:\\WINDOWS'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 Server at localhost Port 8082</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '127.0.0.1'
+    'SERVER_PORT' => '8082'
+    'REMOTE_ADDR' => '127.0.0.1'
+    'DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'SERVER_ADMIN' => 'postmaster@localhost'
+    'SCRIPT_FILENAME' => 'C:/xampp/htdocs/Clinic-Y.A.I/pasienBackend/web/index.php'
+    'REMOTE_PORT' => '59974'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => 'r=site%2Flogin'
+    'REQUEST_URI' => '/Clinic-Y.A.I/pasienBackend/web/index.php?r=site%2Flogin'
+    'SCRIPT_NAME' => '/Clinic-Y.A.I/pasienBackend/web/index.php'
+    'PHP_SELF' => '/Clinic-Y.A.I/pasienBackend/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1797273226.1199
+    'REQUEST_TIME' => 1797273226
+]
+2026-12-14 19:35:11 [127.0.0.1][-][host9sbleg2103ju4troj8fqbi][error][yii\base\UnknownClassException] yii\base\UnknownClassException: Unable to find 'common\models\PatientLoginForm' in file: C:\xampp\htdocs\Clinic-Y.A.I\common/models/PatientLoginForm.php. Namespace missing? in C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\BaseYii.php:299
+Stack trace:
+#0 C:\xampp\htdocs\Clinic-Y.A.I\pasienBackend\controllers\SiteController.php(139): yii\BaseYii::autoload('common\\models\\P...')
+#1 [internal function]: pasienBackend\controllers\SiteController->actionLogin()
+#2 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#3 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Controller.php(182): yii\base\InlineAction->runWithParams(Array)
+#4 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Module.php(547): yii\base\Controller->runAction('login', Array)
+#5 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\web\Application.php(105): yii\base\Module->runAction('site/login', Array)
+#6 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Application.php(382): yii\web\Application->handleRequest(Object(yii\web\Request))
+#7 C:\xampp\htdocs\Clinic-Y.A.I\pasienBackend\web\index.php(17): yii\base\Application->run()
+#8 {main}
+2026-12-14 19:35:11 [127.0.0.1][-][host9sbleg2103ju4troj8fqbi][info][application] $_GET = [
+    'r' => 'site/login'
+]
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_identity-backend' => 'ee533487f3babfd9d751b5460865c1cee34b5dca7bdad1674241b9f478348ee0a:2:{i:0;s:17:\"_identity-backend\";i:1;s:46:\"[1,\"pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy\",2592000]\";}'
+    '_identity-adminKlinik' => 'a46383121edcfd74faef80c56c794cf5e622c15f23705ceed2b1eb0563047ab3a:2:{i:0;s:21:\"_identity-adminKlinik\";i:1;s:46:\"[1,\"pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy\",2592000]\";}'
+    '_identity-petugasBackend' => 'fbbebf2de737281f6679bb9e9556d354c76dc0d9744b5b2a47ae42899f1ac780a:2:{i:0;s:24:\"_identity-petugasBackend\";i:1;s:47:\"[10,\"-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G\",2592000]\";}'
+    '_identity-dokterBackend' => 'b7f72d0a13bc991427b198a693763a9bd2645f59244baba9fbb6094f9901f902a:2:{i:0;s:23:\"_identity-dokterBackend\";i:1;s:46:\"[2,\"Vxe-vtRF-1N2p7Ik3Go7-6UgVlOdLmVi\",2592000]\";}'
+    'yai-klinik-dokter' => 'r01da28bsguvqgvb1f1vciesln'
+    '_csrf-dokterBackend' => 'd63da6e82271493fcb284cfe81bcbac0616a45cbdb7b4bfac29b1be39f891d78a:2:{i:0;s:19:\"_csrf-dokterBackend\";i:1;s:32:\"eQaEUWQeWNKn7IiRhuaXa2QOxA4sVcVg\";}'
+    'yai-petugas-pendaftaran' => 'v7vhotlskihq9o6ortrkk1u0ut'
+    'yai-klinik-admin' => '9otgr0osif824ut1vuvh4p0r2j'
+    '_csrf-adminKlinik' => '3e6f4e5be6b73a40b17ad97bdb115b9d76975b7647453281101e42596120f0e1a:2:{i:0;s:17:\"_csrf-adminKlinik\";i:1;s:32:\"TEiJcQ4oXc1f4FIVWnENuPsVBrIQj3fj\";}'
+    'advanced-backend' => '6hga1dbe88kc1m1kteiedbe4es'
+    '_csrf-backend' => '86e032cbb60c488dbcbb7828eef33d8f90240586ccb30b6ef10d563f9c3bafc5a:2:{i:0;s:13:\"_csrf-backend\";i:1;s:32:\"I8E_J9qkaeNU6Y0XChvT6Xf5LVAa29eY\";}'
+    '_csrf-pasien' => '89b7fea70e9775b3b3c965fcdcfd7941b9b030941640c7b5e28f2f731fc1e228a:2:{i:0;s:12:\"_csrf-pasien\";i:1;s:32:\"uFlMmLnmxwpHJou3ky0JOtlvisCLsZ34\";}'
+    'yai-klinik-pasien' => 'p67b1tof07s3vfuq3rlqvkaat6'
+    '_csrf-PasienBackend' => '0484f1d26d0f5ef07a73eaeb13ed09dd33ea6ae58a70fc5599a141f4cbcce995a:2:{i:0;s:19:\"_csrf-PasienBackend\";i:1;s:32:\"AolgAidtkODYtz_laBZnl1hO_fDKUsOv\";}'
+    '_csrf-pasienBackend' => 'a825fea6afefe81c8dd38db60cdb7e71d3c1900fb480dc7d33b4426c12a0fcb6a:2:{i:0;s:19:\"_csrf-pasienBackend\";i:1;s:32:\"1KWan491K7xv43yJf31F5c6DdA6Nx3LZ\";}'
+    'yai-klinik-pasienBackend' => 'host9sbleg2103ju4troj8fqbi'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__returnUrl' => 'http://localhost:8082/Clinic-Y.A.I/pasienBackend/web/index.php?r=portal%2Fantrean'
+]
+
+$_SERVER = [
+    'MIBDIRS' => 'C:/xampp/php/extras/mibs'
+    'MYSQL_HOME' => '\\xampp\\mysql\\bin'
+    'OPENSSL_CONF' => 'C:/xampp/apache/bin/openssl.cnf'
+    'PHP_PEAR_SYSCONF_DIR' => '\\xampp\\php'
+    'PHPRC' => '\\xampp\\php'
+    'TMP' => '\\xampp\\tmp'
+    'HTTP_HOST' => 'localhost:8082'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_REFERER' => 'http://localhost:8082/Clinic-Y.A.I/pasienBackend/web/index.php?r=customer-service%2Findex2'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_COOKIE' => '_identity-backend=ee533487f3babfd9d751b5460865c1cee34b5dca7bdad1674241b9f478348ee0a%3A2%3A%7Bi%3A0%3Bs%3A17%3A%22_identity-backend%22%3Bi%3A1%3Bs%3A46%3A%22%5B1%2C%22pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy%22%2C2592000%5D%22%3B%7D; _identity-adminKlinik=a46383121edcfd74faef80c56c794cf5e622c15f23705ceed2b1eb0563047ab3a%3A2%3A%7Bi%3A0%3Bs%3A21%3A%22_identity-adminKlinik%22%3Bi%3A1%3Bs%3A46%3A%22%5B1%2C%22pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy%22%2C2592000%5D%22%3B%7D; _identity-petugasBackend=fbbebf2de737281f6679bb9e9556d354c76dc0d9744b5b2a47ae42899f1ac780a%3A2%3A%7Bi%3A0%3Bs%3A24%3A%22_identity-petugasBackend%22%3Bi%3A1%3Bs%3A47%3A%22%5B10%2C%22-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G%22%2C2592000%5D%22%3B%7D; _identity-dokterBackend=b7f72d0a13bc991427b198a693763a9bd2645f59244baba9fbb6094f9901f902a%3A2%3A%7Bi%3A0%3Bs%3A23%3A%22_identity-dokterBackend%22%3Bi%3A1%3Bs%3A46%3A%22%5B2%2C%22Vxe-vtRF-1N2p7Ik3Go7-6UgVlOdLmVi%22%2C2592000%5D%22%3B%7D; yai-klinik-dokter=r01da28bsguvqgvb1f1vciesln; _csrf-dokterBackend=d63da6e82271493fcb284cfe81bcbac0616a45cbdb7b4bfac29b1be39f891d78a%3A2%3A%7Bi%3A0%3Bs%3A19%3A%22_csrf-dokterBackend%22%3Bi%3A1%3Bs%3A32%3A%22eQaEUWQeWNKn7IiRhuaXa2QOxA4sVcVg%22%3B%7D; yai-petugas-pendaftaran=v7vhotlskihq9o6ortrkk1u0ut; yai-klinik-admin=9otgr0osif824ut1vuvh4p0r2j; _csrf-adminKlinik=3e6f4e5be6b73a40b17ad97bdb115b9d76975b7647453281101e42596120f0e1a%3A2%3A%7Bi%3A0%3Bs%3A17%3A%22_csrf-adminKlinik%22%3Bi%3A1%3Bs%3A32%3A%22TEiJcQ4oXc1f4FIVWnENuPsVBrIQj3fj%22%3B%7D; advanced-backend=6hga1dbe88kc1m1kteiedbe4es; _csrf-backend=86e032cbb60c488dbcbb7828eef33d8f90240586ccb30b6ef10d563f9c3bafc5a%3A2%3A%7Bi%3A0%3Bs%3A13%3A%22_csrf-backend%22%3Bi%3A1%3Bs%3A32%3A%22I8E_J9qkaeNU6Y0XChvT6Xf5LVAa29eY%22%3B%7D; _csrf-pasien=89b7fea70e9775b3b3c965fcdcfd7941b9b030941640c7b5e28f2f731fc1e228a%3A2%3A%7Bi%3A0%3Bs%3A12%3A%22_csrf-pasien%22%3Bi%3A1%3Bs%3A32%3A%22uFlMmLnmxwpHJou3ky0JOtlvisCLsZ34%22%3B%7D; yai-klinik-pasien=p67b1tof07s3vfuq3rlqvkaat6; _csrf-PasienBackend=0484f1d26d0f5ef07a73eaeb13ed09dd33ea6ae58a70fc5599a141f4cbcce995a%3A2%3A%7Bi%3A0%3Bs%3A19%3A%22_csrf-PasienBackend%22%3Bi%3A1%3Bs%3A32%3A%22AolgAidtkODYtz_laBZnl1hO_fDKUsOv%22%3B%7D; _csrf-pasienBackend=a825fea6afefe81c8dd38db60cdb7e71d3c1900fb480dc7d33b4426c12a0fcb6a%3A2%3A%7Bi%3A0%3Bs%3A19%3A%22_csrf-pasienBackend%22%3Bi%3A1%3Bs%3A32%3A%221KWan491K7xv43yJf31F5c6DdA6Nx3LZ%22%3B%7D; yai-klinik-pasienBackend=host9sbleg2103ju4troj8fqbi'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_PRIORITY' => 'u=0, i'
+    'PATH' => 'C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Windows\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files\\nodejs\\;C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn\\;C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\;C:\\Program Files\\dotnet\\;C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\;C:\\Program Files\\WSL\\;C:\\Program Files\\Git\\cmd;C:\\WINDOWS\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'COMSPEC' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'WINDIR' => 'C:\\WINDOWS'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 Server at localhost Port 8082</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '127.0.0.1'
+    'SERVER_PORT' => '8082'
+    'REMOTE_ADDR' => '127.0.0.1'
+    'DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'SERVER_ADMIN' => 'postmaster@localhost'
+    'SCRIPT_FILENAME' => 'C:/xampp/htdocs/Clinic-Y.A.I/pasienBackend/web/index.php'
+    'REMOTE_PORT' => '54777'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => 'r=site%2Flogin'
+    'REQUEST_URI' => '/Clinic-Y.A.I/pasienBackend/web/index.php?r=site%2Flogin'
+    'SCRIPT_NAME' => '/Clinic-Y.A.I/pasienBackend/web/index.php'
+    'PHP_SELF' => '/Clinic-Y.A.I/pasienBackend/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1797273311.4525
+    'REQUEST_TIME' => 1797273311
+]
+2026-12-14 19:35:53 [127.0.0.1][-][host9sbleg2103ju4troj8fqbi][error][Error] Error: Class "pasien\assets\AppAsset" not found in C:\xampp\htdocs\Clinic-Y.A.I\pasienBackend\views\layouts\blank.php:11
+Stack trace:
+#0 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\View.php(345): require()
+#1 [internal function]: yii\base\View->yii\base\{closure}('C:\\xampp\\htdocs...', Array)
+#2 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\View.php(350): call_user_func_array(Object(Closure), Array)
+#3 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\View.php(257): yii\base\View->renderPhpFile('C:\\xampp\\htdocs...', Array)
+#4 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Controller.php(438): yii\base\View->renderFile('C:\\xampp\\htdocs...', Array, Object(pasienBackend\controllers\SiteController))
+#5 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Controller.php(424): yii\base\Controller->renderContent('<div class="car...')
+#6 C:\xampp\htdocs\Clinic-Y.A.I\pasienBackend\controllers\SiteController.php(146): yii\base\Controller->render('login', Array)
+#7 [internal function]: pasienBackend\controllers\SiteController->actionLogin()
+#8 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#9 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Controller.php(182): yii\base\InlineAction->runWithParams(Array)
+#10 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Module.php(547): yii\base\Controller->runAction('login', Array)
+#11 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\web\Application.php(105): yii\base\Module->runAction('site/login', Array)
+#12 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Application.php(382): yii\web\Application->handleRequest(Object(yii\web\Request))
+#13 C:\xampp\htdocs\Clinic-Y.A.I\pasienBackend\web\index.php(17): yii\base\Application->run()
+#14 {main}
+2026-12-14 19:35:53 [127.0.0.1][-][host9sbleg2103ju4troj8fqbi][info][application] $_GET = [
+    'r' => 'site/login'
+]
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_identity-backend' => 'ee533487f3babfd9d751b5460865c1cee34b5dca7bdad1674241b9f478348ee0a:2:{i:0;s:17:\"_identity-backend\";i:1;s:46:\"[1,\"pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy\",2592000]\";}'
+    '_identity-adminKlinik' => 'a46383121edcfd74faef80c56c794cf5e622c15f23705ceed2b1eb0563047ab3a:2:{i:0;s:21:\"_identity-adminKlinik\";i:1;s:46:\"[1,\"pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy\",2592000]\";}'
+    '_identity-petugasBackend' => 'fbbebf2de737281f6679bb9e9556d354c76dc0d9744b5b2a47ae42899f1ac780a:2:{i:0;s:24:\"_identity-petugasBackend\";i:1;s:47:\"[10,\"-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G\",2592000]\";}'
+    '_identity-dokterBackend' => 'b7f72d0a13bc991427b198a693763a9bd2645f59244baba9fbb6094f9901f902a:2:{i:0;s:23:\"_identity-dokterBackend\";i:1;s:46:\"[2,\"Vxe-vtRF-1N2p7Ik3Go7-6UgVlOdLmVi\",2592000]\";}'
+    'yai-klinik-dokter' => 'r01da28bsguvqgvb1f1vciesln'
+    '_csrf-dokterBackend' => 'd63da6e82271493fcb284cfe81bcbac0616a45cbdb7b4bfac29b1be39f891d78a:2:{i:0;s:19:\"_csrf-dokterBackend\";i:1;s:32:\"eQaEUWQeWNKn7IiRhuaXa2QOxA4sVcVg\";}'
+    'yai-petugas-pendaftaran' => 'v7vhotlskihq9o6ortrkk1u0ut'
+    'yai-klinik-admin' => '9otgr0osif824ut1vuvh4p0r2j'
+    '_csrf-adminKlinik' => '3e6f4e5be6b73a40b17ad97bdb115b9d76975b7647453281101e42596120f0e1a:2:{i:0;s:17:\"_csrf-adminKlinik\";i:1;s:32:\"TEiJcQ4oXc1f4FIVWnENuPsVBrIQj3fj\";}'
+    'advanced-backend' => '6hga1dbe88kc1m1kteiedbe4es'
+    '_csrf-backend' => '86e032cbb60c488dbcbb7828eef33d8f90240586ccb30b6ef10d563f9c3bafc5a:2:{i:0;s:13:\"_csrf-backend\";i:1;s:32:\"I8E_J9qkaeNU6Y0XChvT6Xf5LVAa29eY\";}'
+    '_csrf-pasien' => '89b7fea70e9775b3b3c965fcdcfd7941b9b030941640c7b5e28f2f731fc1e228a:2:{i:0;s:12:\"_csrf-pasien\";i:1;s:32:\"uFlMmLnmxwpHJou3ky0JOtlvisCLsZ34\";}'
+    'yai-klinik-pasien' => 'p67b1tof07s3vfuq3rlqvkaat6'
+    '_csrf-PasienBackend' => '0484f1d26d0f5ef07a73eaeb13ed09dd33ea6ae58a70fc5599a141f4cbcce995a:2:{i:0;s:19:\"_csrf-PasienBackend\";i:1;s:32:\"AolgAidtkODYtz_laBZnl1hO_fDKUsOv\";}'
+    '_csrf-pasienBackend' => 'a825fea6afefe81c8dd38db60cdb7e71d3c1900fb480dc7d33b4426c12a0fcb6a:2:{i:0;s:19:\"_csrf-pasienBackend\";i:1;s:32:\"1KWan491K7xv43yJf31F5c6DdA6Nx3LZ\";}'
+    'yai-klinik-pasienBackend' => 'host9sbleg2103ju4troj8fqbi'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__returnUrl' => 'http://localhost:8082/Clinic-Y.A.I/pasienBackend/web/index.php?r=portal%2Fantrean'
+]
+
+$_SERVER = [
+    'MIBDIRS' => 'C:/xampp/php/extras/mibs'
+    'MYSQL_HOME' => '\\xampp\\mysql\\bin'
+    'OPENSSL_CONF' => 'C:/xampp/apache/bin/openssl.cnf'
+    'PHP_PEAR_SYSCONF_DIR' => '\\xampp\\php'
+    'PHPRC' => '\\xampp\\php'
+    'TMP' => '\\xampp\\tmp'
+    'HTTP_HOST' => 'localhost:8082'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_REFERER' => 'http://localhost:8082/Clinic-Y.A.I/pasienBackend/web/index.php?r=customer-service%2Findex2'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_COOKIE' => '_identity-backend=ee533487f3babfd9d751b5460865c1cee34b5dca7bdad1674241b9f478348ee0a%3A2%3A%7Bi%3A0%3Bs%3A17%3A%22_identity-backend%22%3Bi%3A1%3Bs%3A46%3A%22%5B1%2C%22pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy%22%2C2592000%5D%22%3B%7D; _identity-adminKlinik=a46383121edcfd74faef80c56c794cf5e622c15f23705ceed2b1eb0563047ab3a%3A2%3A%7Bi%3A0%3Bs%3A21%3A%22_identity-adminKlinik%22%3Bi%3A1%3Bs%3A46%3A%22%5B1%2C%22pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy%22%2C2592000%5D%22%3B%7D; _identity-petugasBackend=fbbebf2de737281f6679bb9e9556d354c76dc0d9744b5b2a47ae42899f1ac780a%3A2%3A%7Bi%3A0%3Bs%3A24%3A%22_identity-petugasBackend%22%3Bi%3A1%3Bs%3A47%3A%22%5B10%2C%22-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G%22%2C2592000%5D%22%3B%7D; _identity-dokterBackend=b7f72d0a13bc991427b198a693763a9bd2645f59244baba9fbb6094f9901f902a%3A2%3A%7Bi%3A0%3Bs%3A23%3A%22_identity-dokterBackend%22%3Bi%3A1%3Bs%3A46%3A%22%5B2%2C%22Vxe-vtRF-1N2p7Ik3Go7-6UgVlOdLmVi%22%2C2592000%5D%22%3B%7D; yai-klinik-dokter=r01da28bsguvqgvb1f1vciesln; _csrf-dokterBackend=d63da6e82271493fcb284cfe81bcbac0616a45cbdb7b4bfac29b1be39f891d78a%3A2%3A%7Bi%3A0%3Bs%3A19%3A%22_csrf-dokterBackend%22%3Bi%3A1%3Bs%3A32%3A%22eQaEUWQeWNKn7IiRhuaXa2QOxA4sVcVg%22%3B%7D; yai-petugas-pendaftaran=v7vhotlskihq9o6ortrkk1u0ut; yai-klinik-admin=9otgr0osif824ut1vuvh4p0r2j; _csrf-adminKlinik=3e6f4e5be6b73a40b17ad97bdb115b9d76975b7647453281101e42596120f0e1a%3A2%3A%7Bi%3A0%3Bs%3A17%3A%22_csrf-adminKlinik%22%3Bi%3A1%3Bs%3A32%3A%22TEiJcQ4oXc1f4FIVWnENuPsVBrIQj3fj%22%3B%7D; advanced-backend=6hga1dbe88kc1m1kteiedbe4es; _csrf-backend=86e032cbb60c488dbcbb7828eef33d8f90240586ccb30b6ef10d563f9c3bafc5a%3A2%3A%7Bi%3A0%3Bs%3A13%3A%22_csrf-backend%22%3Bi%3A1%3Bs%3A32%3A%22I8E_J9qkaeNU6Y0XChvT6Xf5LVAa29eY%22%3B%7D; _csrf-pasien=89b7fea70e9775b3b3c965fcdcfd7941b9b030941640c7b5e28f2f731fc1e228a%3A2%3A%7Bi%3A0%3Bs%3A12%3A%22_csrf-pasien%22%3Bi%3A1%3Bs%3A32%3A%22uFlMmLnmxwpHJou3ky0JOtlvisCLsZ34%22%3B%7D; yai-klinik-pasien=p67b1tof07s3vfuq3rlqvkaat6; _csrf-PasienBackend=0484f1d26d0f5ef07a73eaeb13ed09dd33ea6ae58a70fc5599a141f4cbcce995a%3A2%3A%7Bi%3A0%3Bs%3A19%3A%22_csrf-PasienBackend%22%3Bi%3A1%3Bs%3A32%3A%22AolgAidtkODYtz_laBZnl1hO_fDKUsOv%22%3B%7D; _csrf-pasienBackend=a825fea6afefe81c8dd38db60cdb7e71d3c1900fb480dc7d33b4426c12a0fcb6a%3A2%3A%7Bi%3A0%3Bs%3A19%3A%22_csrf-pasienBackend%22%3Bi%3A1%3Bs%3A32%3A%221KWan491K7xv43yJf31F5c6DdA6Nx3LZ%22%3B%7D; yai-klinik-pasienBackend=host9sbleg2103ju4troj8fqbi'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_PRIORITY' => 'u=0, i'
+    'PATH' => 'C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Windows\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files\\nodejs\\;C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn\\;C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\;C:\\Program Files\\dotnet\\;C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\;C:\\Program Files\\WSL\\;C:\\Program Files\\Git\\cmd;C:\\WINDOWS\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'COMSPEC' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'WINDIR' => 'C:\\WINDOWS'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 Server at localhost Port 8082</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '127.0.0.1'
+    'SERVER_PORT' => '8082'
+    'REMOTE_ADDR' => '127.0.0.1'
+    'DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'SERVER_ADMIN' => 'postmaster@localhost'
+    'SCRIPT_FILENAME' => 'C:/xampp/htdocs/Clinic-Y.A.I/pasienBackend/web/index.php'
+    'REMOTE_PORT' => '54784'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => 'r=site%2Flogin'
+    'REQUEST_URI' => '/Clinic-Y.A.I/pasienBackend/web/index.php?r=site%2Flogin'
+    'SCRIPT_NAME' => '/Clinic-Y.A.I/pasienBackend/web/index.php'
+    'PHP_SELF' => '/Clinic-Y.A.I/pasienBackend/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1797273353.2195
+    'REQUEST_TIME' => 1797273353
+]
+2026-12-14 19:36:17 [127.0.0.1][-][host9sbleg2103ju4troj8fqbi][error][Error] Error: Class "pasien\assets\AppAsset" not found in C:\xampp\htdocs\Clinic-Y.A.I\pasienBackend\views\layouts\blank.php:11
+Stack trace:
+#0 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\View.php(345): require()
+#1 [internal function]: yii\base\View->yii\base\{closure}('C:\\xampp\\htdocs...', Array)
+#2 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\View.php(350): call_user_func_array(Object(Closure), Array)
+#3 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\View.php(257): yii\base\View->renderPhpFile('C:\\xampp\\htdocs...', Array)
+#4 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Controller.php(438): yii\base\View->renderFile('C:\\xampp\\htdocs...', Array, Object(pasienBackend\controllers\SiteController))
+#5 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Controller.php(424): yii\base\Controller->renderContent('<div class="car...')
+#6 C:\xampp\htdocs\Clinic-Y.A.I\pasienBackend\controllers\SiteController.php(146): yii\base\Controller->render('login', Array)
+#7 [internal function]: pasienBackend\controllers\SiteController->actionLogin()
+#8 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#9 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Controller.php(182): yii\base\InlineAction->runWithParams(Array)
+#10 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Module.php(547): yii\base\Controller->runAction('login', Array)
+#11 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\web\Application.php(105): yii\base\Module->runAction('site/login', Array)
+#12 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Application.php(382): yii\web\Application->handleRequest(Object(yii\web\Request))
+#13 C:\xampp\htdocs\Clinic-Y.A.I\pasienBackend\web\index.php(17): yii\base\Application->run()
+#14 {main}
+2026-12-14 19:36:17 [127.0.0.1][-][host9sbleg2103ju4troj8fqbi][info][application] $_GET = [
+    'r' => 'site/login'
+]
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_identity-backend' => 'ee533487f3babfd9d751b5460865c1cee34b5dca7bdad1674241b9f478348ee0a:2:{i:0;s:17:\"_identity-backend\";i:1;s:46:\"[1,\"pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy\",2592000]\";}'
+    '_identity-adminKlinik' => 'a46383121edcfd74faef80c56c794cf5e622c15f23705ceed2b1eb0563047ab3a:2:{i:0;s:21:\"_identity-adminKlinik\";i:1;s:46:\"[1,\"pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy\",2592000]\";}'
+    '_identity-petugasBackend' => 'fbbebf2de737281f6679bb9e9556d354c76dc0d9744b5b2a47ae42899f1ac780a:2:{i:0;s:24:\"_identity-petugasBackend\";i:1;s:47:\"[10,\"-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G\",2592000]\";}'
+    '_identity-dokterBackend' => 'b7f72d0a13bc991427b198a693763a9bd2645f59244baba9fbb6094f9901f902a:2:{i:0;s:23:\"_identity-dokterBackend\";i:1;s:46:\"[2,\"Vxe-vtRF-1N2p7Ik3Go7-6UgVlOdLmVi\",2592000]\";}'
+    'yai-klinik-dokter' => 'r01da28bsguvqgvb1f1vciesln'
+    '_csrf-dokterBackend' => 'd63da6e82271493fcb284cfe81bcbac0616a45cbdb7b4bfac29b1be39f891d78a:2:{i:0;s:19:\"_csrf-dokterBackend\";i:1;s:32:\"eQaEUWQeWNKn7IiRhuaXa2QOxA4sVcVg\";}'
+    'yai-petugas-pendaftaran' => 'v7vhotlskihq9o6ortrkk1u0ut'
+    'yai-klinik-admin' => '9otgr0osif824ut1vuvh4p0r2j'
+    '_csrf-adminKlinik' => '3e6f4e5be6b73a40b17ad97bdb115b9d76975b7647453281101e42596120f0e1a:2:{i:0;s:17:\"_csrf-adminKlinik\";i:1;s:32:\"TEiJcQ4oXc1f4FIVWnENuPsVBrIQj3fj\";}'
+    'advanced-backend' => '6hga1dbe88kc1m1kteiedbe4es'
+    '_csrf-backend' => '86e032cbb60c488dbcbb7828eef33d8f90240586ccb30b6ef10d563f9c3bafc5a:2:{i:0;s:13:\"_csrf-backend\";i:1;s:32:\"I8E_J9qkaeNU6Y0XChvT6Xf5LVAa29eY\";}'
+    '_csrf-pasien' => '89b7fea70e9775b3b3c965fcdcfd7941b9b030941640c7b5e28f2f731fc1e228a:2:{i:0;s:12:\"_csrf-pasien\";i:1;s:32:\"uFlMmLnmxwpHJou3ky0JOtlvisCLsZ34\";}'
+    'yai-klinik-pasien' => 'p67b1tof07s3vfuq3rlqvkaat6'
+    '_csrf-PasienBackend' => '0484f1d26d0f5ef07a73eaeb13ed09dd33ea6ae58a70fc5599a141f4cbcce995a:2:{i:0;s:19:\"_csrf-PasienBackend\";i:1;s:32:\"AolgAidtkODYtz_laBZnl1hO_fDKUsOv\";}'
+    '_csrf-pasienBackend' => 'a825fea6afefe81c8dd38db60cdb7e71d3c1900fb480dc7d33b4426c12a0fcb6a:2:{i:0;s:19:\"_csrf-pasienBackend\";i:1;s:32:\"1KWan491K7xv43yJf31F5c6DdA6Nx3LZ\";}'
+    'yai-klinik-pasienBackend' => 'host9sbleg2103ju4troj8fqbi'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__returnUrl' => 'http://localhost:8082/Clinic-Y.A.I/pasienBackend/web/index.php?r=portal%2Fantrean'
+]
+
+$_SERVER = [
+    'MIBDIRS' => 'C:/xampp/php/extras/mibs'
+    'MYSQL_HOME' => '\\xampp\\mysql\\bin'
+    'OPENSSL_CONF' => 'C:/xampp/apache/bin/openssl.cnf'
+    'PHP_PEAR_SYSCONF_DIR' => '\\xampp\\php'
+    'PHPRC' => '\\xampp\\php'
+    'TMP' => '\\xampp\\tmp'
+    'HTTP_HOST' => 'localhost:8082'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_REFERER' => 'http://localhost:8082/Clinic-Y.A.I/pasienBackend/web/index.php?r=customer-service%2Findex2'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_COOKIE' => '_identity-backend=ee533487f3babfd9d751b5460865c1cee34b5dca7bdad1674241b9f478348ee0a%3A2%3A%7Bi%3A0%3Bs%3A17%3A%22_identity-backend%22%3Bi%3A1%3Bs%3A46%3A%22%5B1%2C%22pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy%22%2C2592000%5D%22%3B%7D; _identity-adminKlinik=a46383121edcfd74faef80c56c794cf5e622c15f23705ceed2b1eb0563047ab3a%3A2%3A%7Bi%3A0%3Bs%3A21%3A%22_identity-adminKlinik%22%3Bi%3A1%3Bs%3A46%3A%22%5B1%2C%22pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy%22%2C2592000%5D%22%3B%7D; _identity-petugasBackend=fbbebf2de737281f6679bb9e9556d354c76dc0d9744b5b2a47ae42899f1ac780a%3A2%3A%7Bi%3A0%3Bs%3A24%3A%22_identity-petugasBackend%22%3Bi%3A1%3Bs%3A47%3A%22%5B10%2C%22-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G%22%2C2592000%5D%22%3B%7D; _identity-dokterBackend=b7f72d0a13bc991427b198a693763a9bd2645f59244baba9fbb6094f9901f902a%3A2%3A%7Bi%3A0%3Bs%3A23%3A%22_identity-dokterBackend%22%3Bi%3A1%3Bs%3A46%3A%22%5B2%2C%22Vxe-vtRF-1N2p7Ik3Go7-6UgVlOdLmVi%22%2C2592000%5D%22%3B%7D; yai-klinik-dokter=r01da28bsguvqgvb1f1vciesln; _csrf-dokterBackend=d63da6e82271493fcb284cfe81bcbac0616a45cbdb7b4bfac29b1be39f891d78a%3A2%3A%7Bi%3A0%3Bs%3A19%3A%22_csrf-dokterBackend%22%3Bi%3A1%3Bs%3A32%3A%22eQaEUWQeWNKn7IiRhuaXa2QOxA4sVcVg%22%3B%7D; yai-petugas-pendaftaran=v7vhotlskihq9o6ortrkk1u0ut; yai-klinik-admin=9otgr0osif824ut1vuvh4p0r2j; _csrf-adminKlinik=3e6f4e5be6b73a40b17ad97bdb115b9d76975b7647453281101e42596120f0e1a%3A2%3A%7Bi%3A0%3Bs%3A17%3A%22_csrf-adminKlinik%22%3Bi%3A1%3Bs%3A32%3A%22TEiJcQ4oXc1f4FIVWnENuPsVBrIQj3fj%22%3B%7D; advanced-backend=6hga1dbe88kc1m1kteiedbe4es; _csrf-backend=86e032cbb60c488dbcbb7828eef33d8f90240586ccb30b6ef10d563f9c3bafc5a%3A2%3A%7Bi%3A0%3Bs%3A13%3A%22_csrf-backend%22%3Bi%3A1%3Bs%3A32%3A%22I8E_J9qkaeNU6Y0XChvT6Xf5LVAa29eY%22%3B%7D; _csrf-pasien=89b7fea70e9775b3b3c965fcdcfd7941b9b030941640c7b5e28f2f731fc1e228a%3A2%3A%7Bi%3A0%3Bs%3A12%3A%22_csrf-pasien%22%3Bi%3A1%3Bs%3A32%3A%22uFlMmLnmxwpHJou3ky0JOtlvisCLsZ34%22%3B%7D; yai-klinik-pasien=p67b1tof07s3vfuq3rlqvkaat6; _csrf-PasienBackend=0484f1d26d0f5ef07a73eaeb13ed09dd33ea6ae58a70fc5599a141f4cbcce995a%3A2%3A%7Bi%3A0%3Bs%3A19%3A%22_csrf-PasienBackend%22%3Bi%3A1%3Bs%3A32%3A%22AolgAidtkODYtz_laBZnl1hO_fDKUsOv%22%3B%7D; _csrf-pasienBackend=a825fea6afefe81c8dd38db60cdb7e71d3c1900fb480dc7d33b4426c12a0fcb6a%3A2%3A%7Bi%3A0%3Bs%3A19%3A%22_csrf-pasienBackend%22%3Bi%3A1%3Bs%3A32%3A%221KWan491K7xv43yJf31F5c6DdA6Nx3LZ%22%3B%7D; yai-klinik-pasienBackend=host9sbleg2103ju4troj8fqbi'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_PRIORITY' => 'u=0, i'
+    'PATH' => 'C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Windows\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files\\nodejs\\;C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn\\;C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\;C:\\Program Files\\dotnet\\;C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\;C:\\Program Files\\WSL\\;C:\\Program Files\\Git\\cmd;C:\\WINDOWS\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'COMSPEC' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'WINDIR' => 'C:\\WINDOWS'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 Server at localhost Port 8082</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '127.0.0.1'
+    'SERVER_PORT' => '8082'
+    'REMOTE_ADDR' => '127.0.0.1'
+    'DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'SERVER_ADMIN' => 'postmaster@localhost'
+    'SCRIPT_FILENAME' => 'C:/xampp/htdocs/Clinic-Y.A.I/pasienBackend/web/index.php'
+    'REMOTE_PORT' => '54788'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => 'r=site%2Flogin'
+    'REQUEST_URI' => '/Clinic-Y.A.I/pasienBackend/web/index.php?r=site%2Flogin'
+    'SCRIPT_NAME' => '/Clinic-Y.A.I/pasienBackend/web/index.php'
+    'PHP_SELF' => '/Clinic-Y.A.I/pasienBackend/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1797273377.2901
+    'REQUEST_TIME' => 1797273377
+]
+2026-12-14 19:37:58 [127.0.0.1][11][h06epmsqk9ggjafvmmn5anokoo][error][Error] Error: Class "pasien\models\TiketCsForm" not found in C:\xampp\htdocs\Clinic-Y.A.I\pasienBackend\views\customer-service\index2.php:110
+Stack trace:
+#0 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\View.php(345): require()
+#1 [internal function]: yii\base\View->yii\base\{closure}('C:\\xampp\\htdocs...', Array)
+#2 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\View.php(350): call_user_func_array(Object(Closure), Array)
+#3 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\View.php(257): yii\base\View->renderPhpFile('C:\\xampp\\htdocs...', Array)
+#4 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\View.php(156): yii\base\View->renderFile('C:\\xampp\\htdocs...', Array, Object(pasienBackend\controllers\CustomerServiceController))
+#5 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Controller.php(423): yii\base\View->render('index2', Array, Object(pasienBackend\controllers\CustomerServiceController))
+#6 C:\xampp\htdocs\Clinic-Y.A.I\pasienBackend\controllers\CustomerServiceController.php(101): yii\base\Controller->render('index2', Array)
+#7 [internal function]: pasienBackend\controllers\CustomerServiceController->actionIndex2()
+#8 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#9 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Controller.php(182): yii\base\InlineAction->runWithParams(Array)
+#10 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Module.php(547): yii\base\Controller->runAction('index2', Array)
+#11 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\web\Application.php(105): yii\base\Module->runAction('customer-servic...', Array)
+#12 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Application.php(382): yii\web\Application->handleRequest(Object(yii\web\Request))
+#13 C:\xampp\htdocs\Clinic-Y.A.I\pasienBackend\web\index.php(17): yii\base\Application->run()
+#14 {main}
+2026-12-14 19:37:58 [127.0.0.1][11][h06epmsqk9ggjafvmmn5anokoo][info][application] $_GET = [
+    'r' => 'customer-service/index2'
+]
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_identity-backend' => 'ee533487f3babfd9d751b5460865c1cee34b5dca7bdad1674241b9f478348ee0a:2:{i:0;s:17:\"_identity-backend\";i:1;s:46:\"[1,\"pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy\",2592000]\";}'
+    '_identity-adminKlinik' => 'a46383121edcfd74faef80c56c794cf5e622c15f23705ceed2b1eb0563047ab3a:2:{i:0;s:21:\"_identity-adminKlinik\";i:1;s:46:\"[1,\"pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy\",2592000]\";}'
+    '_identity-petugasBackend' => 'fbbebf2de737281f6679bb9e9556d354c76dc0d9744b5b2a47ae42899f1ac780a:2:{i:0;s:24:\"_identity-petugasBackend\";i:1;s:47:\"[10,\"-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G\",2592000]\";}'
+    '_identity-dokterBackend' => 'b7f72d0a13bc991427b198a693763a9bd2645f59244baba9fbb6094f9901f902a:2:{i:0;s:23:\"_identity-dokterBackend\";i:1;s:46:\"[2,\"Vxe-vtRF-1N2p7Ik3Go7-6UgVlOdLmVi\",2592000]\";}'
+    'yai-klinik-dokter' => 'r01da28bsguvqgvb1f1vciesln'
+    '_csrf-dokterBackend' => 'd63da6e82271493fcb284cfe81bcbac0616a45cbdb7b4bfac29b1be39f891d78a:2:{i:0;s:19:\"_csrf-dokterBackend\";i:1;s:32:\"eQaEUWQeWNKn7IiRhuaXa2QOxA4sVcVg\";}'
+    'yai-petugas-pendaftaran' => 'v7vhotlskihq9o6ortrkk1u0ut'
+    'yai-klinik-admin' => '9otgr0osif824ut1vuvh4p0r2j'
+    '_csrf-adminKlinik' => '3e6f4e5be6b73a40b17ad97bdb115b9d76975b7647453281101e42596120f0e1a:2:{i:0;s:17:\"_csrf-adminKlinik\";i:1;s:32:\"TEiJcQ4oXc1f4FIVWnENuPsVBrIQj3fj\";}'
+    'advanced-backend' => '6hga1dbe88kc1m1kteiedbe4es'
+    '_csrf-backend' => '86e032cbb60c488dbcbb7828eef33d8f90240586ccb30b6ef10d563f9c3bafc5a:2:{i:0;s:13:\"_csrf-backend\";i:1;s:32:\"I8E_J9qkaeNU6Y0XChvT6Xf5LVAa29eY\";}'
+    '_csrf-pasien' => '89b7fea70e9775b3b3c965fcdcfd7941b9b030941640c7b5e28f2f731fc1e228a:2:{i:0;s:12:\"_csrf-pasien\";i:1;s:32:\"uFlMmLnmxwpHJou3ky0JOtlvisCLsZ34\";}'
+    'yai-klinik-pasien' => 'p67b1tof07s3vfuq3rlqvkaat6'
+    '_csrf-PasienBackend' => '0484f1d26d0f5ef07a73eaeb13ed09dd33ea6ae58a70fc5599a141f4cbcce995a:2:{i:0;s:19:\"_csrf-PasienBackend\";i:1;s:32:\"AolgAidtkODYtz_laBZnl1hO_fDKUsOv\";}'
+    '_csrf-pasienBackend' => '7b058236697dcf5226060e634845a5346639e0d8d24b0dbeed843ba0bcfb00b2a:2:{i:0;s:19:\"_csrf-pasienBackend\";i:1;s:32:\"TxoerwrAMDrjhiFi1Yw2EbZ0Vhp5S2Rn\";}'
+    'yai-klinik-pasienBackend' => 'h06epmsqk9ggjafvmmn5anokoo'
+    '_identity-pasienBackend' => '888f6228989cb5e220ec281fb18d3a8c6478dc9e7f3ca507a3eacceeb3ac023ea:2:{i:0;s:23:\"_identity-pasienBackend\";i:1;s:47:\"[11,\"fZqiYY3mkqrB06U8zlw2lQi6moxbrZSM\",2592000]\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__returnUrl' => 'http://localhost:8082/Clinic-Y.A.I/pasienBackend/web/index.php?r=portal%2Fantrean'
+    '__id' => 11
+    '__authKey' => 'fZqiYY3mkqrB06U8zlw2lQi6moxbrZSM'
+]
+
+$_SERVER = [
+    'MIBDIRS' => 'C:/xampp/php/extras/mibs'
+    'MYSQL_HOME' => '\\xampp\\mysql\\bin'
+    'OPENSSL_CONF' => 'C:/xampp/apache/bin/openssl.cnf'
+    'PHP_PEAR_SYSCONF_DIR' => '\\xampp\\php'
+    'PHPRC' => '\\xampp\\php'
+    'TMP' => '\\xampp\\tmp'
+    'HTTP_HOST' => 'localhost:8082'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_REFERER' => 'http://localhost:8082/Clinic-Y.A.I/pasienBackend/web/index.php?r=jadwal-dokter%2Findex2'
+    'HTTP_COOKIE' => '_identity-backend=ee533487f3babfd9d751b5460865c1cee34b5dca7bdad1674241b9f478348ee0a%3A2%3A%7Bi%3A0%3Bs%3A17%3A%22_identity-backend%22%3Bi%3A1%3Bs%3A46%3A%22%5B1%2C%22pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy%22%2C2592000%5D%22%3B%7D; _identity-adminKlinik=a46383121edcfd74faef80c56c794cf5e622c15f23705ceed2b1eb0563047ab3a%3A2%3A%7Bi%3A0%3Bs%3A21%3A%22_identity-adminKlinik%22%3Bi%3A1%3Bs%3A46%3A%22%5B1%2C%22pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy%22%2C2592000%5D%22%3B%7D; _identity-petugasBackend=fbbebf2de737281f6679bb9e9556d354c76dc0d9744b5b2a47ae42899f1ac780a%3A2%3A%7Bi%3A0%3Bs%3A24%3A%22_identity-petugasBackend%22%3Bi%3A1%3Bs%3A47%3A%22%5B10%2C%22-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G%22%2C2592000%5D%22%3B%7D; _identity-dokterBackend=b7f72d0a13bc991427b198a693763a9bd2645f59244baba9fbb6094f9901f902a%3A2%3A%7Bi%3A0%3Bs%3A23%3A%22_identity-dokterBackend%22%3Bi%3A1%3Bs%3A46%3A%22%5B2%2C%22Vxe-vtRF-1N2p7Ik3Go7-6UgVlOdLmVi%22%2C2592000%5D%22%3B%7D; yai-klinik-dokter=r01da28bsguvqgvb1f1vciesln; _csrf-dokterBackend=d63da6e82271493fcb284cfe81bcbac0616a45cbdb7b4bfac29b1be39f891d78a%3A2%3A%7Bi%3A0%3Bs%3A19%3A%22_csrf-dokterBackend%22%3Bi%3A1%3Bs%3A32%3A%22eQaEUWQeWNKn7IiRhuaXa2QOxA4sVcVg%22%3B%7D; yai-petugas-pendaftaran=v7vhotlskihq9o6ortrkk1u0ut; yai-klinik-admin=9otgr0osif824ut1vuvh4p0r2j; _csrf-adminKlinik=3e6f4e5be6b73a40b17ad97bdb115b9d76975b7647453281101e42596120f0e1a%3A2%3A%7Bi%3A0%3Bs%3A17%3A%22_csrf-adminKlinik%22%3Bi%3A1%3Bs%3A32%3A%22TEiJcQ4oXc1f4FIVWnENuPsVBrIQj3fj%22%3B%7D; advanced-backend=6hga1dbe88kc1m1kteiedbe4es; _csrf-backend=86e032cbb60c488dbcbb7828eef33d8f90240586ccb30b6ef10d563f9c3bafc5a%3A2%3A%7Bi%3A0%3Bs%3A13%3A%22_csrf-backend%22%3Bi%3A1%3Bs%3A32%3A%22I8E_J9qkaeNU6Y0XChvT6Xf5LVAa29eY%22%3B%7D; _csrf-pasien=89b7fea70e9775b3b3c965fcdcfd7941b9b030941640c7b5e28f2f731fc1e228a%3A2%3A%7Bi%3A0%3Bs%3A12%3A%22_csrf-pasien%22%3Bi%3A1%3Bs%3A32%3A%22uFlMmLnmxwpHJou3ky0JOtlvisCLsZ34%22%3B%7D; yai-klinik-pasien=p67b1tof07s3vfuq3rlqvkaat6; _csrf-PasienBackend=0484f1d26d0f5ef07a73eaeb13ed09dd33ea6ae58a70fc5599a141f4cbcce995a%3A2%3A%7Bi%3A0%3Bs%3A19%3A%22_csrf-PasienBackend%22%3Bi%3A1%3Bs%3A32%3A%22AolgAidtkODYtz_laBZnl1hO_fDKUsOv%22%3B%7D; _csrf-pasienBackend=7b058236697dcf5226060e634845a5346639e0d8d24b0dbeed843ba0bcfb00b2a%3A2%3A%7Bi%3A0%3Bs%3A19%3A%22_csrf-pasienBackend%22%3Bi%3A1%3Bs%3A32%3A%22TxoerwrAMDrjhiFi1Yw2EbZ0Vhp5S2Rn%22%3B%7D; yai-klinik-pasienBackend=h06epmsqk9ggjafvmmn5anokoo; _identity-pasienBackend=888f6228989cb5e220ec281fb18d3a8c6478dc9e7f3ca507a3eacceeb3ac023ea%3A2%3A%7Bi%3A0%3Bs%3A23%3A%22_identity-pasienBackend%22%3Bi%3A1%3Bs%3A47%3A%22%5B11%2C%22fZqiYY3mkqrB06U8zlw2lQi6moxbrZSM%22%2C2592000%5D%22%3B%7D'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_PRIORITY' => 'u=0, i'
+    'PATH' => 'C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Windows\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files\\nodejs\\;C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn\\;C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\;C:\\Program Files\\dotnet\\;C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\;C:\\Program Files\\WSL\\;C:\\Program Files\\Git\\cmd;C:\\WINDOWS\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'COMSPEC' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'WINDIR' => 'C:\\WINDOWS'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 Server at localhost Port 8082</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '127.0.0.1'
+    'SERVER_PORT' => '8082'
+    'REMOTE_ADDR' => '127.0.0.1'
+    'DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'SERVER_ADMIN' => 'postmaster@localhost'
+    'SCRIPT_FILENAME' => 'C:/xampp/htdocs/Clinic-Y.A.I/pasienBackend/web/index.php'
+    'REMOTE_PORT' => '50709'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => 'r=customer-service%2Findex2'
+    'REQUEST_URI' => '/Clinic-Y.A.I/pasienBackend/web/index.php?r=customer-service%2Findex2'
+    'SCRIPT_NAME' => '/Clinic-Y.A.I/pasienBackend/web/index.php'
+    'PHP_SELF' => '/Clinic-Y.A.I/pasienBackend/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1797273478.2307
+    'REQUEST_TIME' => 1797273478
+]
+2026-12-14 19:38:17 [127.0.0.1][11][h06epmsqk9ggjafvmmn5anokoo][error][Error] Error: Class "pasien\models\TiketCsForm" not found in C:\xampp\htdocs\Clinic-Y.A.I\pasienBackend\views\customer-service\index2.php:110
+Stack trace:
+#0 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\View.php(345): require()
+#1 [internal function]: yii\base\View->yii\base\{closure}('C:\\xampp\\htdocs...', Array)
+#2 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\View.php(350): call_user_func_array(Object(Closure), Array)
+#3 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\View.php(257): yii\base\View->renderPhpFile('C:\\xampp\\htdocs...', Array)
+#4 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\View.php(156): yii\base\View->renderFile('C:\\xampp\\htdocs...', Array, Object(pasienBackend\controllers\CustomerServiceController))
+#5 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Controller.php(423): yii\base\View->render('index2', Array, Object(pasienBackend\controllers\CustomerServiceController))
+#6 C:\xampp\htdocs\Clinic-Y.A.I\pasienBackend\controllers\CustomerServiceController.php(101): yii\base\Controller->render('index2', Array)
+#7 [internal function]: pasienBackend\controllers\CustomerServiceController->actionIndex2()
+#8 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#9 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Controller.php(182): yii\base\InlineAction->runWithParams(Array)
+#10 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Module.php(547): yii\base\Controller->runAction('index2', Array)
+#11 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\web\Application.php(105): yii\base\Module->runAction('customer-servic...', Array)
+#12 C:\xampp\htdocs\Clinic-Y.A.I\vendor\yiisoft\yii2\base\Application.php(382): yii\web\Application->handleRequest(Object(yii\web\Request))
+#13 C:\xampp\htdocs\Clinic-Y.A.I\pasienBackend\web\index.php(17): yii\base\Application->run()
+#14 {main}
+2026-12-14 19:38:17 [127.0.0.1][11][h06epmsqk9ggjafvmmn5anokoo][info][application] $_GET = [
+    'r' => 'customer-service/index2'
+]
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_identity-backend' => 'ee533487f3babfd9d751b5460865c1cee34b5dca7bdad1674241b9f478348ee0a:2:{i:0;s:17:\"_identity-backend\";i:1;s:46:\"[1,\"pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy\",2592000]\";}'
+    '_identity-adminKlinik' => 'a46383121edcfd74faef80c56c794cf5e622c15f23705ceed2b1eb0563047ab3a:2:{i:0;s:21:\"_identity-adminKlinik\";i:1;s:46:\"[1,\"pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy\",2592000]\";}'
+    '_identity-petugasBackend' => 'fbbebf2de737281f6679bb9e9556d354c76dc0d9744b5b2a47ae42899f1ac780a:2:{i:0;s:24:\"_identity-petugasBackend\";i:1;s:47:\"[10,\"-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G\",2592000]\";}'
+    '_identity-dokterBackend' => 'b7f72d0a13bc991427b198a693763a9bd2645f59244baba9fbb6094f9901f902a:2:{i:0;s:23:\"_identity-dokterBackend\";i:1;s:46:\"[2,\"Vxe-vtRF-1N2p7Ik3Go7-6UgVlOdLmVi\",2592000]\";}'
+    'yai-klinik-dokter' => 'r01da28bsguvqgvb1f1vciesln'
+    '_csrf-dokterBackend' => 'd63da6e82271493fcb284cfe81bcbac0616a45cbdb7b4bfac29b1be39f891d78a:2:{i:0;s:19:\"_csrf-dokterBackend\";i:1;s:32:\"eQaEUWQeWNKn7IiRhuaXa2QOxA4sVcVg\";}'
+    'yai-petugas-pendaftaran' => 'v7vhotlskihq9o6ortrkk1u0ut'
+    'yai-klinik-admin' => '9otgr0osif824ut1vuvh4p0r2j'
+    '_csrf-adminKlinik' => '3e6f4e5be6b73a40b17ad97bdb115b9d76975b7647453281101e42596120f0e1a:2:{i:0;s:17:\"_csrf-adminKlinik\";i:1;s:32:\"TEiJcQ4oXc1f4FIVWnENuPsVBrIQj3fj\";}'
+    'advanced-backend' => '6hga1dbe88kc1m1kteiedbe4es'
+    '_csrf-backend' => '86e032cbb60c488dbcbb7828eef33d8f90240586ccb30b6ef10d563f9c3bafc5a:2:{i:0;s:13:\"_csrf-backend\";i:1;s:32:\"I8E_J9qkaeNU6Y0XChvT6Xf5LVAa29eY\";}'
+    '_csrf-pasien' => '89b7fea70e9775b3b3c965fcdcfd7941b9b030941640c7b5e28f2f731fc1e228a:2:{i:0;s:12:\"_csrf-pasien\";i:1;s:32:\"uFlMmLnmxwpHJou3ky0JOtlvisCLsZ34\";}'
+    'yai-klinik-pasien' => 'p67b1tof07s3vfuq3rlqvkaat6'
+    '_csrf-PasienBackend' => '0484f1d26d0f5ef07a73eaeb13ed09dd33ea6ae58a70fc5599a141f4cbcce995a:2:{i:0;s:19:\"_csrf-PasienBackend\";i:1;s:32:\"AolgAidtkODYtz_laBZnl1hO_fDKUsOv\";}'
+    '_csrf-pasienBackend' => '7b058236697dcf5226060e634845a5346639e0d8d24b0dbeed843ba0bcfb00b2a:2:{i:0;s:19:\"_csrf-pasienBackend\";i:1;s:32:\"TxoerwrAMDrjhiFi1Yw2EbZ0Vhp5S2Rn\";}'
+    'yai-klinik-pasienBackend' => 'h06epmsqk9ggjafvmmn5anokoo'
+    '_identity-pasienBackend' => '888f6228989cb5e220ec281fb18d3a8c6478dc9e7f3ca507a3eacceeb3ac023ea:2:{i:0;s:23:\"_identity-pasienBackend\";i:1;s:47:\"[11,\"fZqiYY3mkqrB06U8zlw2lQi6moxbrZSM\",2592000]\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__returnUrl' => 'http://localhost:8082/Clinic-Y.A.I/pasienBackend/web/index.php?r=portal%2Fantrean'
+    '__id' => 11
+    '__authKey' => 'fZqiYY3mkqrB06U8zlw2lQi6moxbrZSM'
+]
+
+$_SERVER = [
+    'MIBDIRS' => 'C:/xampp/php/extras/mibs'
+    'MYSQL_HOME' => '\\xampp\\mysql\\bin'
+    'OPENSSL_CONF' => 'C:/xampp/apache/bin/openssl.cnf'
+    'PHP_PEAR_SYSCONF_DIR' => '\\xampp\\php'
+    'PHPRC' => '\\xampp\\php'
+    'TMP' => '\\xampp\\tmp'
+    'HTTP_HOST' => 'localhost:8082'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:161.0) Gecko/20100101 Firefox/161.0'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_REFERER' => 'http://localhost:8082/Clinic-Y.A.I/pasienBackend/web/index.php?r=jadwal-dokter%2Findex2'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_COOKIE' => '_identity-backend=ee533487f3babfd9d751b5460865c1cee34b5dca7bdad1674241b9f478348ee0a%3A2%3A%7Bi%3A0%3Bs%3A17%3A%22_identity-backend%22%3Bi%3A1%3Bs%3A46%3A%22%5B1%2C%22pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy%22%2C2592000%5D%22%3B%7D; _identity-adminKlinik=a46383121edcfd74faef80c56c794cf5e622c15f23705ceed2b1eb0563047ab3a%3A2%3A%7Bi%3A0%3Bs%3A21%3A%22_identity-adminKlinik%22%3Bi%3A1%3Bs%3A46%3A%22%5B1%2C%22pUaNh7s7dwoRws8dVK4wpBKEK4NbgVXy%22%2C2592000%5D%22%3B%7D; _identity-petugasBackend=fbbebf2de737281f6679bb9e9556d354c76dc0d9744b5b2a47ae42899f1ac780a%3A2%3A%7Bi%3A0%3Bs%3A24%3A%22_identity-petugasBackend%22%3Bi%3A1%3Bs%3A47%3A%22%5B10%2C%22-Y-a-Pl6Z-n5GZJjjOoW89D0ngJA0q-G%22%2C2592000%5D%22%3B%7D; _identity-dokterBackend=b7f72d0a13bc991427b198a693763a9bd2645f59244baba9fbb6094f9901f902a%3A2%3A%7Bi%3A0%3Bs%3A23%3A%22_identity-dokterBackend%22%3Bi%3A1%3Bs%3A46%3A%22%5B2%2C%22Vxe-vtRF-1N2p7Ik3Go7-6UgVlOdLmVi%22%2C2592000%5D%22%3B%7D; yai-klinik-dokter=r01da28bsguvqgvb1f1vciesln; _csrf-dokterBackend=d63da6e82271493fcb284cfe81bcbac0616a45cbdb7b4bfac29b1be39f891d78a%3A2%3A%7Bi%3A0%3Bs%3A19%3A%22_csrf-dokterBackend%22%3Bi%3A1%3Bs%3A32%3A%22eQaEUWQeWNKn7IiRhuaXa2QOxA4sVcVg%22%3B%7D; yai-petugas-pendaftaran=v7vhotlskihq9o6ortrkk1u0ut; yai-klinik-admin=9otgr0osif824ut1vuvh4p0r2j; _csrf-adminKlinik=3e6f4e5be6b73a40b17ad97bdb115b9d76975b7647453281101e42596120f0e1a%3A2%3A%7Bi%3A0%3Bs%3A17%3A%22_csrf-adminKlinik%22%3Bi%3A1%3Bs%3A32%3A%22TEiJcQ4oXc1f4FIVWnENuPsVBrIQj3fj%22%3B%7D; advanced-backend=6hga1dbe88kc1m1kteiedbe4es; _csrf-backend=86e032cbb60c488dbcbb7828eef33d8f90240586ccb30b6ef10d563f9c3bafc5a%3A2%3A%7Bi%3A0%3Bs%3A13%3A%22_csrf-backend%22%3Bi%3A1%3Bs%3A32%3A%22I8E_J9qkaeNU6Y0XChvT6Xf5LVAa29eY%22%3B%7D; _csrf-pasien=89b7fea70e9775b3b3c965fcdcfd7941b9b030941640c7b5e28f2f731fc1e228a%3A2%3A%7Bi%3A0%3Bs%3A12%3A%22_csrf-pasien%22%3Bi%3A1%3Bs%3A32%3A%22uFlMmLnmxwpHJou3ky0JOtlvisCLsZ34%22%3B%7D; yai-klinik-pasien=p67b1tof07s3vfuq3rlqvkaat6; _csrf-PasienBackend=0484f1d26d0f5ef07a73eaeb13ed09dd33ea6ae58a70fc5599a141f4cbcce995a%3A2%3A%7Bi%3A0%3Bs%3A19%3A%22_csrf-PasienBackend%22%3Bi%3A1%3Bs%3A32%3A%22AolgAidtkODYtz_laBZnl1hO_fDKUsOv%22%3B%7D; _csrf-pasienBackend=7b058236697dcf5226060e634845a5346639e0d8d24b0dbeed843ba0bcfb00b2a%3A2%3A%7Bi%3A0%3Bs%3A19%3A%22_csrf-pasienBackend%22%3Bi%3A1%3Bs%3A32%3A%22TxoerwrAMDrjhiFi1Yw2EbZ0Vhp5S2Rn%22%3B%7D; yai-klinik-pasienBackend=h06epmsqk9ggjafvmmn5anokoo; _identity-pasienBackend=888f6228989cb5e220ec281fb18d3a8c6478dc9e7f3ca507a3eacceeb3ac023ea%3A2%3A%7Bi%3A0%3Bs%3A23%3A%22_identity-pasienBackend%22%3Bi%3A1%3Bs%3A47%3A%22%5B11%2C%22fZqiYY3mkqrB06U8zlw2lQi6moxbrZSM%22%2C2592000%5D%22%3B%7D'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_PRIORITY' => 'u=0, i'
+    'PATH' => 'C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Windows\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files\\nodejs\\;C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn\\;C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\;C:\\Program Files\\dotnet\\;C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\;C:\\Program Files\\WSL\\;C:\\Program Files\\Git\\cmd;C:\\WINDOWS\\system32\\config\\systemprofile\\AppData\\Local\\Microsoft\\WindowsApps'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'COMSPEC' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'WINDIR' => 'C:\\WINDOWS'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 Server at localhost Port 8082</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '127.0.0.1'
+    'SERVER_PORT' => '8082'
+    'REMOTE_ADDR' => '127.0.0.1'
+    'DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/xampp/htdocs'
+    'SERVER_ADMIN' => 'postmaster@localhost'
+    'SCRIPT_FILENAME' => 'C:/xampp/htdocs/Clinic-Y.A.I/pasienBackend/web/index.php'
+    'REMOTE_PORT' => '50718'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => 'r=customer-service%2Findex2'
+    'REQUEST_URI' => '/Clinic-Y.A.I/pasienBackend/web/index.php?r=customer-service%2Findex2'
+    'SCRIPT_NAME' => '/Clinic-Y.A.I/pasienBackend/web/index.php'
+    'PHP_SELF' => '/Clinic-Y.A.I/pasienBackend/web/index.php'
+    'REQUEST_TIME_FLOAT' => 1797273497.2909
+    'REQUEST_TIME' => 1797273497
+]

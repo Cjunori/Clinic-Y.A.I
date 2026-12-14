@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace pasien\controllers;
+namespace pasienBackend\controllers;
 
 use common\models\Dokter;
 use common\models\Reservasi;
-use pasien\models\PatientLoginForm;
-use pasien\models\SignupForm;
+use common\models\PatientLoginForm;
+use common\models\SignupForm;
 use Yii;
 use yii\filters\AccessControl;
 use yii\filters\VerbFilter;

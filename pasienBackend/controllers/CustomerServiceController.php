@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace pasien\controllers;
+namespace pasienBackend\controllers;
 
 use common\models\Pasien;
 use common\models\PesanCustomerService;
 use common\models\TiketCs;
-use pasien\models\TiketCsForm;
+use common\models\TiketCsForm;
 use Yii;
 use yii\filters\AccessControl;
 use yii\filters\VerbFilter;

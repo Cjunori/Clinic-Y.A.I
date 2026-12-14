@@ -3,13 +3,13 @@
 declare(strict_types=1);
 
 /** @var yii\web\View $this */
-/** @var pasien\models\TiketCsForm $model */
+/** @var common\models\TiketCsForm $model */
 /** @var common\models\Pasien|null $pasien */
 /** @var common\models\TiketCs[] $tickets */
 /** @var array<int, array{q:string,a:string}> $faqs */
 
 use common\models\TiketCs;
-use pasien\models\TiketCsForm;
+use common\models\TiketCsForm;
 use yii\helpers\Html;
 use yii\widgets\ActiveForm;
 

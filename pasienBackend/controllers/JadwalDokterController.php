@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace pasien\controllers;
+namespace pasienBackend\controllers;
 
 use common\models\Dokter;
 use common\models\JadwalDokter;

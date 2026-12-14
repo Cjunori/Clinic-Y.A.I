@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 /** @var yii\web\View $this */
 
-use pasien\assets\AppAsset;
+use pasienBackend\assets\AppAsset;
 
 AppAsset::register($this);
 

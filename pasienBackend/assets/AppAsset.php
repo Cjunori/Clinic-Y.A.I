@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace pasien\assets;
+namespace pasienBackend\assets;
 
 use common\assets\ColorModeAsset;
 use yii\bootstrap5\BootstrapAsset;
