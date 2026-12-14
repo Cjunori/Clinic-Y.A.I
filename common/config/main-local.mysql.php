@@ -19,7 +19,7 @@ return [
     'components' => [
         'db' => [
             'class' => \yii\db\Connection::class,
-            'dsn' => 'mysql:host=localhost;dbname=yai_klinik',
+            'dsn' => 'mysql:host=localhost;dbname=clinic_yai',
             'username' => 'root',
             'password' => '',
             'charset' => 'utf8mb4',
