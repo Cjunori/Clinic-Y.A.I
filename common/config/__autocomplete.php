@@ -28,7 +28,7 @@ class __Application
 }
 
 /**
- * @property common\models\User $identity
+ * @property app\models\User $identity
  */
 class __WebUser
 {

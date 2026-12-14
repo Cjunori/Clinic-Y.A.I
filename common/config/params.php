@@ -10,5 +10,4 @@ return [
     'user.passwordResetTokenExpire' => 3600,
     'user.passwordMinLength' => 8,
 ];
-
-
+http://localhost:8082/yai-klinik-yii2/dokterBackend/web/index.php?r=tiket-cs%2Findex2
