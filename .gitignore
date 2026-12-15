@@ -44,3 +44,6 @@ phpunit.phar
 # ignore generated files
 /dokterBackend/web/index-test.php
 /dokterBackend/web/robots.txt
+/vendor/
+/petugasfrontend/runtime/
+/petugasfrontend/web/assets/
