@@ -39,18 +39,14 @@ class ComposerStaticInit58b105d72277a508f0506a3339173267
             'yii\\bootstrap5\\' => 15,
             'yii\\' => 4,
         ),
-        'f' =>
+        'd' =>
         array (
-            'frontend\\tests\\' => 15,
+            'dokterBackend\\tests\\' => 20,
         ),
         'c' =>
         array (
             'common\\tests\\' => 13,
             'cebe\\markdown\\' => 14,
-        ),
-        'b' =>
-        array (
-            'backend\\tests\\' => 14,
         ),
         'S' =>
         array (
@@ -153,10 +149,10 @@ class ComposerStaticInit58b105d72277a508f0506a3339173267
         array (
             0 => __DIR__ . '/..' . '/yiisoft/yii2',
         ),
-        'frontend\\tests\\' =>
+        'dokterBackend\\tests\\' =>
         array (
-            0 => __DIR__ . '/../..' . '/frontend/tests',
-            1 => __DIR__ . '/../..' . '/frontend/tests/Support',
+            0 => __DIR__ . '/../..' . '/dokterBackend/tests',
+            1 => __DIR__ . '/../..' . '/dokterBackend/tests/Support',
         ),
         'common\\tests\\' =>
         array (
@@ -166,11 +162,6 @@ class ComposerStaticInit58b105d72277a508f0506a3339173267
         'cebe\\markdown\\' =>
         array (
             0 => __DIR__ . '/..' . '/cebe/markdown',
-        ),
-        'backend\\tests\\' =>
-        array (
-            0 => __DIR__ . '/../..' . '/backend/tests',
-            1 => __DIR__ . '/../..' . '/backend/tests/Support',
         ),
         'Symfony\\Polyfill\\Php80\\' =>
         array (
