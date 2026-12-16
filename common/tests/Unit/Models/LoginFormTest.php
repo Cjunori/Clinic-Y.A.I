@@ -10,7 +10,7 @@ use common\models\AdminLoginForm;
 use common\tests\Support\UnitTester;
 use Yii;
 
-final class LoginFormTest extends Unit
+final class AdminLoginFormTest extends Unit
 {
     protected UnitTester $tester;
     public function _fixtures(): array

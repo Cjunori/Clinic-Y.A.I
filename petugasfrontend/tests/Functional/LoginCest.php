@@ -5,7 +5,7 @@ declare(strict_types=1);
 namespace petugasfrontend\tests\Functional;
 
 use common\fixtures\UserFixture;
-use frontend\tests\Support\FunctionalTester;
+use petugasfrontend\tests\Support\FunctionalTester;
 
 final class LoginCest
 {
@@ -27,8 +27,8 @@ final class LoginCest
     protected function formParams(string $login, string $password): array
     {
         return [
-            'LoginForm[username]' => $login,
-            'LoginForm[password]' => $password,
+            'PetugasLoginForm[username]' => $login,
+            'PetugasLoginForm[password]' => $password,
         ];
     }
 

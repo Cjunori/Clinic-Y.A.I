@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace petugasBackend\controllers;
 
-use common\models\LoginForm;
+use common\models\PetugasLoginForm;
 use common\models\Reservasi;
 use common\models\User;
 use Yii;
@@ -114,7 +114,7 @@ class SiteController extends Controller
 
         $this->layout = 'blank';
 
-        $model = new LoginForm();
+        $model = new PetugasLoginForm();
         if ($model->load(Yii::$app->request->post()) && $model->login()) {
             return $this->goBack();
         }

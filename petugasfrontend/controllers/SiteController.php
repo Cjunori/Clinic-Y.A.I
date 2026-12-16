@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace petugasfrontend\controllers;
 
-use common\models\LoginForm;
+use common\models\PetugasLoginForm;
 use petugasfrontend\models\ContactForm;
 use petugasfrontend\models\PasswordResetRequestForm;
 use petugasfrontend\models\ResendVerificationEmailForm;
@@ -104,7 +104,7 @@ class SiteController extends Controller
             return $this->goHome();
         }
 
-        $model = new LoginForm();
+        $model = new PetugasLoginForm();
 
         if ($model->load(Yii::$app->request->post()) && $model->login()) {
             return $this->goBack();

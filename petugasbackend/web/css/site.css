@@ -1,3 +1,11 @@
+body {
+    background-color: #F0F9FF;
+}
+
+[data-bs-theme="dark"] body {
+    background-color: var(--bs-body-bg);
+}
+
 main > .container {
     padding: 70px 15px 20px;
     display: flex;
@@ -75,13 +83,96 @@ a.desc:after {
     color: var(--bs-navbar-hover-color);
 }
 
-
-
 /* footer logo: light logo by default (light bg-body-tertiary), dark logo for dark theme */
 .footer-logo-dark { display: none; }
 
 [data-bs-theme="dark"] .footer-logo-light { display: none; }
 [data-bs-theme="dark"] .footer-logo-dark  { display: inline-block; }
+
+/* Sky blue brand button */
+.btn-yii {
+    background: linear-gradient(135deg, #38BDF8, #0284C7);
+    border: none;
+    color: #fff;
+    font-weight: 600;
+    letter-spacing: .02em;
+    transition: opacity .2s, transform .1s;
+}
+
+.btn-yii:hover {
+    opacity: .9;
+    color: #fff;
+    transform: translateY(-1px);
+}
+
+.btn-yii:active {
+    transform: translateY(0);
+}
+
+/* form inputs: seamless icon inside input (Volt style) */
+.form-card .input-group {
+    border: var(--bs-border-width) solid var(--bs-border-color);
+    border-radius: var(--bs-border-radius);
+    overflow: hidden;
+    transition: border-color .15s ease-in-out, box-shadow .15s ease-in-out;
+}
+
+.form-card .input-group .input-group-text {
+    background: var(--bs-body-bg);
+    border: 0;
+    padding-left: 1rem;
+    padding-right: .75rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.form-card .input-group .form-control {
+    border: 0;
+}
+
+.form-card .input-group .form-control:focus {
+    box-shadow: none;
+}
+
+.form-card .input-group:focus-within {
+    border-color: #0EA5E9;
+    box-shadow: 0 0 0 .25rem rgba(14, 165, 233, .25);
+}
+
+/* validation styles for browsers that support :has() */
+@supports selector(.input-group:has(.is-invalid)) {
+    .form-card .input-group:has(.is-invalid) ~ .invalid-feedback {
+        display: block;
+        margin-top: .35rem;
+        margin-bottom: .5rem;
+    }
+
+    .form-card .input-group:has(.is-invalid) {
+        border-color: var(--bs-danger);
+    }
+
+    .form-card .input-group:has(.is-invalid):focus-within {
+        box-shadow: 0 0 0 .25rem rgba(var(--bs-danger-rgb), .25);
+    }
+}
+
+/* fallback validation styles for browsers without :has() support */
+@supports not selector(.input-group:has(.is-invalid)) {
+    .form-card .invalid-feedback:not(:empty) {
+        display: block;
+        margin-top: .35rem;
+        margin-bottom: .5rem;
+    }
+
+    .form-card .input-group .form-control.is-invalid {
+        border: var(--bs-border-width) solid var(--bs-danger);
+    }
+
+    .form-card .input-group .form-control.is-invalid:focus {
+        box-shadow: 0 0 0 .25rem rgba(var(--bs-danger-rgb), .25);
+    }
+}
 
 /* login inputs: seamless icon inside input (Volt style) */
 .login-split-card .input-group {
@@ -111,20 +202,18 @@ a.desc:after {
 }
 
 .login-split-card .input-group:focus-within {
-    border-color: var(--bs-primary);
-    box-shadow: 0 0 0 .25rem rgba(var(--bs-primary-rgb), .25);
+    border-color: #0EA5E9;
+    box-shadow: 0 0 0 .25rem rgba(14, 165, 233, .25);
 }
 
-/* validation styles for browsers that support :has() */
+/* validation styles for login split card (browsers with :has()) */
 @supports selector(.input-group:has(.is-invalid)) {
-    /* show validation errors below the input-group */
     .login-split-card .input-group:has(.is-invalid) ~ .invalid-feedback {
         display: block;
         margin-top: .35rem;
         margin-bottom: .5rem;
     }
 
-    /* red border on input-group when invalid */
     .login-split-card .input-group:has(.is-invalid) {
         border-color: var(--bs-danger);
     }
@@ -134,7 +223,7 @@ a.desc:after {
     }
 }
 
-/* fallback validation styles for browsers without :has() support */
+/* fallback validation styles for login split card (browsers without :has()) */
 @supports not selector(.input-group:has(.is-invalid)) {
     .login-split-card .invalid-feedback:not(:empty) {
         display: block;
@@ -154,10 +243,14 @@ a.desc:after {
 /* login split card */
 .login-split-card {
     border-radius: 1rem;
-    box-shadow: 0 4px 24px rgba(0, 0, 0, .10);
-    background-color: var(--bs-gray-100);
+    box-shadow: 0 4px 24px rgba(14, 165, 233, .12);
+    background-color: #FFFFFF;
     width: 100%;
     max-width: 900px;
+}
+
+.login-split-card-wide {
+    max-width: 960px;
 }
 
 .login-brand-title {
@@ -170,7 +263,7 @@ a.desc:after {
 }
 
 .login-brand-panel {
-    background: linear-gradient(135deg, #40B3D8 0%, #3a9cbd 40%, #83C933 100%);
+    background: linear-gradient(135deg, #7DD3FC 0%, #0EA5E9 50%, #0369A1 100%);
     position: relative;
     min-height: 480px;
 }
@@ -180,14 +273,15 @@ a.desc:after {
     position: absolute;
     inset: 0;
     background:
-        radial-gradient(circle at 20% 80%, rgba(241, 138, 42, .25) 0%, transparent 50%),
-        radial-gradient(circle at 80% 20%, rgba(131, 201, 51, .2) 0%, transparent 40%);
+        radial-gradient(circle at 20% 80%, rgba(186, 230, 253, .35) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(56, 189, 248, .25) 0%, transparent 40%);
     pointer-events: none;
 }
 
 .login-btn {
-    background: linear-gradient(135deg, #40B3D8, #3a9cbd);
+    background: linear-gradient(135deg, #38BDF8, #0284C7);
     border: none;
+    color: #fff;
     font-weight: 600;
     letter-spacing: .02em;
     transition: opacity .2s, transform .1s;
@@ -195,6 +289,7 @@ a.desc:after {
 
 .login-btn:hover {
     opacity: .9;
+    color: #fff;
     transform: translateY(-1px);
 }
 
@@ -212,48 +307,127 @@ a.desc:after {
     filter: invert(1);
 }
 
-/* dashboard welcome banner */
-.dashboard-banner {
-    background: linear-gradient(135deg, #83C933 0%, #3a9cbd 40%, #40B3D8 100%);
-    position: relative;
+/* contact form textarea height */
+.site-contact textarea.form-control {
+    height: 140px;
 }
 
-.dashboard-banner::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    border-radius: inherit;
-    background:
-        radial-gradient(circle at 80% 80%, rgba(241, 138, 42, .25) 0%, transparent 50%),
-        radial-gradient(circle at 20% 20%, rgba(131, 201, 51, .2) 0%, transparent 40%);
-    pointer-events: none;
+/* form cards */
+.form-card {
+    border-radius: 1rem;
+    box-shadow: 0 4px 24px rgba(14, 165, 233, .12);
+    background-color: #FFFFFF;
 }
 
-/* centered page layout: error */
+/* dark mode: elevate form cards against dark background */
+[data-bs-theme="dark"] .form-card {
+    box-shadow: 0 0 0 1px var(--bs-border-color), 0 4px 24px rgba(0, 0, 0, .4);
+    background-color: var(--bs-body-bg);
+}
+
+/* captcha: blend with card background */
+.site-contact img[src*="captcha"] {
+    border-radius: var(--bs-border-radius);
+    mix-blend-mode: multiply;
+}
+
+/* dark mode: invert captcha for visibility on dark background */
+[data-bs-theme="dark"] .site-contact img[src*="captcha"] {
+    mix-blend-mode: screen;
+    filter: invert(1) hue-rotate(180deg);
+}
+
+/* centered page layout */
+.site-login,
+.site-signup,
+.site-contact,
+.site-request-password-reset,
+.site-reset-password,
+.site-resend-verification-email,
 .site-index,
-.site-error {
+.site-error,
+.site-about {
     flex: 1;
 }
 
-.site-error .site-error-content {
+.site-error .site-error-content,
+.site-about .site-about-content {
     width: 100%;
     max-width: 90%;
 }
 
 @media (min-width: 576px) {
-    .site-error .site-error-content {
+    .site-error .site-error-content,
+    .site-about .site-about-content {
         max-width: 80%;
     }
 }
 
 @media (min-width: 768px) {
-    .site-error .site-error-content {
+    .site-error .site-error-content,
+    .site-about .site-about-content {
         max-width: 60%;
     }
 }
 
 @media (min-width: 992px) {
-    .site-error .site-error-content {
+    .site-error .site-error-content,
+    .site-about .site-about-content {
         max-width: 50%;
     }
+}
+
+/* hero banner */
+.hero-banner {
+    background: linear-gradient(135deg, #7DD3FC 0%, #0EA5E9 50%, #0284C7 100%);
+    position: relative;
+}
+
+.hero-lead {
+    max-width: 520px;
+}
+
+.hero-logo {
+    height: 120px;
+    opacity: .45;
+    right: 2.5rem;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.hero-banner::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background:
+        radial-gradient(circle at 15% 85%, rgba(224, 242, 254, .35) 0%, transparent 45%),
+        radial-gradient(circle at 85% 15%, rgba(56, 189, 248, .3) 0%, transparent 40%),
+        radial-gradient(ellipse at 50% 50%, rgba(14, 165, 233, .2) 0%, transparent 60%);
+    pointer-events: none;
+}
+
+/* extension cards */
+.extension-card {
+    transition: transform .15s ease-in-out, box-shadow .15s ease-in-out;
+}
+
+.extension-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 24px rgba(14, 165, 233, .16) !important;
+}
+
+.extension-icon {
+    font-size: 1.5rem;
+    line-height: 1;
+}
+
+/* dark mode: extension cards */
+[data-bs-theme="dark"] .extension-card {
+    background-color: var(--bs-body-bg);
+    box-shadow: 0 0 0 1px var(--bs-border-color), 0 2px 8px rgba(0, 0, 0, .3);
+}
+
+[data-bs-theme="dark"] .extension-card:hover {
+    box-shadow: 0 0 0 1px var(--bs-border-color), 0 8px 24px rgba(0, 0, 0, .4) !important;
 }
