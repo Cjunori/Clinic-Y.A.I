@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 /** @var yii\web\View $this */
 /** @var yii\bootstrap5\ActiveForm $form */
-/** @var \common\models\LoginForm $model */
+/** @var \common\models\PetugasLoginForm $model */
 
 use yii\bootstrap5\ActiveForm;
 use yii\bootstrap5\Html;
@@ -25,15 +25,16 @@ $labelOptions = ['class' => 'form-label fw-semibold small'];
             <!-- Brand panel -->
             <div class="col-md-5 d-none d-md-flex login-brand-panel text-white">
                 <div class="d-flex flex-column justify-content-between p-4 p-lg-5 w-100">
-                    <div>
+                    <div class="d-flex align-items-center gap-2">
                         <?= Html::img(
-                            Yii::getAlias('@web/images/yii3_full_white_for_dark.svg'),
-                            [
-                                'alt' => 'Yii Framework',
-                                'class' => 'mb-4',
-                                'height' => 40,
-                            ],
-                        ) ?>
+                         Yii::getAlias('@web/images/logo-yai-klinik.svg'),
+                        [
+                            'alt' => 'Y.A.I KLINIK',
+                            'class' => 'rounded-2',
+                            'height' => 40,
+                        ],
+                     ) ?>
+                        <span class="fw-bold fs-5">Y.A.I KLINIK</span>
                     </div>
                     <div>
                         <h2 class="fw-bold mb-3 login-brand-title">
@@ -68,7 +69,7 @@ $labelOptions = ['class' => 'form-label fw-semibold small'];
                     <?php $form = ActiveForm::begin(['id' => 'login-form']); ?>
 
                     <div class="mb-3">
-                        <?= $form->field($model, 'username', [
+                        <?= $form->field($model, 'user', [
                             'options' => ['class' => 'mb-0'],
                             'template' => sprintf($htmlIcon, '&#128100;'),
                             'inputOptions' => [
