@@ -1,0 +1,106 @@
+2026-12-16 18:48:53 [][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 
+    in C:\xampp\htdocs\Clinic-Y.A.I\dokterfrontend\views\layouts\main.php:38
+    in C:\xampp\htdocs\Clinic-Y.A.I\dokterfrontend\controllers\SiteController.php:73
+    in C:\xampp\htdocs\Clinic-Y.A.I\dokterfrontend\web\index.php:18
+2026-12-16 18:48:53 [][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 
+    in C:\xampp\htdocs\Clinic-Y.A.I\dokterfrontend\views\layouts\main.php:38
+    in C:\xampp\htdocs\Clinic-Y.A.I\dokterfrontend\controllers\SiteController.php:73
+    in C:\xampp\htdocs\Clinic-Y.A.I\dokterfrontend\web\index.php:18
+2026-12-16 18:48:53 [][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 
+    in C:\xampp\htdocs\Clinic-Y.A.I\dokterfrontend\web\index.php:18
+2026-12-16 18:48:53 [][-][-][warning][yii\debug\Module::checkAccess] Access to debugger is denied due to IP address restriction. The requesting IP address is 
+    in C:\xampp\htdocs\Clinic-Y.A.I\dokterfrontend\web\index.php:18
+2026-12-16 18:48:53 [][-][-][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = []
+
+$_SERVER = [
+    'AGY_REQUIRE_AUTHENTICATED_UI_BOOTSTRAP' => '1'
+    'ALLUSERSPROFILE' => 'C:\\ProgramData'
+    'ANTIGRAVITY_AGENT' => '1'
+    'ANTIGRAVITY_AGENTAPI_EXE' => 'C:\\Users\\Asus\\AppData\\Local\\Programs\\Antigravity\\resources\\bin\\language_server.exe'
+    'ANTIGRAVITY_APP_DATA_DIR' => 'C:/Users/Asus/.gemini/antigravity'
+    'ANTIGRAVITY_CONVERSATION_ID' => '51f9e79e-0e56-4374-bf3b-6895d53ba81c'
+    'ANTIGRAVITY_CSRF_TOKEN' => '7a0611e5-6cc7-4f33-b3ac-86cb5122bb4d'
+    'ANTIGRAVITY_LS_ADDRESS' => 'localhost:49996'
+    'ANTIGRAVITY_LS_VERSION' => 'hub-2.39.0'
+    'ANTIGRAVITY_PROJECT_ID' => '38cbe901-7c9b-4222-9175-b84a1b2708a8'
+    'ANTIGRAVITY_SOURCE_METADATA' => '{\"tool\":{\"conversationId\":\"51f9e79e-0e56-4374-bf3b-6895d53ba81c\",\"stepIndex\":296,\"toolCall\":{\"id\":\"call_5497733534174305131\",\"name\":\"run_command\",\"argumentsJson\":\"{\\\"CommandLine\\\":\\\"$scratch = \\\\\\\"C:\\\\\\\\Users\\\\\\\\Asus\\\\\\\\.gemini\\\\\\\\antigravity\\\\\\\\brain\\\\\\\\51f9e79e-0e56-4374-bf3b-6895d53ba81c\\\\\\\\scratch\\\\\\\";\\\\nWrite-Host \\\\\\\"=== PHP CLI dokterfrontend ===\\\\\\\";\\\\n$df = php \\\\\\\"$scratch\\\\\\\\run_entry.php\\\\\\\" \\\\\\\"C:/xampp/htdocs/Clinic-Y.A.I/dokterfrontend/web/index.php\\\\\\\" 2\\\\u003e\\\\u00261;\\\\n$df | Select-String -Pattern \\\\\\\"\\\\u003ctitle\\\\u003e|Invalid Configuration|Exception\\\\\\\" -Context 0,1;\\\\nWrite-Host \\\\\\\"=== HTTP dokterfrontend ===\\\\\\\";\\\\ntry { $r = Invoke-WebRequest -Uri \\\\\\\"http://localhost:8082/Clinic-Y.A.I/dokterfrontend/web/index.php\\\\\\\" -UseBasicParsing; Write-Host \\\\\\\"Status: $($r.StatusCode)\\\\\\\"; $r.Content | Select-String -Pattern \\\\\\\"\\\\u003ctitle\\\\u003e\\\\\\\" } catch { Write-Host \\\\\\\"HTTP Error: $($_.Exception.Message)\\\\\\\" };\\\\nWrite-Host \\\\\\\"=== HTTP dokterBackend ===\\\\\\\";\\\\ntry { $r2 = Invoke-WebRequest -Uri \\\\\\\"http://localhost:8082/Clinic-Y.A.I/dokterBackend/web/index.php\\\\\\\" -UseBasicParsing; Write-Host \\\\\\\"Status: $($r2.StatusCode)\\\\\\\"; $r2.Content | Select-String -Pattern \\\\\\\"\\\\u003ctitle\\\\u003e\\\\\\\" } catch { Write-Host \\\\\\\"HTTP Error: $($_.Exception.Message)\\\\\\\" };\\\\nWrite-Host \\\\\\\"=== Verify worktree SiteController DI without mailer ===\\\\\\\";\\\\n@\'\\\\n\\\\u003c?php\\\\n$wt = \'C:/Users/Asus/OneDrive/KULIAH/KULIAH/RPL/RPL PROJECT/Clinic-Y.A.I-Fitur_Dokter\';\\\\n$vendor = \'C:/Users/Asus/OneDrive/KULIAH/KULIAH/RPL/RPL PROJECT/Clinic-Y.A.I/vendor\';\\\\nrequire $vendor . \'/autoload.php\';\\\\nrequire $vendor . \'/yiisoft/yii2/Yii.php\';\\\\nrequire $wt . \'/common/config/bootstrap.php\';\\\\nrequire $wt . \'/adminfrontend/frontend/config/bootstrap.php\';\\\\n$config = yii\\\\\\\\helpers\\\\\\\\ArrayHelper::merge(\\\\n    require $wt . \'/common/config/main.php\',\\\\n    require $wt . \'/environments/dev/common/config/main-local.php\',\\\\n    require $wt . \'/adminfrontend/frontend/config/main.php\',\\\\n    [\'components\' =\\\\u003e [\'request\' =\\\\u003e [\'cookieValidationKey\' =\\\\u003e \'test\', \'scriptFile\' =\\\\u003e __FILE__, \'scriptUrl\' =\\\\u003e \'/index.php\']]]\\\\n);\\\\n$config[\'aliases\'][\'@frontend\'] = $wt . \'/adminfrontend/frontend\';\\\\n$config[\'vendorPath\'] = $vendor;\\\\n$app = new yii\\\\\\\\web\\\\\\\\Application($config);\\\\n$ctrl = $app-\\\\u003ecreateController(\'site/index\');\\\\necho \\\\\\\"Created controller: \\\\\\\" . get_class($ctrl[0]) . \\\\\\\" action=\\\\\\\" . $ctrl[1] . \\\\\\\"\\\\\\\\n\\\\\\\";\\\\n\'@ | Set-Content \\\\\\\"$scratch\\\\\\\\verify_di.php\\\\\\\" -Encoding UTF8;\\\\nphp \\\\\\\"$scratch\\\\\\\\verify_di.php\\\\\\\" 2\\\\u003e\\\\u00261 | Select-String -Pattern \\\\\\\"Created controller|Exception|Error|Fatal\\\\\\\"\\\",\\\"WaitMsBeforeAsync\\\":10000,\\\"toolSummary\\\":\\\"Verify dokterfrontend, dokterBackend, and DI without mailer\\\"}\"}},\"conversationId\":\"51f9e79e-0e56-4374-bf3b-6895d53ba81c\",\"stepIndex\":296,\"rootConversationId\":\"51f9e79e-0e56-4374-bf3b-6895d53ba81c\",\"contentKind\":\"CONTENT_KIND_CONVERSATION\"}'
+    'ANTIGRAVITY_TRAJECTORY_ID' => '594f00d6-0cdc-44bf-8bda-53d7358cd875'
+    'APPDATA' => 'C:\\Users\\Asus\\AppData\\Roaming'
+    'CHROME_DEVTOOLS_MCP_JS' => 'C:\\Users\\Asus\\AppData\\Local\\Programs\\Antigravity\\resources\\app.asar.unpacked\\node_modules\\chrome-devtools-mcp\\build\\src\\bin\\chrome-devtools-mcp.js'
+    'CHROME_DEVTOOLS_MCP_NO_CONFIG_DISCOVERY' => '1'
+    'CHROME_DEVTOOLS_MCP_NO_UPDATE_CHECKS' => '1'
+    'CHROME_DEVTOOLS_MCP_NO_USAGE_STATISTICS' => '1'
+    'CommonProgramFiles' => 'C:\\Program Files\\Common Files'
+    'CommonProgramFiles(x86)' => 'C:\\Program Files (x86)\\Common Files'
+    'CommonProgramW6432' => 'C:\\Program Files\\Common Files'
+    'COMPUTERNAME' => 'JEANE'
+    'ComSpec' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'DriverData' => 'C:\\Windows\\System32\\Drivers\\DriverData'
+    'EFC_13132_1262719628' => '1'
+    'EFC_13132_1592913036' => '1'
+    'EFC_13132_2283032206' => '1'
+    'EFC_13132_2946480783' => '1'
+    'EFC_13132_344590478' => '1'
+    'EFC_13132_3789132940' => '1'
+    'EFC_13132_4126798990' => '1'
+    'FPS_BROWSER_APP_PROFILE_STRING' => 'Internet Explorer'
+    'FPS_BROWSER_USER_PROFILE_STRING' => 'Default'
+    'GIT_EDITOR' => 'false'
+    'GIT_PAGER' => 'cat'
+    'HOMEDRIVE' => 'C:'
+    'HOMEPATH' => '\\Users\\Asus'
+    'LOCALAPPDATA' => 'C:\\Users\\Asus\\AppData\\Local'
+    'LOGONSERVER' => '\\\\JEANE'
+    'NUMBER_OF_PROCESSORS' => '20'
+    'OneDrive' => 'C:\\Users\\Asus\\OneDrive'
+    'OneDriveConsumer' => 'C:\\Users\\Asus\\OneDrive'
+    'OS' => 'Windows_NT'
+    'PAGER' => 'cat'
+    'PATH' => 'C:/Users/Asus/.gemini/antigravity/bin;C:\\Users\\Asus\\AppData\\Roaming\\Antigravity\\bin;C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Windows\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files\\nodejs\\;C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn\\;C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\;C:\\Program Files\\dotnet\\;C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\;C:\\Program Files\\WSL\\;C:\\Program Files\\Git\\cmd;C:\\Users\\Asus\\scoop\\shims;C:\\Users\\Asus\\AppData\\Local\\com.LangflowDesktop\\uv;C:\\Users\\Asus\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\Asus\\AppData\\Local\\Programs\\Microsoft VS Code\\bin;C:\\Program Files\\JetBrains\\IntelliJ IDEA 2026.1.1\\bin;C:\\Users\\Asus\\AppData\\Local\\Programs\\Antigravity\\bin;C:\\Users\\Asus\\AppData\\Roaming\\npm;C:\\Users\\Asus\\AppData\\Local\\Programs\\Ollama;C:\\Users\\Asus\\AppData\\Local\\Programs\\Antigravity IDE\\bin;C:\\xampp\\php;C:\\Users\\Asus\\composer;C:\\Users\\Asus\\AppData\\Roaming\\Composer\\vendor\\bin;C:\\Users\\Asus\\.dotnet\\tools;C:\\Users\\Asus\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim;C:\\Users\\Asus\\AppData\\Local\\GitHubDesktop\\bin;C:\\Users\\Asus\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.CPL'
+    'PROCESSOR_ARCHITECTURE' => 'AMD64'
+    'PROCESSOR_IDENTIFIER' => 'Intel64 Family 6 Model 186 Stepping 2, GenuineIntel'
+    'PROCESSOR_LEVEL' => '6'
+    'PROCESSOR_REVISION' => 'ba02'
+    'ProgramData' => 'C:\\ProgramData'
+    'ProgramFiles' => 'C:\\Program Files'
+    'ProgramFiles(x86)' => 'C:\\Program Files (x86)'
+    'ProgramW6432' => 'C:\\Program Files'
+    'PSModulePath' => 'C:\\Users\\Asus\\OneDrive\\Documents\\WindowsPowerShell\\Modules;C:\\Program Files\\WindowsPowerShell\\Modules;C:\\WINDOWS\\system32\\WindowsPowerShell\\v1.0\\Modules'
+    'PUBLIC' => 'C:\\Users\\Public'
+    'PYTHONUTF8' => '1'
+    'SESSIONNAME' => 'Console'
+    'SystemDrive' => 'C:'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'TEMP' => 'C:\\Users\\Asus\\AppData\\Local\\Temp'
+    'TERM' => 'dumb'
+    'TMP' => 'C:\\Users\\Asus\\AppData\\Local\\Temp'
+    'USERDOMAIN' => 'JEANE'
+    'USERDOMAIN_ROAMINGPROFILE' => 'JEANE'
+    'USERNAME' => 'Asus'
+    'USERPROFILE' => 'C:\\Users\\Asus'
+    'VBOX_MSI_INSTALL_PATH' => 'C:\\Program Files\\Oracle\\VirtualBox\\'
+    'windir' => 'C:\\WINDOWS'
+    'ZES_ENABLE_SYSMAN' => '1'
+    'PHP_SELF' => 'C:\\Users\\Asus\\.gemini\\antigravity\\brain\\51f9e79e-0e56-4374-bf3b-6895d53ba81c\\scratch\\run_entry.php'
+    'SCRIPT_NAME' => '/test/index.php'
+    'SCRIPT_FILENAME' => 'C:/xampp/htdocs/Clinic-Y.A.I/dokterfrontend/web/index.php'
+    'PATH_TRANSLATED' => 'C:\\Users\\Asus\\.gemini\\antigravity\\brain\\51f9e79e-0e56-4374-bf3b-6895d53ba81c\\scratch\\run_entry.php'
+    'DOCUMENT_ROOT' => ''
+    'REQUEST_TIME_FLOAT' => 1797443333.2709
+    'REQUEST_TIME' => 1797443333
+    'argv' => [
+        0 => 'C:\\Users\\Asus\\.gemini\\antigravity\\brain\\51f9e79e-0e56-4374-bf3b-6895d53ba81c\\scratch\\run_entry.php'
+        1 => 'C:/xampp/htdocs/Clinic-Y.A.I/dokterfrontend/web/index.php'
+    ]
+    'argc' => 2
+    'REQUEST_URI' => '/test/index.php'
+    'REQUEST_METHOD' => 'GET'
+    'HTTP_HOST' => 'localhost'
+]
