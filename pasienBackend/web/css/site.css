@@ -154,8 +154,8 @@ a.desc:after {
 /* login split card */
 .login-split-card {
     border-radius: 1rem;
-    box-shadow: 0 4px 24px rgba(0, 0, 0, .10);
-    background-color: var(--bs-gray-100);
+    box-shadow: 0 4px 24px rgba(14, 165, 233, .12);
+    background-color: #FFFFFF;
     width: 100%;
     max-width: 900px;
 }
@@ -169,8 +169,14 @@ a.desc:after {
     font-size: .9rem;
 }
 
+/* SKY BLUE BRAND PANEL */
 .login-brand-panel {
-    background: linear-gradient(135deg, #40B3D8 0%, #3a9cbd 40%, #83C933 100%);
+    background: linear-gradient(
+        135deg,
+        #7DD3FC 0%,
+        #0EA5E9 50%,
+        #0369A1 100%
+    );
     position: relative;
     min-height: 480px;
 }
@@ -180,21 +186,40 @@ a.desc:after {
     position: absolute;
     inset: 0;
     background:
-        radial-gradient(circle at 20% 80%, rgba(241, 138, 42, .25) 0%, transparent 50%),
-        radial-gradient(circle at 80% 20%, rgba(131, 201, 51, .2) 0%, transparent 40%);
+        radial-gradient(
+            circle at 20% 80%,
+            rgba(186, 230, 253, .35) 0%,
+            transparent 50%
+        ),
+        radial-gradient(
+            circle at 80% 20%,
+            rgba(56, 189, 248, .25) 0%,
+            transparent 40%
+        );
     pointer-events: none;
 }
 
+/* LOGIN BUTTON */
 .login-btn {
-    background: linear-gradient(135deg, #40B3D8, #3a9cbd);
+    background: linear-gradient(
+        135deg,
+        #38BDF8,
+        #0284C7
+    );
     border: none;
+    color: #FFFFFF;
     font-weight: 600;
     letter-spacing: .02em;
     transition: opacity .2s, transform .1s;
 }
 
 .login-btn:hover {
-    opacity: .9;
+    background: linear-gradient(
+        135deg,
+        #0EA5E9,
+        #0369A1
+    );
+    color: #FFFFFF;
     transform: translateY(-1px);
 }
 
@@ -202,16 +227,46 @@ a.desc:after {
     transform: translateY(0);
 }
 
-/* dark mode login card */
+/* LOGIN CARD DARK MODE */
 [data-bs-theme="dark"] .login-split-card {
     background-color: var(--bs-body-bg);
-    box-shadow: 0 0 0 1px var(--bs-border-color), 0 4px 24px rgba(0, 0, 0, .4);
+    box-shadow: 0 0 0 1px var(--bs-border-color),
+                0 4px 24px rgba(0, 0, 0, .4);
 }
 
 [data-bs-theme="dark"] .login-mobile-logo {
     filter: invert(1);
 }
 
+/* DASHBOARD BANNER */
+.dashboard-banner {
+    background: linear-gradient(
+        135deg,
+        #7DD3FC 0%,
+        #0EA5E9 50%,
+        #0284C7 100%
+    );
+    position: relative;
+}
+
+.dashboard-banner::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background:
+        radial-gradient(
+            circle at 80% 80%,
+            rgba(186, 230, 253, .35) 0%,
+            transparent 50%
+        ),
+        radial-gradient(
+            circle at 20% 20%,
+            rgba(56, 189, 248, .25) 0%,
+            transparent 40%
+        );
+    pointer-events: none;
+}
 /* dashboard welcome banner */
 .dashboard-banner {
     background: linear-gradient(135deg, #83C933 0%, #3a9cbd 40%, #40B3D8 100%);
