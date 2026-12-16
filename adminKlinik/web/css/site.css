@@ -151,85 +151,211 @@ a.desc:after {
     }
 }
 
-/* login split card */
+/* ==============================
+   MODERN CLINIC LOGIN DESIGN
+================================ */
+
+body {
+    background-color: #EEF5FF;
+}
+
+/* Login Card */
 .login-split-card {
-    border-radius: 1rem;
-    box-shadow: 0 4px 24px rgba(0, 0, 0, .10);
-    background-color: var(--bs-gray-100);
+    border-radius: 18px;
+    background-color: #FFFFFF;
     width: 100%;
     max-width: 900px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(23, 105, 170, 0.10);
+    border: 1px solid #E4EDF7;
 }
 
-.login-brand-title {
-    font-size: 1.75rem;
-    line-height: 1.3;
-}
-
-.login-brand-text {
-    font-size: .9rem;
-}
-
+/* Brand Panel */
 .login-brand-panel {
-    background: linear-gradient(135deg, #40B3D8 0%, #3a9cbd 40%, #83C933 100%);
+    background: linear-gradient(
+        145deg,
+        #1769AA 0%,
+        #2587C8 100%
+    );
     position: relative;
     min-height: 480px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
+/* Brand Decoration */
 .login-brand-panel::before {
     content: '';
     position: absolute;
     inset: 0;
     background:
-        radial-gradient(circle at 20% 80%, rgba(241, 138, 42, .25) 0%, transparent 50%),
-        radial-gradient(circle at 80% 20%, rgba(131, 201, 51, .2) 0%, transparent 40%);
+        radial-gradient(
+            circle at 20% 80%,
+            rgba(255,255,255,.12),
+            transparent 45%
+        ),
+        radial-gradient(
+            circle at 80% 20%,
+            rgba(255,255,255,.10),
+            transparent 40%
+        );
     pointer-events: none;
 }
 
-.login-btn {
-    background: linear-gradient(135deg, #40B3D8, #3a9cbd);
-    border: none;
-    font-weight: 600;
-    letter-spacing: .02em;
-    transition: opacity .2s, transform .1s;
+/* Brand Title */
+.login-brand-title {
+    font-size: 1.8rem;
+    line-height: 1.4;
+    font-weight: 700;
+    color: #FFFFFF;
 }
 
+/* Brand Description */
+.login-brand-text {
+    font-size: .95rem;
+    color: rgba(255,255,255,.85);
+    line-height: 1.7;
+}
+
+/* Login Input */
+.login-split-card .input-group {
+    border: 1px solid #DCE5F0;
+    border-radius: 10px;
+    overflow: hidden;
+    background: #FFFFFF;
+    transition: .2s ease;
+}
+
+/* Input Icon */
+.login-split-card .input-group .input-group-text {
+    background: #FFFFFF;
+    border: none;
+    padding-left: 15px;
+    color: #1769AA;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Input Field */
+.login-split-card .input-group .form-control {
+    border: none;
+    background: #FFFFFF;
+    padding: 12px 10px;
+    font-size: 14px;
+    box-shadow: none;
+}
+
+/* Input Focus */
+.login-split-card .input-group:focus-within {
+    border-color: #1769AA;
+    box-shadow: 0 0 0 3px rgba(23,105,170,.12);
+}
+
+/* Remove Default Focus */
+.login-split-card .input-group .form-control:focus {
+    box-shadow: none;
+}
+
+/* Login Button */
+.login-btn {
+    background: #1769AA;
+    border: none;
+    color: #FFFFFF;
+    width: 100%;
+    padding: 13px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: .3px;
+    transition: all .2s ease;
+}
+
+/* Button Hover */
 .login-btn:hover {
-    opacity: .9;
+    background: #0D4F85;
+    color: #FFFFFF;
     transform: translateY(-1px);
 }
 
+/* Button Active */
 .login-btn:active {
     transform: translateY(0);
 }
 
-/* dark mode login card */
+/* Validation */
+.login-split-card .invalid-feedback:not(:empty) {
+    display: block;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.login-split-card .form-control.is-invalid {
+    border-color: #DC3545;
+}
+
+/* Dark Mode */
 [data-bs-theme="dark"] .login-split-card {
-    background-color: var(--bs-body-bg);
-    box-shadow: 0 0 0 1px var(--bs-border-color), 0 4px 24px rgba(0, 0, 0, .4);
+    background-color: #1E293B;
+    border-color: #334155;
 }
 
-[data-bs-theme="dark"] .login-mobile-logo {
-    filter: invert(1);
+[data-bs-theme="dark"] .login-split-card .input-group,
+[data-bs-theme="dark"] .login-split-card .input-group-text,
+[data-bs-theme="dark"] .login-split-card .form-control {
+    background-color: #1E293B;
+    color: #FFFFFF;
 }
 
-/* dashboard welcome banner */
+/* Mobile Responsive */
+@media (max-width: 767.98px) {
+
+    .login-split-card {
+        max-width: 450px;
+        margin: 15px auto;
+        border-radius: 15px;
+    }
+
+    .login-brand-panel {
+        min-height: 200px;
+        padding: 25px;
+    }
+
+    .login-brand-title {
+        font-size: 1.4rem;
+    }
+
+    .login-brand-text {
+        font-size: .85rem;
+    }
+
+}
+
+/* Footer Logo */
+.footer-logo-dark {
+    display: none;
+}
+
+[data-bs-theme="dark"] .footer-logo-light {
+    display: none;
+}
+
+[data-bs-theme="dark"] .footer-logo-dark {
+    display: inline-block;
+}
+
+/* Dashboard Banner */
 .dashboard-banner {
-    background: linear-gradient(135deg, #83C933 0%, #3a9cbd 40%, #40B3D8 100%);
+    background: linear-gradient(
+        135deg,
+        #1769AA,
+        #2587C8
+    );
     position: relative;
 }
 
-.dashboard-banner::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    border-radius: inherit;
-    background:
-        radial-gradient(circle at 80% 80%, rgba(241, 138, 42, .25) 0%, transparent 50%),
-        radial-gradient(circle at 20% 20%, rgba(131, 201, 51, .2) 0%, transparent 40%);
-    pointer-events: none;
-}
-
-/* centered page layout: error */
+/* Error Page */
 .site-index,
 .site-error {
     flex: 1;
