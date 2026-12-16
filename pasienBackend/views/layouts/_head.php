@@ -30,7 +30,7 @@ if (!empty($this->params['meta_description'])) {
 $this->registerLinkTag(
     [
         'rel' => 'icon',
-        'type' => 'image/x-icon',
-        'href' => Yii::getAlias('@web/favicon.ico'),
+        'type' => 'image/svg+xml',
+        'href' => Yii::getAlias('@web/images/logo-yai-klinik.svg'),
     ],
 );
