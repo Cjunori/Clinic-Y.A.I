@@ -4,82 +4,73 @@ declare(strict_types=1);
 
 /** @var yii\web\View $this */
 /** @var common\models\JadwalDokter $jadwal */
+/** @var common\models\JadwalDokter[] $jadwalList */
 /** @var common\models\Pasien $pasien */
-/** @var pasien\models\ReservasiForm $model */
+/** @var pasienBackend\models\ReservasiForm $model */
 
+use yii\helpers\ArrayHelper;
 use yii\helpers\Html;
 use yii\widgets\ActiveForm;
-use yii\widgets\DetailView;
 
-$this->title = 'Konfirmasi Reservasi';
+$this->title = 'Buat Janji Temu - Y.A.I KLINIK';
 $this->params['breadcrumbs'][] = ['label' => 'Jadwal dan Dokter', 'url' => ['index2']];
-$this->params['breadcrumbs'][] = $this->title;
+$this->params['breadcrumbs'][] = 'Buat Janji Temu';
+
+$layananOptions = [
+    'Medical Check-Up' => 'Medical Check-Up',
+    'Vaksinasi' => 'Vaksinasi',
+    'Konsultasi Dokter' => 'Konsultasi Dokter',
+];
+foreach ($jadwalList as $j) {
+    $nama = $j->layanan->nama_layanan ?? null;
+    if ($nama !== null && $nama !== '') {
+        $layananOptions[$nama] = $nama;
+    }
+}
 ?>
 <div class="jadwal-dokter-reservasi">
-    <h1><?= Html::encode($this->title) ?></h1>
-    <p class="text-body-secondary">
-        Periksa detail jadwal pilihan Anda dan tuliskan keluhan utama untuk mendapatkan nomor antrean otomatis.
-    </p>
+    <div class="card yai-card p-4">
+        <h1 class="h3 fw-bold mb-1"><?= Html::encode($this->title) ?></h1>
+        <p class="text-body-secondary mb-4">
+            Pilih dokter, tanggal, slot jam praktik, dan tulis keluhan Anda.
+        </p>
 
-    <div class="row g-4">
-        <div class="col-lg-6">
-            <div class="card">
-                <div class="card-header fw-bold">Ringkasan Jadwal &amp; Pasien</div>
-                <div class="card-body">
-                    <?= DetailView::widget([
-                        'model' => $jadwal,
-                        'attributes' => [
-                            [
-                                'label' => 'Nama Pasien',
-                                'value' => ($pasien->user->username ?? '-') . ' (NIK: ' . $pasien->nik . ')',
-                            ],
-                            [
-                                'label' => 'Dokter',
-                                'value' => $jadwal->dokter->user->username ?? '-',
-                            ],
-                            [
-                                'label' => 'Poli / Layanan',
-                                'value' => ($jadwal->layanan->poli->nama_poli ?? '-') . ' — ' . ($jadwal->layanan->nama_layanan ?? '-'),
-                            ],
-                            [
-                                'label' => 'Tanggal Kunjungan',
-                                'value' => Yii::$app->formatter->asDate($jadwal->tanggal, 'php:d M Y'),
-                            ],
-                            [
-                                'label' => 'Jam Praktik',
-                                'value' => substr($jadwal->jam_mulai, 0, 5) . ' - ' . substr($jadwal->jam_selesai, 0, 5) . ' WIB',
-                            ],
-                            [
-                                'label' => 'Sisa Kuota',
-                                'value' => $jadwal->getSisaKuota() . ' dari ' . $jadwal->kuota . ' slot',
-                            ],
-                        ],
-                    ]) ?>
-                </div>
+        <?php $form = ActiveForm::begin(); ?>
+
+            <?= $form->field($model, 'layanan')->dropDownList(
+                $layananOptions,
+                ['class' => 'form-select mb-3'],
+            ) ?>
+
+            <?= $form->field($model, 'tanggal')->input('date', [
+                'min' => date('Y-m-d'),
+                'class' => 'form-control mb-3',
+            ]) ?>
+
+            <?= $form->field($model, 'id_jadwal')->dropDownList(
+                ArrayHelper::map($jadwalList, 'id_jadwal', static function ($j) {
+                    $dokter = $j->dokter->user->username ?? 'Dokter';
+                    $jam = substr((string) $j->jam_mulai, 0, 5) . ' - ' . substr((string) $j->jam_selesai, 0, 5) . ' WIB';
+                    $sisa = $j->getSisaKuota();
+                    return $dokter . ' · ' . $j->tanggal . ' · ' . $jam . ' (Sisa kuota: ' . $sisa . ')';
+                }),
+                [
+                    'prompt' => '-- Pilih Jadwal Praktik --',
+                    'class' => 'form-select mb-3',
+                ],
+            ) ?>
+
+            <?= $form->field($model, 'keluhan')->textarea([
+                'rows' => 3,
+                'class' => 'form-control mb-3',
+                'placeholder' => 'Tuliskan keluhan utama atau keperluan kunjungan Anda...',
+            ]) ?>
+
+            <div class="d-flex flex-wrap gap-2 mt-3">
+                <?= Html::submitButton('Konfirmasi & Simpan Reservasi', ['class' => 'btn btn-primary']) ?>
+                <?= Html::a('Batal', ['index2', 'tanggal' => $jadwal->tanggal], ['class' => 'btn btn-outline-secondary']) ?>
             </div>
-        </div>
 
-        <div class="col-lg-6">
-            <div class="card">
-                <div class="card-header fw-bold">Formulir Keluhan &amp; Konfirmasi</div>
-                <div class="card-body">
-                    <?php $form = ActiveForm::begin(); ?>
-
-                    <?= $form->field($model, 'id_jadwal')->hiddenInput()->label(false) ?>
-
-                    <?= $form->field($model, 'keluhan')->textarea([
-                        'rows' => 4,
-                        'placeholder' => 'Contoh: Medical Check-Up tahunan, vaksin influenza dewasa, atau demam sejak 2 hari...',
-                    ]) ?>
-
-                    <div class="form-group d-flex gap-2 mt-3">
-                        <?= Html::submitButton('Konfirmasi &amp; Ambil Antrean', ['class' => 'btn btn-success']) ?>
-                        <?= Html::a('Batal', ['index2', 'tanggal' => $jadwal->tanggal], ['class' => 'btn btn-outline-secondary']) ?>
-                    </div>
-
-                    <?php ActiveForm::end(); ?>
-                </div>
-            </div>
-        </div>
+        <?php ActiveForm::end(); ?>
     </div>
 </div>

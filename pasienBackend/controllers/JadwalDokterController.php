@@ -8,7 +8,7 @@ use common\models\Dokter;
 use common\models\JadwalDokter;
 use common\models\Layanan;
 use common\models\Pasien;
-use pasien\models\ReservasiForm;
+use pasienBackend\models\ReservasiForm;
 use Yii;
 use yii\filters\AccessControl;
 use yii\web\Controller;
@@ -137,11 +137,22 @@ class JadwalDokterController extends Controller
             return $this->redirect(['/portal/profil']);
         }
 
+        $jadwalList = JadwalDokter::find()
+            ->with(['dokter.user', 'layanan.poli'])
+            ->where(['aktif' => 1])
+            ->andWhere(['>=', 'tanggal', date('Y-m-d')])
+            ->orderBy(['tanggal' => SORT_ASC, 'jam_mulai' => SORT_ASC])
+            ->all();
+
         $model = new ReservasiForm();
         $model->id_jadwal = (int) $jadwal->id_jadwal;
+        $model->tanggal = (string) $jadwal->tanggal;
+        $model->layanan = (string) ($jadwal->layanan->nama_layanan ?? '');
 
         if ($this->request->isPost && $model->load($this->request->post())) {
-            $model->id_jadwal = (int) $jadwal->id_jadwal;
+            if ((int) $model->id_jadwal <= 0) {
+                $model->id_jadwal = (int) $jadwal->id_jadwal;
+            }
             $reservasi = $model->simpan($pasien);
             if ($reservasi !== null) {
                 Yii::$app->session->setFlash(
@@ -155,6 +166,7 @@ class JadwalDokterController extends Controller
 
         return $this->render('reservasi', [
             'jadwal' => $jadwal,
+            'jadwalList' => $jadwalList,
             'pasien' => $pasien,
             'model' => $model,
         ]);

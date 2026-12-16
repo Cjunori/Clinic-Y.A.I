@@ -50,6 +50,30 @@ a.desc:after {
     margin: 0 0 15px 0;
 }
 
+/* Navbar Y.A.I KLINIK */
+.yai-navbar {
+    background-color: #2E5C8A !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.yai-navbar .navbar-brand {
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    display: inline-flex;
+    align-items: center;
+}
+
+.yai-navbar .navbar-nav .nav-link {
+    color: rgba(255, 255, 255, 0.85);
+    font-weight: 500;
+}
+
+.yai-navbar .navbar-nav .nav-link:hover,
+.yai-navbar .navbar-nav .nav-link.active,
+.yai-navbar .navbar-nav .show > .nav-link {
+    color: #ffffff;
+}
+
 /* align navbar brand baseline with nav links */
 .navbar > .container,
 .navbar > .container-fluid {
@@ -58,7 +82,7 @@ a.desc:after {
 
 /* style navbar logout link color, hover state, and mobile layout */
 .navbar-nav .nav-link.logout {
-    color: var(--bs-navbar-color);
+    color: rgba(255, 255, 255, 0.85);
 }
 
 @media (max-width: 767.98px) {
@@ -72,7 +96,7 @@ a.desc:after {
 
 .navbar-nav .nav-link.logout:focus,
 .navbar-nav .nav-link.logout:hover {
-    color: var(--bs-navbar-hover-color);
+    color: #ffffff;
 }
 
 
@@ -157,6 +181,11 @@ a.desc:after {
 
 body {
     background-color: #EEF5FF;
+}
+
+[data-bs-theme="dark"] body {
+    background-color: var(--bs-body-bg);
+    color: var(--bs-body-color);
 }
 
 /* Login Card */

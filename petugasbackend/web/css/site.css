@@ -431,3 +431,85 @@ a.desc:after {
 [data-bs-theme="dark"] .extension-card:hover {
     box-shadow: 0 0 0 1px var(--bs-border-color), 0 8px 24px rgba(0, 0, 0, .4) !important;
 }
+
+/* petugasBackend dashboard & card classes (using petugasfrontend sky-blue palette) */
+.yai-navbar {
+    background: linear-gradient(135deg, #0369A1 0%, #0284C7 100%) !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.yai-navbar .navbar-brand {
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    display: inline-flex;
+    align-items: center;
+}
+
+.yai-navbar .navbar-nav .nav-link {
+    color: rgba(255, 255, 255, 0.88);
+    font-weight: 500;
+}
+
+.yai-navbar .navbar-nav .nav-link:hover,
+.yai-navbar .navbar-nav .nav-link.active,
+.yai-navbar .navbar-nav .show > .nav-link,
+.yai-navbar .navbar-nav .nav-link.logout:focus,
+.yai-navbar .navbar-nav .nav-link.logout:hover {
+    color: #ffffff;
+}
+
+.dashboard-banner {
+    background: linear-gradient(135deg, #7DD3FC 0%, #0EA5E9 50%, #0284C7 100%);
+    position: relative;
+}
+
+.dashboard-banner::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background:
+        radial-gradient(circle at 15% 85%, rgba(224, 242, 254, .35) 0%, transparent 45%),
+        radial-gradient(circle at 85% 15%, rgba(56, 189, 248, .3) 0%, transparent 40%);
+    pointer-events: none;
+}
+
+.yai-card {
+    background: #ffffff;
+    border: 1px solid rgba(2, 132, 199, 0.14);
+    border-radius: 1rem;
+}
+
+[data-bs-theme="dark"] .yai-card {
+    background: var(--bs-body-bg);
+    border-color: var(--bs-border-color);
+}
+
+.yai-stat-card {
+    background: #F0F9FF;
+    border: 1px solid rgba(2, 132, 199, 0.12);
+    border-radius: 0.75rem;
+}
+
+[data-bs-theme="dark"] .yai-stat-card {
+    background: var(--bs-tertiary-bg);
+    border-color: var(--bs-border-color);
+}
+
+.btn-yai-primary {
+    background: linear-gradient(135deg, #38BDF8, #0284C7);
+    border: none;
+    color: #ffffff;
+    font-weight: 600;
+    transition: opacity .2s, transform .1s;
+}
+
+.btn-yai-primary:hover {
+    opacity: .9;
+    color: #ffffff;
+    transform: translateY(-1px);
+}
+
+.btn-yai-primary:active {
+    transform: translateY(0);
+}

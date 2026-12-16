@@ -267,22 +267,6 @@ a.desc:after {
         );
     pointer-events: none;
 }
-/* dashboard welcome banner */
-.dashboard-banner {
-    background: linear-gradient(135deg, #83C933 0%, #3a9cbd 40%, #40B3D8 100%);
-    position: relative;
-}
-
-.dashboard-banner::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    border-radius: inherit;
-    background:
-        radial-gradient(circle at 80% 80%, rgba(241, 138, 42, .25) 0%, transparent 50%),
-        radial-gradient(circle at 20% 20%, rgba(131, 201, 51, .2) 0%, transparent 40%);
-    pointer-events: none;
-}
 
 /* centered page layout: error */
 .site-index,

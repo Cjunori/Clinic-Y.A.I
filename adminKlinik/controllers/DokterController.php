@@ -90,11 +90,11 @@ class DokterController extends Controller
         if ($this->request->isPost && $model->load($this->request->post()) && $model->validate()) {
             $transaction = Yii::$app->db->beginTransaction();
             try {
-                $slug = strtolower((string) preg_replace('/[^a-z0-9]+/i', '.', $model->username));
+                $slug = strtolower((string) preg_replace('/[^a-z0-9]+/i', '.', $model->nama));
                 $slug = trim($slug, '.') ?: 'dokter';
 
                 $user = new User();
-                $user->username = $model->username;
+                $user->username = $model->nama;
                 $user->email = $slug . '.' . time() . '@yaiklinik.id';
                 $user->role = User::ROLE_DOKTER;
                 $user->status = 10;
@@ -134,13 +134,13 @@ class DokterController extends Controller
     public function actionUpdate(int $id): string|Response
     {
         $model = $this->findModel($id);
-        $model->username = $model->user->username ?? '';
+        $model->nama = $model->user->username ?? '';
 
         if ($this->request->isPost && $model->load($this->request->post()) && $model->validate()) {
             $transaction = Yii::$app->db->beginTransaction();
             try {
                 if ($model->user !== null) {
-                    $model->user->username = $model->username;
+                    $model->user->username = $model->nama;
                     $model->user->updated_at = time();
                     if (!$model->user->save(false, ['username', 'updated_at'])) {
                         throw new \RuntimeException('Gagal memperbarui username dokter.');

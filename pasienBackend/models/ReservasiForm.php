@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace pasien\models;
+namespace pasienBackend\models;
 
 use common\models\JadwalDokter;
 use common\models\Pasien;
@@ -16,6 +16,8 @@ use yii\base\Model;
 class ReservasiForm extends Model
 {
     public int $id_jadwal = 0;
+    public string $layanan = '';
+    public string $tanggal = '';
     public string $keluhan = '';
 
     /**
@@ -26,6 +28,8 @@ class ReservasiForm extends Model
         return [
             [['id_jadwal', 'keluhan'], 'required', 'message' => '{attribute} wajib diisi.'],
             ['id_jadwal', 'integer', 'min' => 1],
+            ['layanan', 'string', 'max' => 100],
+            ['tanggal', 'date', 'format' => 'php:Y-m-d'],
             ['keluhan', 'string', 'min' => 3, 'max' => 1000],
             ['keluhan', 'trim'],
         ];
@@ -37,6 +41,8 @@ class ReservasiForm extends Model
     public function attributeLabels(): array
     {
         return [
+            'layanan' => 'Layanan',
+            'tanggal' => 'Tanggal Kunjungan',
             'id_jadwal' => 'Slot Jadwal Dokter',
             'keluhan' => 'Keluhan Utama / Keperluan Kunjungan',
         ];
@@ -90,7 +96,7 @@ class ReservasiForm extends Model
             $reservasi->nik = (int) $pasien->nik;
             $reservasi->id_jadwal = (int) $jadwal->id_jadwal;
             $reservasi->keluhan = $this->keluhan;
-            $reservasi->jenis_pendaftaran = Reservasi::JENIS_PENDAFTARAN_ONLINE;
+            $reservasi->jenis_pendaftaran = Reservasi::JENIS_ONLINE;
             $reservasi->status = Reservasi::STATUS_TERJADWAL;
             $reservasi->dibuat_oleh = (int) Yii::$app->user->id;
 

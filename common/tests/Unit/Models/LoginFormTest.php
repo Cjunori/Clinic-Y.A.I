@@ -27,7 +27,7 @@ final class AdminLoginFormTest extends Unit
     {
         $model = new AdminLoginForm(
             [
-                'username' => 'not_existing_username',
+                'email' => 'not_existing@example.com',
                 'password' => 'not_existing_password',
             ],
         );
@@ -42,7 +42,7 @@ final class AdminLoginFormTest extends Unit
     {
         $model = new AdminLoginForm(
             [
-                'username' => 'bayer.hudson',
+                'email' => 'nicole.paucek@schultz.info',
                 'password' => 'wrong_password',
             ],
         );
@@ -59,7 +59,7 @@ final class AdminLoginFormTest extends Unit
     {
         $model = new AdminLoginForm(
             [
-                'username' => 'bayer.hudson',
+                'email' => 'nicole.paucek@schultz.info',
                 'password' => 'password_0',
             ],
         );

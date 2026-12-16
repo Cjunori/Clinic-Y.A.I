@@ -5,7 +5,7 @@ declare(strict_types=1);
 namespace adminfrontend\tests\Functional;
 
 use common\fixtures\UserFixture;
-use adminfrontend\tests\Support\FunctionalTester;
+use Codeception\Actor as FunctionalTester;
 
 final class LoginCest
 {
@@ -27,33 +27,33 @@ final class LoginCest
     protected function formParams(string $login, string $password): array
     {
         return [
-            'LoginForm[username]' => $login,
-            'LoginForm[password]' => $password,
+            'AdminLoginForm[email]' => $login,
+            'AdminLoginForm[password]' => $password,
         ];
     }
 
     public function checkEmpty(FunctionalTester $I): void
     {
         $I->submitForm('#login-form', $this->formParams('', ''));
-        $I->seeValidationError('Username cannot be blank.');
-        $I->seeValidationError('Password cannot be blank.');
+        $I->seeValidationError('Email wajib diisi.');
+        $I->seeValidationError('Kata Sandi wajib diisi.');
     }
 
     public function checkWrongPassword(FunctionalTester $I): void
     {
-        $I->submitForm('#login-form', $this->formParams('admin', 'wrong'));
-        $I->seeValidationError('Incorrect username or password.');
+        $I->submitForm('#login-form', $this->formParams('admin@example.com', 'wrong'));
+        $I->seeValidationError('Email atau kata sandi salah. Silakan periksa kembali.');
     }
 
     public function checkInactiveAccount(FunctionalTester $I): void
     {
-        $I->submitForm('#login-form', $this->formParams('test.test', 'Test1234'));
-        $I->seeValidationError('Incorrect username or password');
+        $I->submitForm('#login-form', $this->formParams('test@mail.com', 'Test1234'));
+        $I->seeValidationError('Email atau kata sandi salah. Silakan periksa kembali.');
     }
 
     public function checkValidLogin(FunctionalTester $I): void
     {
-        $I->submitForm('#login-form', $this->formParams('erau', 'password_0'));
+        $I->submitForm('#login-form', $this->formParams('sfriesen@jenkins.info', 'password_0'));
         $I->seeLink('Logout (erau)');
         $I->dontSeeLink('Login');
         $I->dontSeeLink('Signup');

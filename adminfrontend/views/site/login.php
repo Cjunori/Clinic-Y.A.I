@@ -2,12 +2,12 @@
 
 /** @var yii\web\View $this */
 /** @var yii\bootstrap5\ActiveForm $form */
-/** @var \common\models\LoginForm $model */
+/** @var \common\models\AdminLoginForm $model */
 
 use yii\bootstrap5\ActiveForm;
 use yii\helpers\Html;
 
-$this->title = 'Login Petugas Pendaftaran';
+$this->title = 'Portal Admin Klinik';
 ?>
 <div class="site-login pendaftaran-login">
     <div class="pendaftaran-hero">
@@ -22,14 +22,14 @@ $this->title = 'Login Petugas Pendaftaran';
 
             <?php $form = ActiveForm::begin(['id' => 'login-form']); ?>
 
-                <?= $form->field($model, 'username')->textInput(['autofocus' => true, 'placeholder' => 'Masukkan username']) ?>
+                <?= $form->field($model, 'email')->input('email', ['autofocus' => true, 'placeholder' => 'Masukkan email']) ?>
 
                 <?= $form->field($model, 'password')->passwordInput(['placeholder' => 'Masukkan password']) ?>
 
                 <?= $form->field($model, 'rememberMe')->checkbox() ?>
 
                 <div class="form-group mt-3">
-                    <?= Html::submitButton('Login Petugas Pendaftaran', ['class' => 'pendaftaran-btn', 'name' => 'login-button']) ?>
+                    <?= Html::submitButton('Login Admin', ['class' => 'pendaftaran-btn', 'name' => 'login-button']) ?>
                 </div>
 
                 <div class="mt-3">

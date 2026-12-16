@@ -32,11 +32,6 @@ $isGuest = Yii::$app->user->isGuest;
                 </p>
                 <div class="d-flex flex-wrap gap-2">
                     <?= Html::a(
-                        'Buat Janji Temu',
-                        ['/jadwal-dokter/index2'],
-                        ['class' => 'btn btn-light fw-semibold'],
-                    ) ?>
-                    <?= Html::a(
                         $isGuest ? 'Masuk / Daftar Pasien' : 'Buka Portal Saya',
                         [$isGuest ? '/site/login' : '/portal/antrean'],
                         ['class' => 'btn btn-outline-light fw-semibold'],

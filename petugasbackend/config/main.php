@@ -18,6 +18,9 @@ return [
     'bootstrap' => ['log'],
     'modules' => [],
     'components' => [
+        'assetManager' => [
+            'appendTimestamp' => true,
+        ],
         'request' => [
             'cookieValidationKey' => '$2y$13$U2aQCahTJrj9pIMDM.',  
             'csrfParam' => '_csrf-petugasBackend',

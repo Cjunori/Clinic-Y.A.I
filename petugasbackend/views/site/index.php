@@ -3,7 +3,6 @@
 declare(strict_types=1);
 
 use common\models\Reservasi;
-use yii\helpers\Html;
 
 /** @var yii\web\View $this */
 /** @var int $antreanHariIni */
@@ -15,34 +14,19 @@ use yii\helpers\Html;
 /** @var string $q */
 
 $this->title = 'Beranda Petugas Pendaftaran - Y.A.I KLINIK';
-$namaPetugas = Yii::$app->user->identity?->nama ?? 'Petugas Pendaftaran';
 ?>
-<div class="site-index">
-    <!-- Banner Beranda Petugas Pendaftaran -->
-    <div class="dashboard-banner text-white rounded-4 p-4 p-lg-5 mb-4">
-        <div class="row align-items-center">
-            <div class="col-lg-8 position-relative">
-                <div class="small text-uppercase fw-semibold opacity-75 mb-1">Portal Petugas Pendaftaran</div>
-                <h1 class="fw-bold mb-2">Selamat datang, <?= Html::encode($namaPetugas) ?></h1>
-                <p class="opacity-75 mb-0">
-                    Kelola check-in antrean pasien reservasi online, pemanggilan antrean, dan pendaftaran pasien walk-in Y.A.I KLINIK.
-                </p>
-            </div>
-            <div class="col-lg-4 text-lg-end mt-3 mt-lg-0 position-relative">
-                <?= Html::img(
-                    Yii::getAlias('@web/images/logo-yai-klinik.svg'),
-                    [
-                        'alt' => 'Y.A.I KLINIK',
-                        'height' => 56,
-                        'class' => 'rounded-3 shadow-sm',
-                    ],
-                ) ?>
-            </div>
+<div class="site-index pt-4">
+    <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-5">
+        <div>
+            <h1 class="h3 fw-bold mb-1">Loket Check-In &amp; Manajemen Antrean</h1>
+            <p class="text-body-secondary small mb-0">
+                Kelola check-in antrean pasien reservasi online, pemanggilan antrean, dan pendaftaran pasien walk-in Y.A.I KLINIK.
+            </p>
         </div>
     </div>
 
     <!-- Ringkasan Antrean & Check-In Hari Ini -->
-    <div class="row g-3 mb-4">
+    <div class="row g-3 mb-5">
         <div class="col-md-4">
             <div class="card yai-card p-3">
                 <div class="small text-body-secondary">Total Antrean Hari Ini</div>

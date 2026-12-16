@@ -16,6 +16,9 @@ return [
     'bootstrap' => ['log'],
     'controllerNamespace' => 'pasienBackend\controllers',
     'components' => [
+        'assetManager' => [
+            'appendTimestamp' => true,
+        ],
         'request' => [
         'cookieValidationKey' => '$2y$13$U2aQCahTJrj9pIMDMg',     
         'csrfParam' => '_csrf-pasienBackend',

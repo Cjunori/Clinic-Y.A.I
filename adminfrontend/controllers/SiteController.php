@@ -73,7 +73,7 @@ class SiteController extends Controller
             return $this->goHome();
         }
 
-        $model = new \common\models\LoginForm();
+        $model = new \common\models\AdminLoginForm();
         if ($model->load(Yii::$app->request->post()) && $model->login()) {
             return $this->goBack();
         }

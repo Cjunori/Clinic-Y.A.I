@@ -281,6 +281,24 @@ public static function resolvePrefixPoli(string $namaPoli): string
     }
 
     /**
+     * Mengembalikan nomor antrean terformat (mis. B-001).
+     */
+    public function getNomorAntreanFormatted(): string
+    {
+        $namaPoli = $this->jadwal->layanan->poli->nama_poli ?? '';
+
+        return self::formatKodeAntrian((string) $namaPoli, (int) $this->nomor_antrian);
+    }
+
+    /**
+     * Apakah reservasi masih dapat diubah atau dibatalkan oleh pasien.
+     */
+    public function isEditableByPatient(): bool
+    {
+        return in_array($this->status, [self::STATUS_TERJADWAL, self::STATUS_MENUNGGU], true);
+    }
+
+    /**
      * Mengambil daftar reservasi/antrean untuk loket petugas berdasarkan filter tanggal dan kata kunci.
      *
      * @return self[]

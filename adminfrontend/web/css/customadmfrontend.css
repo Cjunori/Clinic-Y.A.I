@@ -134,3 +134,41 @@
 .site-resend-verification-email a:hover {
     color: #0369a1;
 }
+
+[data-bs-theme="dark"] .pendaftaran-page,
+[data-bs-theme="dark"] .pendaftaran-login {
+    color: var(--bs-body-color);
+}
+
+[data-bs-theme="dark"] .pendaftaran-hero {
+    background: linear-gradient(135deg, #0c2d48 0%, #162436 100%);
+    border-color: #1e4976;
+}
+
+[data-bs-theme="dark"] .pendaftaran-hero h1 {
+    color: #7dd3fc;
+}
+
+[data-bs-theme="dark"] .pendaftaran-hero p {
+    color: #bae6fd;
+}
+
+[data-bs-theme="dark"] .pendaftaran-card {
+    background-color: var(--bs-body-bg);
+    border-color: var(--bs-border-color);
+}
+
+[data-bs-theme="dark"] .pendaftaran-card h3 {
+    color: #7dd3fc;
+}
+
+[data-bs-theme="dark"] .pendaftaran-card p {
+    color: var(--bs-secondary-color);
+}
+
+[data-bs-theme="dark"] .site-login a,
+[data-bs-theme="dark"] .site-signup a,
+[data-bs-theme="dark"] .site-request-password-reset a,
+[data-bs-theme="dark"] .site-resend-verification-email a {
+    color: #38bdf8;
+}
