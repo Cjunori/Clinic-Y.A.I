@@ -7,7 +7,6 @@ declare(strict_types=1);
 use dokterfrontend\assets\AppAsset;
 
 AppAsset::register($this);
-
 $this->registerCsrfMetaTags();
 $this->registerMetaTag(
     ['charset' => Yii::$app->charset],

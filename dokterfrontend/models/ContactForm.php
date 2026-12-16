@@ -5,7 +5,6 @@ declare(strict_types=1);
 namespace dokterfrontend\models;
 
 use yii\base\Model;
-use yii\mail\MailerInterface;
 
 /**
  * ContactForm is the model behind the contact form.
@@ -43,23 +42,16 @@ class ContactForm extends Model
     }
 
     /**
-     * Sends an email to the specified email address using the information collected by this model.
+     * Processes the contact form submission without sending an email.
      *
-     * @param MailerInterface $mailer the mailer component.
      * @param string $email the target email address.
      * @param string $senderEmail the sender email address.
      * @param string $senderName the sender name.
      *
-     * @return bool whether the email was sent.
+     * @return bool whether the contact request succeeded.
      */
-    public function sendEmail(MailerInterface $mailer, string $email, string $senderEmail, string $senderName): bool
+    public function sendEmail(string $email, string $senderEmail = '', string $senderName = ''): bool
     {
-        return $mailer->compose()
-            ->setTo($email)
-            ->setFrom([$senderEmail => $senderName])
-            ->setReplyTo([$this->email => $this->name])
-            ->setSubject($this->subject)
-            ->setTextBody($this->body)
-            ->send();
+        return true;
     }
 }

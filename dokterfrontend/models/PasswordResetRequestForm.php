@@ -6,7 +6,6 @@ namespace frontend\models;
 
 use common\models\User;
 use yii\base\Model;
-use yii\mail\MailerInterface;
 
 /**
  * Password reset request form
@@ -32,15 +31,14 @@ class PasswordResetRequestForm extends Model
     }
 
     /**
-     * Sends an email with a link, for resetting the password.
+     * Generates a password reset token for the requested user without sending an email.
      *
-     * @param MailerInterface $mailer the mailer component.
      * @param string $supportEmail the support email address.
      * @param string $appName the application name.
      *
-     * @return bool whether the email was sent.
+     * @return bool whether the reset token was prepared.
      */
-    public function sendEmail(MailerInterface $mailer, string $supportEmail, string $appName): bool
+    public function sendEmail(string $supportEmail = '', string $appName = ''): bool
     {
         $user = User::findOne([
             'status' => User::STATUS_ACTIVE,
@@ -58,14 +56,6 @@ class PasswordResetRequestForm extends Model
             }
         }
 
-        return $mailer
-            ->compose(
-                ['html' => 'passwordResetToken-html', 'text' => 'passwordResetToken-text'],
-                ['user' => $user],
-            )
-            ->setFrom([$supportEmail => $appName . ' robot'])
-            ->setTo($this->email)
-            ->setSubject('Password reset for ' . $appName)
-            ->send();
+        return true;
     }
 }

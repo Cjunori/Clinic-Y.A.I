@@ -6,7 +6,6 @@ namespace frontend\models;
 
 use common\models\User;
 use yii\base\Model;
-use yii\mail\MailerInterface;
 
 class ResendVerificationEmailForm extends Model
 {
@@ -29,33 +28,20 @@ class ResendVerificationEmailForm extends Model
     }
 
     /**
-     * Sends confirmation email to user.
+     * Validates that an inactive user exists without sending an email.
      *
-     * @param MailerInterface $mailer the mailer component.
      * @param string $supportEmail the support email address.
      * @param string $appName the application name.
      *
-     * @return bool whether the email was sent.
+     * @return bool whether an inactive user was found.
      */
-    public function sendEmail(MailerInterface $mailer, string $supportEmail, string $appName): bool
+    public function sendEmail(string $supportEmail = '', string $appName = ''): bool
     {
         $user = User::findOne([
             'email' => $this->email,
             'status' => User::STATUS_INACTIVE,
         ]);
 
-        if ($user === null) {
-            return false;
-        }
-
-        return $mailer
-            ->compose(
-                ['html' => 'emailVerify-html', 'text' => 'emailVerify-text'],
-                ['user' => $user],
-            )
-            ->setFrom([$supportEmail => $appName . ' robot'])
-            ->setTo($this->email)
-            ->setSubject('Account registration at ' . $appName)
-            ->send();
+        return $user !== null;
     }
 }

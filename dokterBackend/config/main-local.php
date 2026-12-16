@@ -3,15 +3,6 @@
 declare(strict_types=1);
 
 return [
-    'container' => [
-        'singletons' => [
-            \yii\mail\MailerInterface::class => [
-                'class' => \yii\symfonymailer\Mailer::class,
-                'viewPath' => '@common/mail',
-                'useFileTransport' => true,
-            ],
-        ],
-    ],
     'components' => [
         'db' => [
             'class' => \yii\db\Connection::class,
@@ -20,7 +11,6 @@ return [
             'password' => getenv('YII_DB_PASSWORD') ?: '',
             'charset' => 'utf8mb4',
         ],
-        'mailer' => \yii\mail\MailerInterface::class,
     ],
 ];
     

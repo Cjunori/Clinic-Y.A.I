@@ -11,7 +11,6 @@
     <file>dokterBackend/models</file>
     <file>dokterBackend/views</file>
     <file>common/fixtures</file>
-    <file>common/mail</file>
     <file>common/models</file>
     <file>common/widgets</file>
 </ruleset>

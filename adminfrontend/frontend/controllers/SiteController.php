@@ -16,7 +16,6 @@ use yii\base\InvalidArgumentException;
 use yii\captcha\CaptchaAction;
 use yii\filters\AccessControl;
 use yii\filters\VerbFilter;
-use yii\mail\MailerInterface;
 use yii\web\BadRequestHttpException;
 use yii\web\Controller;
 use yii\web\ErrorAction;
@@ -27,15 +26,6 @@ use yii\web\Response;
  */
 class SiteController extends Controller
 {
-    public function __construct(
-        $id,
-        $module,
-        private readonly MailerInterface $mailer,
-        $config = [],
-    ) {
-        parent::__construct($id, $module, $config);
-    }
-
     /**
      * {@inheritdoc}
      */
@@ -140,7 +130,6 @@ class SiteController extends Controller
 
         if ($model->load(Yii::$app->request->post()) && $model->validate()) {
             $sent = $model->sendEmail(
-                $this->mailer,
                 Yii::$app->params['adminEmail'],
                 Yii::$app->params['senderEmail'],
                 Yii::$app->params['senderName'],
@@ -180,7 +169,6 @@ class SiteController extends Controller
         $model = new SignupForm();
 
         $signed = $model->load(Yii::$app->request->post()) && $model->signup(
-            $this->mailer,
             Yii::$app->params['supportEmail'],
             Yii::$app->name,
         );
@@ -206,7 +194,6 @@ class SiteController extends Controller
 
         if ($model->load(Yii::$app->request->post()) && $model->validate()) {
             $sent = $model->sendEmail(
-                $this->mailer,
                 Yii::$app->params['supportEmail'],
                 Yii::$app->name,
             );
@@ -286,7 +273,6 @@ class SiteController extends Controller
 
         if ($model->load(Yii::$app->request->post()) && $model->validate()) {
             $sent = $model->sendEmail(
-                $this->mailer,
                 Yii::$app->params['supportEmail'],
                 Yii::$app->name,
             );

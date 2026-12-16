@@ -9,7 +9,6 @@ use common\fixtures\UserFixture;
 use frontend\models\ResendVerificationEmailForm;
 use frontend\tests\Support\UnitTester;
 use Yii;
-use yii\mail\MessageInterface;
 
 final class ResendVerificationEmailFormTest extends Unit
 {
@@ -78,20 +77,7 @@ final class ResendVerificationEmailFormTest extends Unit
             ->true();
         verify($model->hasErrors())
             ->false();
-        verify($model->sendEmail(Yii::$app->mailer, Yii::$app->params['supportEmail'], Yii::$app->name))
+        verify($model->sendEmail(Yii::$app->params['supportEmail'], Yii::$app->name))
             ->true();
-
-        $this->tester->seeEmailIsSent();
-        $mail = $this->tester->grabLastSentEmail();
-
-        verify($mail)->instanceOf(MessageInterface::class);
-        verify($mail->getTo())
-            ->arrayHasKey('test@mail.com');
-        verify($mail->getFrom())
-            ->arrayHasKey(Yii::$app->params['supportEmail']);
-        verify($mail->getSubject())
-            ->equals('Account registration at ' . Yii::$app->name);
-        verify($mail->toString())
-            ->stringContainsString('4ch0qbfhvWwkcuWqjN8SWRq72SOw1KYT_1548675330');
     }
 }

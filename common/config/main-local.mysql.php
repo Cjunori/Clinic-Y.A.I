@@ -7,15 +7,6 @@ declare(strict_types=1);
  * Salin file ini menjadi main-local.php jika ingin menggunakan MySQL.
  */
 return [
-    'container' => [
-        'singletons' => [
-            \yii\mail\MailerInterface::class => [
-                'class' => \yii\symfonymailer\Mailer::class,
-                'viewPath' => '@common/mail',
-                'useFileTransport' => true,
-            ],
-        ],
-    ],
     'components' => [
         'db' => [
             'class' => \yii\db\Connection::class,
@@ -24,6 +15,5 @@ return [
             'password' => '',
             'charset' => 'utf8mb4',
         ],
-        'mailer' => \yii\mail\MailerInterface::class,
     ],
 ];

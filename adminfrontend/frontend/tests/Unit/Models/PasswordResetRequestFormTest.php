@@ -10,7 +10,6 @@ use common\models\User;
 use frontend\models\PasswordResetRequestForm;
 use frontend\tests\Support\UnitTester;
 use Yii;
-use yii\mail\MessageInterface;
 
 final class PasswordResetRequestFormTest extends Unit
 {
@@ -33,7 +32,7 @@ final class PasswordResetRequestFormTest extends Unit
 
         $model->email = 'not-existing-email@example.com';
 
-        verify($model->sendEmail(Yii::$app->mailer, Yii::$app->params['supportEmail'], Yii::$app->name))
+        verify($model->sendEmail(Yii::$app->params['supportEmail'], Yii::$app->name))
             ->false();
     }
 
@@ -45,7 +44,7 @@ final class PasswordResetRequestFormTest extends Unit
 
         $model->email = $user['email'];
 
-        verify($model->sendEmail(Yii::$app->mailer, Yii::$app->params['supportEmail'], Yii::$app->name))
+        verify($model->sendEmail(Yii::$app->params['supportEmail'], Yii::$app->name))
             ->false();
     }
 
@@ -59,18 +58,9 @@ final class PasswordResetRequestFormTest extends Unit
 
         $user = User::findOne(['password_reset_token' => $userFixture['password_reset_token']]);
 
-        verify($model->sendEmail(Yii::$app->mailer, Yii::$app->params['supportEmail'], Yii::$app->name))
+        verify($model->sendEmail(Yii::$app->params['supportEmail'], Yii::$app->name))
             ->notEmpty();
         verify($user->password_reset_token)
             ->notEmpty();
-
-        $emailMessage = $this->tester->grabLastSentEmail();
-
-        verify($emailMessage)
-            ->instanceOf(MessageInterface::class);
-        verify($emailMessage->getTo())
-            ->arrayHasKey($model->email);
-        verify($emailMessage->getFrom())
-            ->arrayHasKey(Yii::$app->params['supportEmail']);
     }
 }

@@ -7,7 +7,6 @@ namespace dokterfrontend\models;
 use common\models\User;
 use Yii;
 use yii\base\Model;
-use yii\mail\MailerInterface;
 
 /**
  * Signup form
@@ -42,13 +41,12 @@ class SignupForm extends Model
     /**
      * Signs user up.
      *
-     * @param MailerInterface $mailer the mailer component.
      * @param string $supportEmail the support email address.
      * @param string $appName the application name.
      *
-     * @return bool|null whether the creating new account was successful and email was sent.
+     * @return bool|null whether creating the new account was successful.
      */
-    public function signup(MailerInterface $mailer, string $supportEmail, string $appName): bool|null
+    public function signup(string $supportEmail = '', string $appName = ''): bool|null
     {
         if (!$this->validate()) {
             return null;
@@ -63,29 +61,6 @@ class SignupForm extends Model
         $user->generateAuthKey();
         $user->generateEmailVerificationToken();
 
-        return $user->save() && $this->sendEmail($mailer, $user, $supportEmail, $appName);
-    }
-
-    /**
-     * Sends confirmation email to user.
-     *
-     * @param MailerInterface $mailer the mailer component.
-     * @param User $user user model to which the email should be sent.
-     * @param string $supportEmail the support email address.
-     * @param string $appName the application name.
-     *
-     * @return bool whether the email was sent.
-     */
-    protected function sendEmail(MailerInterface $mailer, User $user, string $supportEmail, string $appName): bool
-    {
-        return $mailer
-            ->compose(
-                ['html' => 'emailVerify-html', 'text' => 'emailVerify-text'],
-                ['user' => $user],
-            )
-            ->setFrom([$supportEmail => $appName . ' robot'])
-            ->setTo($this->email)
-            ->setSubject('Account registration at ' . $appName)
-            ->send();
+        return $user->save();
     }
 }

@@ -66,7 +66,6 @@ final class ResendVerificationEmailCest
     public function checkSendSuccessfully(FunctionalTester $I): void
     {
         $I->submitForm($this->formId, $this->formParams('test@mail.com'));
-        $I->canSeeEmailIsSent();
         $I->seeRecord(
             User::class, 
             [

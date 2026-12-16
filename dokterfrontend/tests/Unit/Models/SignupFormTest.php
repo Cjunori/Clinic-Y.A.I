@@ -10,7 +10,6 @@ use common\models\User;
 use frontend\models\SignupForm;
 use frontend\tests\Support\UnitTester;
 use Yii;
-use yii\mail\MessageInterface;
 
 final class SignupFormTest extends Unit
 {
@@ -37,7 +36,7 @@ final class SignupFormTest extends Unit
             ],
         );
 
-        $user = $model->signup(Yii::$app->mailer, Yii::$app->params['supportEmail'], Yii::$app->name);
+        $user = $model->signup(Yii::$app->params['supportEmail'], Yii::$app->name);
 
         verify($user)->notEmpty();
 
@@ -50,20 +49,6 @@ final class SignupFormTest extends Unit
                 'status' => User::STATUS_INACTIVE,
             ],
         );
-
-        $this->tester->seeEmailIsSent();
-        $mail = $this->tester->grabLastSentEmail();
-
-        verify($mail)
-            ->instanceOf(MessageInterface::class);
-        verify($mail->getTo())
-            ->arrayHasKey('some_email@example.com');
-        verify($mail->getFrom())
-            ->arrayHasKey(Yii::$app->params['supportEmail']);
-        verify($mail->getSubject())
-            ->equals('Account registration at ' . Yii::$app->name);
-        verify($mail->toString())
-            ->stringContainsString($user->verification_token);
     }
 
     public function testNotCorrectSignup(): void
@@ -76,7 +61,7 @@ final class SignupFormTest extends Unit
             ],
         );
 
-        verify($model->signup(Yii::$app->mailer, Yii::$app->params['supportEmail'], Yii::$app->name))
+        verify($model->signup(Yii::$app->params['supportEmail'], Yii::$app->name))
             ->empty();
         verify($model->getErrors('username'))
             ->notEmpty();
