@@ -6,7 +6,7 @@ namespace common\tests\Unit\Models;
 
 use Codeception\Test\Unit;
 use common\fixtures\UserFixture;
-use common\models\LoginForm;
+use common\models\AdminLoginForm;
 use common\tests\Support\UnitTester;
 use Yii;
 
@@ -25,7 +25,7 @@ final class LoginFormTest extends Unit
 
     public function testLoginNoUser(): void
     {
-        $model = new LoginForm(
+        $model = new AdminLoginForm(
             [
                 'username' => 'not_existing_username',
                 'password' => 'not_existing_password',
@@ -40,7 +40,7 @@ final class LoginFormTest extends Unit
 
     public function testLoginWrongPassword(): void
     {
-        $model = new LoginForm(
+        $model = new AdminLoginForm(
             [
                 'username' => 'bayer.hudson',
                 'password' => 'wrong_password',
@@ -57,7 +57,7 @@ final class LoginFormTest extends Unit
 
     public function testLoginCorrect(): void
     {
-        $model = new LoginForm(
+        $model = new AdminLoginForm(
             [
                 'username' => 'bayer.hudson',
                 'password' => 'password_0',

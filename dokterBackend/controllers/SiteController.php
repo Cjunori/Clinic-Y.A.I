@@ -6,7 +6,7 @@ namespace dokterBackend\controllers;
 
 use common\models\Dokter;
 use common\models\JadwalDokter;
-use common\models\LoginForm;
+use common\models\DokterLoginForm;
 use common\models\Reservasi;
 use common\models\User;
 use Yii;
@@ -151,7 +151,7 @@ class SiteController extends Controller
 
         $this->layout = 'blank';
 
-        $model = new LoginForm();
+        $model = new DokterLoginForm();
         if ($model->load(Yii::$app->request->post()) && $model->login()) {
             return $this->goBack();
         }
