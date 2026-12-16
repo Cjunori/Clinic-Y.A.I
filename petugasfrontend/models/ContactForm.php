@@ -44,4 +44,4 @@ class ContactForm extends Model
             ->send();
     }
 }
-</div>
+

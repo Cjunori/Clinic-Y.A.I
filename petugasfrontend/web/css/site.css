@@ -1,3 +1,11 @@
+body {
+    background-color: #F0F9FF;
+}
+
+[data-bs-theme="dark"] body {
+    background-color: var(--bs-body-bg);
+}
+
 main > .container {
     padding: 70px 15px 20px;
     display: flex;
@@ -75,18 +83,17 @@ a.desc:after {
     color: var(--bs-navbar-hover-color);
 }
 
-
-
 /* footer logo: light logo by default (light bg-body-tertiary), dark logo for dark theme */
 .footer-logo-dark { display: none; }
 
 [data-bs-theme="dark"] .footer-logo-light { display: none; }
 [data-bs-theme="dark"] .footer-logo-dark  { display: inline-block; }
 
-/* Yii brand button */
+/* Sky blue brand button */
 .btn-yii {
-    background: linear-gradient(135deg, #40B3D8, #3a9cbd);
+    background: linear-gradient(135deg, #38BDF8, #0284C7);
     border: none;
+    color: #fff;
     font-weight: 600;
     letter-spacing: .02em;
     transition: opacity .2s, transform .1s;
@@ -94,6 +101,7 @@ a.desc:after {
 
 .btn-yii:hover {
     opacity: .9;
+    color: #fff;
     transform: translateY(-1px);
 }
 
@@ -128,8 +136,8 @@ a.desc:after {
 }
 
 .form-card .input-group:focus-within {
-    border-color: var(--bs-primary);
-    box-shadow: 0 0 0 .25rem rgba(var(--bs-primary-rgb), .25);
+    border-color: #0EA5E9;
+    box-shadow: 0 0 0 .25rem rgba(14, 165, 233, .25);
 }
 
 /* validation styles for browsers that support :has() */
@@ -194,8 +202,8 @@ a.desc:after {
 }
 
 .login-split-card .input-group:focus-within {
-    border-color: var(--bs-primary);
-    box-shadow: 0 0 0 .25rem rgba(var(--bs-primary-rgb), .25);
+    border-color: #0EA5E9;
+    box-shadow: 0 0 0 .25rem rgba(14, 165, 233, .25);
 }
 
 /* validation styles for login split card (browsers with :has()) */
@@ -235,8 +243,8 @@ a.desc:after {
 /* login split card */
 .login-split-card {
     border-radius: 1rem;
-    box-shadow: 0 4px 24px rgba(0, 0, 0, .10);
-    background-color: var(--bs-gray-100);
+    box-shadow: 0 4px 24px rgba(14, 165, 233, .12);
+    background-color: #FFFFFF;
     width: 100%;
     max-width: 900px;
 }
@@ -255,7 +263,7 @@ a.desc:after {
 }
 
 .login-brand-panel {
-    background: linear-gradient(135deg, #40B3D8 0%, #3a9cbd 40%, #83C933 100%);
+    background: linear-gradient(135deg, #7DD3FC 0%, #0EA5E9 50%, #0369A1 100%);
     position: relative;
     min-height: 480px;
 }
@@ -265,14 +273,15 @@ a.desc:after {
     position: absolute;
     inset: 0;
     background:
-        radial-gradient(circle at 20% 80%, rgba(241, 138, 42, .25) 0%, transparent 50%),
-        radial-gradient(circle at 80% 20%, rgba(131, 201, 51, .2) 0%, transparent 40%);
+        radial-gradient(circle at 20% 80%, rgba(186, 230, 253, .35) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(56, 189, 248, .25) 0%, transparent 40%);
     pointer-events: none;
 }
 
 .login-btn {
-    background: linear-gradient(135deg, #40B3D8, #3a9cbd);
+    background: linear-gradient(135deg, #38BDF8, #0284C7);
     border: none;
+    color: #fff;
     font-weight: 600;
     letter-spacing: .02em;
     transition: opacity .2s, transform .1s;
@@ -280,6 +289,7 @@ a.desc:after {
 
 .login-btn:hover {
     opacity: .9;
+    color: #fff;
     transform: translateY(-1px);
 }
 
@@ -305,12 +315,14 @@ a.desc:after {
 /* form cards */
 .form-card {
     border-radius: 1rem;
-    box-shadow: 0 4px 24px rgba(0, 0, 0, .10);
+    box-shadow: 0 4px 24px rgba(14, 165, 233, .12);
+    background-color: #FFFFFF;
 }
 
 /* dark mode: elevate form cards against dark background */
 [data-bs-theme="dark"] .form-card {
     box-shadow: 0 0 0 1px var(--bs-border-color), 0 4px 24px rgba(0, 0, 0, .4);
+    background-color: var(--bs-body-bg);
 }
 
 /* captcha: blend with card background */
@@ -367,7 +379,7 @@ a.desc:after {
 
 /* hero banner */
 .hero-banner {
-    background: linear-gradient(135deg, #83C933 0%, #3a9cbd 40%, #40B3D8 100%);
+    background: linear-gradient(135deg, #7DD3FC 0%, #0EA5E9 50%, #0284C7 100%);
     position: relative;
 }
 
@@ -389,9 +401,9 @@ a.desc:after {
     inset: 0;
     border-radius: inherit;
     background:
-        radial-gradient(circle at 15% 85%, rgba(241, 138, 42, .3) 0%, transparent 45%),
-        radial-gradient(circle at 85% 15%, rgba(131, 201, 51, .25) 0%, transparent 40%),
-        radial-gradient(ellipse at 50% 50%, rgba(64, 179, 216, .15) 0%, transparent 60%);
+        radial-gradient(circle at 15% 85%, rgba(224, 242, 254, .35) 0%, transparent 45%),
+        radial-gradient(circle at 85% 15%, rgba(56, 189, 248, .3) 0%, transparent 40%),
+        radial-gradient(ellipse at 50% 50%, rgba(14, 165, 233, .2) 0%, transparent 60%);
     pointer-events: none;
 }
 
@@ -402,7 +414,7 @@ a.desc:after {
 
 .extension-card:hover {
     transform: translateY(-3px);
-    box-shadow: 0 8px 24px rgba(0, 0, 0, .12) !important;
+    box-shadow: 0 8px 24px rgba(14, 165, 233, .16) !important;
 }
 
 .extension-icon {
