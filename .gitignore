@@ -44,3 +44,23 @@ composer.lock
 /dokterBackend/web/index-test.php
 /dokterBackend/web/robots.txt
 
+/dokterfrontend/web/index-test.php
+/dokterfrontend/web/robots.txt
+
+/pasienBackend/web/index-test.php
+/pasienBackend/web/robots.txt
+
+/pasienfrontend/web/index-test.php
+/pasienfrontend/web/robots.txt
+
+/adminKlinik/web/index-test.php
+/adminKlinik/web/robots.txt
+
+/adminfrontend/web/index-test.php
+/adminfrontend/web/robots.txt
+
+/petugasbackend/web/index-test.php
+/petugasbackend/web/robots.txt
+
+/petugasfrontend/web/index-test.php
+/petugasfrontend/web/robots.txt
