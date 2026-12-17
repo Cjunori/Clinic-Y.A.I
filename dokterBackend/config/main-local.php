@@ -1,16 +1,25 @@
 <?php
 
-declare(strict_types=1);
-
-return [
+$config = [
     'components' => [
-        'db' => [
-            'class' => \yii\db\Connection::class,
-            'dsn' => getenv('YII_DB_DSN') ?: 'mysql:host=127.0.0.1;dbname=yai_klinik',
-            'username' => getenv('YII_DB_USERNAME') ?: 'root',
-            'password' => getenv('YII_DB_PASSWORD') ?: '',
-            'charset' => 'utf8mb4',
+        'request' => [
+            // !!! insert a secret key in the following (if it is empty) - this is required by cookie validation
+            'cookieValidationKey' => 'EfYex7oaEaWd4O7rn6fQ-EDgeCGwm8oo',
         ],
     ],
 ];
-    
+
+if (YII_ENV_DEV) {
+    // configuration adjustments for 'dev' environment
+    $config['bootstrap'][] = 'debug';
+    $config['modules']['debug'] = [
+        'class' => \yii\debug\Module::class,
+    ];
+
+    $config['bootstrap'][] = 'gii';
+    $config['modules']['gii'] = [
+        'class' => \yii\gii\Module::class,
+    ];
+}
+
+return $config;

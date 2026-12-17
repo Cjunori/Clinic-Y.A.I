@@ -8,6 +8,7 @@ parameters:
         - dokterBackend/views
         - dokterBackend/tests/Functional
         - dokterBackend/tests/Unit
+        - common/mail
         - common/models
         - common/widgets
         - common/tests/Unit

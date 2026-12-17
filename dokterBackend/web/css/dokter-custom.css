@@ -86,3 +86,21 @@
 .site-resend-verification-email .dokter-btn + .dokter-btn {
     margin-left: 8px;
 }
+
+[data-bs-theme="dark"] .dokter-hero {
+    background-color: #0f2537;
+    border-color: #1e4976;
+}
+
+[data-bs-theme="dark"] .dokter-hero h1 {
+    color: #93c5fd;
+}
+
+[data-bs-theme="dark"] .dokter-card {
+    background: var(--bs-body-bg);
+    border-color: var(--bs-border-color);
+}
+
+[data-bs-theme="dark"] .dokter-card p {
+    color: var(--bs-secondary-color);
+}

@@ -66,6 +66,19 @@ class Reservasi extends ActiveRecord
             [['jenis_pendaftaran'], 'in', 'range' => array_keys(self::optsJenisPendaftaran())],
             [['status'], 'default', 'value' => self::STATUS_TERJADWAL],
             [['status'], 'in', 'range' => array_keys(self::optsStatus())],
+
+
+            [['keluhan', 'waktu_check_in', 'waktu_dipanggil', 'waktu_selesai', 'dibuat_oleh'], 'default', 'value' => null],
+            [['jenis_pendaftaran'], 'default', 'value' => self::JENIS_ONLINE],
+            [['status'], 'default', 'value' => self::STATUS_TERJADWAL],
+            [['kode_antrian', 'nomor_antrian', 'nik', 'id_jadwal'], 'required', 'message' => '{attribute} wajib diisi.'],
+            [['nomor_antrian', 'nik', 'id_jadwal', 'dibuat_oleh'], 'integer'],
+            [['keluhan'], 'string'],
+            [['keluhan'], 'trim'],
+            [['waktu_check_in', 'waktu_dipanggil', 'waktu_selesai', 'dibuat_pada', 'diubah_pada'], 'safe'],
+            [['kode_antrian'], 'string', 'max' => 32],
+            ['jenis_pendaftaran', 'in', 'range' => array_keys(self::optsJenisPendaftaran())],
+            ['status', 'in', 'range' => array_keys(self::optsStatus())],
             [
                 ['nik'],
                 'exist',
@@ -225,4 +238,103 @@ class Reservasi extends ActiveRecord
         $date = \DateTimeImmutable::createFromFormat('!Y-m-d', $tanggal);
         return $date !== false && $date->format('Y-m-d') === $tanggal ? $tanggal : date('Y-m-d');
     }
+public static function resolvePrefixPoli(string $namaPoli): string
+    {
+        $lower = strtolower($namaPoli);
+        if (str_contains($lower, 'dalam') || str_contains($lower, 'mcu') || str_contains($lower, 'check')) {
+            return 'A';
+        }
+        if (str_contains($lower, 'umum') || str_contains($lower, 'vaksin')) {
+            return 'B';
+        }
+        if (str_contains($lower, 'gigi')) {
+            return 'C';
+        }
+        if (str_contains($lower, 'anak')) {
+            return 'D';
+        }
+
+        return 'K';
+    }
+
+    /**
+     * Menghitung nomor antrean berikutnya pada tanggal jadwal tertentu.
+     */
+    public static function generateNomorAntrianBerikutnya(string $tanggal): int
+    {
+        $max = (int) static::find()
+            ->alias('r')
+            ->innerJoin('{{%jadwal_dokter}} jd', 'jd.id_jadwal = r.id_jadwal')
+            ->where(['jd.tanggal' => $tanggal])
+            ->max('r.nomor_antrian');
+
+        return $max + 1;
+    }
+
+    /**
+     * Membentuk kode antrean (mis. B-001) dari nama poli dan nomor urut.
+     */
+    public static function formatKodeAntrian(string $namaPoli, int $nomor): string
+    {
+        $prefix = self::resolvePrefixPoli($namaPoli);
+        return $prefix . '-' . str_pad((string) $nomor, 3, '0', STR_PAD_LEFT);
+    }
+
+    /**
+     * Mengembalikan nomor antrean terformat (mis. B-001).
+     */
+    public function getNomorAntreanFormatted(): string
+    {
+        $namaPoli = $this->jadwal->layanan->poli->nama_poli ?? '';
+
+        return self::formatKodeAntrian((string) $namaPoli, (int) $this->nomor_antrian);
+    }
+
+    /**
+     * Apakah reservasi masih dapat diubah atau dibatalkan oleh pasien.
+     */
+    public function isEditableByPatient(): bool
+    {
+        return in_array($this->status, [self::STATUS_TERJADWAL, self::STATUS_MENUNGGU], true);
+    }
+
+    /**
+     * Mengambil daftar reservasi/antrean untuk loket petugas berdasarkan filter tanggal dan kata kunci.
+     *
+     * @return self[]
+     */
+
+    public static function cariUntukLoket(string $tanggalFilter, bool $tampilkanSemua, string $search): array
+    {
+        $query = static::find()
+            ->alias('r')
+            ->joinWith([
+                'pasien.user upas',
+                'jadwal jd',
+                'jadwal.dokter.user udok',
+                'jadwal.layanan.poli p',
+            ])
+            ->orderBy([
+                'jd.tanggal' => SORT_DESC,
+                'r.nomor_antrian' => SORT_ASC,
+                'r.id_reservasi' => SORT_DESC,
+            ]);
+
+        if (!$tampilkanSemua && $tanggalFilter !== '') {
+            $query->andWhere(['jd.tanggal' => $tanggalFilter]);
+        }
+
+        if ($search !== '') {
+            $query->andWhere([
+                'or',
+                ['like', 'r.kode_antrian', $search],
+                ['like', 'CAST(r.nik AS CHAR)', $search],
+                ['like', 'upas.username', $search],
+                ['like', 'udok.username', $search],
+            ]);
+        }
+
+        return $query->all();
+    }
+   
 }
