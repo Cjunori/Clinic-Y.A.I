@@ -1,66 +1,39 @@
 <?php
 
-declare(strict_types=1);
-
 namespace common\models;
 
 use Yii;
 use yii\base\Model;
 
-/**
- * LoginForm untuk Portal Admin Klinik Y.A.I KLINIK.
- */
 class LoginForm extends Model
 {
-    public string $email = '';
-    public string $password = '';
-    public bool $rememberMe = true;
+    public $username;
+    public $password;
+    public $rememberMe = true;
 
-    private ?User $_user = null;
+    private $_user;
 
-    /**
-     * {@inheritdoc}
-     */
-    public function rules(): array
+    public function rules()
     {
         return [
-            [['email', 'password'], 'required', 'message' => '{attribute} wajib diisi.'],
-            ['email', 'email', 'message' => 'Format alamat email tidak valid.'],
+            [['username', 'password'], 'required'],
             ['rememberMe', 'boolean'],
             ['password', 'validatePassword'],
         ];
     }
 
-    /**
-     * {@inheritdoc}
-     */
-    public function attributeLabels(): array
-    {
-        return [
-            'email' => 'Email',
-            'password' => 'Kata Sandi',
-            'rememberMe' => 'Ingat Saya',
-        ];
-    }
-
-    /**
-     * Memvalidasi kata sandi dan hak akses Admin Klinik.
-     */
-    public function validatePassword(string $attribute, ?array $params): void
+    public function validatePassword($attribute, $params)
     {
         if (!$this->hasErrors()) {
             $user = $this->getUser();
 
             if (!$user || !$user->validatePassword($this->password)) {
-                $this->addError($attribute, 'Email atau kata sandi salah. Silakan periksa kembali.');
+                $this->addError($attribute, 'Incorrect username or password.');
             }
         }
     }
 
-    /**
-     * Melakukan login user Admin Klinik.
-     */
-    public function login(): bool
+    public function login()
     {
         if ($this->validate()) {
             return Yii::$app->user->login($this->getUser(), $this->rememberMe ? 3600 * 24 * 30 : 0);
@@ -69,13 +42,10 @@ class LoginForm extends Model
         return false;
     }
 
-    /**
-     * Mengambil akun user Admin Klinik berdasarkan [[email]].
-     */
-    protected function getUser(): ?User
+    protected function getUser()
     {
         if ($this->_user === null) {
-            $this->_user = User::findByEmail($this->email, User::ROLE_ADMIN);
+            $this->_user = User::findByUsername($this->username);
         }
 
         return $this->_user;

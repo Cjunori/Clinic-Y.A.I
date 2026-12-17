@@ -103,12 +103,7 @@ class User extends ActiveRecord implements IdentityInterface
 
     public function getNoHp(): string
     {
-        return $this->pasien?->no_telp !== null ? (string) $this->pasien->no_telp : '';
-    }
-
-    public function getPasien(): ActiveQuery
-    {
-        return $this->hasOne(Pasien::class, ['id_user' => 'id']);
+        return '';
     }
 
     public function getDokter(): ActiveQuery

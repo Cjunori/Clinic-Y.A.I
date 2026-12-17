@@ -19,7 +19,7 @@ end
 
 domains = {
   frontend: 'y2aa-frontend.test',
-  backend:  'y2aa-backend.test'
+  dokterBackend:  'y2aa-backend.test'
 }
 
 config = {

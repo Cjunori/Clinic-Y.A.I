@@ -6,16 +6,12 @@
     <arg name="basepath" value="."/>
 
     <!-- directories to check -->
-    <file>backend/assets</file>
-    <file>backend/controllers</file>
-    <file>backend/models</file>
-    <file>backend/views</file>
+    <file>dokterBackend/assets</file>
+    <file>dokterBackend/controllers</file>
+    <file>dokterBackend/models</file>
+    <file>dokterBackend/views</file>
     <file>common/fixtures</file>
     <file>common/mail</file>
     <file>common/models</file>
     <file>common/widgets</file>
-    <file>frontend/assets</file>
-    <file>frontend/controllers</file>
-    <file>frontend/models</file>    
-    <file>frontend/views</file>
 </ruleset>

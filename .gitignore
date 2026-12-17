@@ -21,7 +21,6 @@ nbproject
 Thumbs.db
 
 # composer vendor dir
-/vendor
 
 # composer itself is not needed
 composer.phar
@@ -36,16 +35,12 @@ composer.lock
 /package-lock.json
 
 # phpunit itself is not needed
-phpunit.phar
+/phpunit.phar
 # local phpunit config
 /phpunit.xml
 
-# vagrant runtime
-/.vagrant
 
 # ignore generated files
+/dokterBackend/web/index-test.php
+/dokterBackend/web/robots.txt
 
-/frontend/web/index-test.php
-/frontend/web/robots.txt
-/backend/web/index-test.php
-/backend/web/robots.txt
