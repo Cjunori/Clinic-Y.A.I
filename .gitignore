@@ -41,6 +41,7 @@ composer.lock
 
 
 # ignore generated files
-/dokterBackend/web/index-test.php
-/dokterBackend/web/robots.txt
-
+/petugasbackend/web/index-test.php
+/petugasbackend/web/robots.txt
+/petugasfrontend/web/index-test.php
+/petugasfrontend/web/robots.txt
