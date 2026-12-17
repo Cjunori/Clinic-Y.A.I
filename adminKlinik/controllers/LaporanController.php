@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace adminKlinik\controllers;
 
-use common\adminKlinikModels\User;
+use common\models\User;
 use common\services\LaporanService;
 use Yii;
 use yii\filters\AccessControl;

@@ -5,7 +5,7 @@ declare(strict_types=1);
 use yii\helpers\Html;
 
 /** @var yii\web\View $this */
-/** @var common\adminKlinikModels\Dokter $model */
+/** @var common\models\Dokter $model */
 
 $this->title = 'Ubah Dokter #' . $model->id_dokter;
 $this->params['breadcrumbs'][] = ['label' => 'Dokter', 'url' => ['index2']];

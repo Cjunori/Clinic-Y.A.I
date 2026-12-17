@@ -6,7 +6,7 @@ use yii\helpers\Html;
 use yii\widgets\DetailView;
 
 /** @var yii\web\View $this */
-/** @var common\adminKlinikModels\Dokter $model */
+/** @var common\models\Dokter $model */
 
 $this->title = ($model->user->username ?? 'Dokter #' . $model->id_dokter);
 $this->params['breadcrumbs'][] = ['label' => 'Dokter', 'url' => ['index2']];

@@ -4,10 +4,10 @@ declare(strict_types=1);
 
 namespace adminKlinik\controllers;
 
-use common\adminKlinikModels\Dokter;
-use common\adminKlinikModels\JadwalDokter;
-use common\adminKlinikModels\Layanan;
-use common\adminKlinikModels\User;
+use common\models\Dokter;
+use common\models\JadwalDokter;
+use common\models\Layanan;
+use common\models\User;
 use Yii;
 use yii\filters\AccessControl;
 use yii\filters\VerbFilter;

@@ -1,5 +1,8 @@
 <?php
 
+$dbHost = getenv('MYSQLHOST') ?: 'localhost';
+$dbPort = getenv('MYSQLPORT') ?: '3306';
+$dbName = getenv('MYSQLDATABASE') ?: 'yai_klinik';
 return [
     'container' => [
         'singletons' => [
@@ -12,10 +15,10 @@ return [
     'components' => [
         'db' => [
             'class' => \yii\db\Connection::class,
-            'dsn' => 'mysql:host=localhost;dbname=yai_klinik',
-            'username' => 'root',
-            'password' => '',
-            'charset' => 'utf8',
+            'dsn' => getenv('YII_DB_DSN') ?: "mysql:host={$dbHost};port={$dbPort};dbname={$dbName}",
+            'username' => getenv('YII_DB_USERNAME') ?: (getenv('MYSQLUSER') ?: 'root'),
+            'password' => getenv('YII_DB_PASSWORD') ?: (getenv('MYSQLPASSWORD') ?: ''),
+            'charset' => 'utf8mb4',
         ],
         'mailer' => \yii\mail\MailerInterface::class,
     ],

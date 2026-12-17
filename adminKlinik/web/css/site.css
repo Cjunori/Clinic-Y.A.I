@@ -1,30 +1,5 @@
-:root {
-    --yai-white: #ffffff;
-    --yai-gray: #6c757d;
-    --yai-gray-dark: #343a40;
-    --yai-primary: #007bff;
-    --yai-success: #28a745;
-    --yai-info: #17a2b8;
-    --yai-danger: #dc3545;
-    --yai-light: #f8f9fa;
-    --yai-dark-blue: #2E5C8A;
-    --yai-light-blue: #4A90E2;
-    --yai-dark-gray: #1a1a1a;
-    --yai-gading-white: #f0f4f8;
-}
-
-body {
-    background-color: var(--yai-gading-white);
-    color: var(--yai-dark-gray);
-}
-
-[data-bs-theme="dark"] body {
-    background-color: var(--bs-body-bg);
-    color: var(--bs-body-color);
-}
-
 main > .container {
-    padding: 76px 15px 28px;
+    padding: 70px 15px 20px;
     display: flex;
     flex-direction: column;
     min-height: 100%;
@@ -33,6 +8,32 @@ main > .container {
 .not-set {
     color: var(--bs-danger);
     font-style: italic;
+}
+
+/* add sorting icons to gridview sort links */
+a.asc:after, a.desc:after {
+    content: '';
+    left: 3px;
+    display: inline-block;
+    width: 0;
+    height: 0;
+    border: solid 5px transparent;
+    margin: 4px 4px 2px 4px;
+    background: transparent;
+}
+
+a.asc:after {
+    border-bottom: solid 7px var(--bs-body-color);
+    border-top-width: 0;
+}
+
+a.desc:after {
+    border-top: solid 7px var(--bs-body-color);
+    border-bottom-width: 0;
+}
+
+.grid-view th {
+    white-space: nowrap;
 }
 
 .hint-block {
@@ -51,7 +52,7 @@ main > .container {
 
 /* Navbar Y.A.I KLINIK */
 .yai-navbar {
-    background-color: var(--yai-dark-blue) !important;
+    background-color: #2E5C8A !important;
     border-bottom: 1px solid rgba(255, 255, 255, 0.12);
 }
 
@@ -73,11 +74,13 @@ main > .container {
     color: #ffffff;
 }
 
+/* align navbar brand baseline with nav links */
 .navbar > .container,
 .navbar > .container-fluid {
-    align-items: center;
+    align-items: baseline;
 }
 
+/* style navbar logout link color, hover state, and mobile layout */
 .navbar-nav .nav-link.logout {
     color: rgba(255, 255, 255, 0.85);
 }
@@ -96,80 +99,27 @@ main > .container {
     color: #ffffff;
 }
 
-/* Card & Surface Y.A.I KLINIK */
-.yai-card {
-    background: var(--yai-white);
-    border: 1px solid rgba(46, 92, 138, 0.14);
-    border-radius: 1rem;
-}
 
-[data-bs-theme="dark"] .yai-card {
-    background: var(--bs-body-bg);
-    border-color: var(--bs-border-color);
-}
 
-.yai-stat-card {
-    background: var(--yai-gading-white);
-    border: 1px solid rgba(46, 92, 138, 0.10);
-    border-radius: 0.75rem;
-}
+/* footer logo: light logo by default (light bg-body-tertiary), dark logo for dark theme */
+.footer-logo-dark { display: none; }
 
-[data-bs-theme="dark"] .yai-stat-card {
-    background: var(--bs-tertiary-bg);
-    border-color: var(--bs-border-color);
-}
+[data-bs-theme="dark"] .footer-logo-light { display: none; }
+[data-bs-theme="dark"] .footer-logo-dark  { display: inline-block; }
 
-.btn-yai-primary {
-    background-color: var(--yai-dark-blue);
-    border-color: var(--yai-dark-blue);
-    color: #ffffff;
-    font-weight: 600;
-}
-
-.btn-yai-primary:hover {
-    background-color: var(--yai-light-blue);
-    border-color: var(--yai-light-blue);
-    color: #ffffff;
-}
-
-/* Dashboard welcome banner */
-.dashboard-banner {
-    background: linear-gradient(135deg, #2E5C8A 0%, #3a75ad 50%, #4A90E2 100%);
-    position: relative;
-}
-
-.dashboard-banner::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    border-radius: inherit;
-    background:
-        radial-gradient(circle at 80% 80%, rgba(255, 255, 255, 0.14) 0%, transparent 50%),
-        radial-gradient(circle at 20% 20%, rgba(74, 144, 226, 0.25) 0%, transparent 45%);
-    pointer-events: none;
-}
-
-/* Login split card (myProject style + Y.A.I KLINIK palette) */
-.login-split-card {
-    border-radius: 1rem;
-    box-shadow: 0 4px 24px rgba(46, 92, 138, 0.14);
-    background-color: var(--yai-white);
-    width: 100%;
-    max-width: 900px;
-}
-
+/* login inputs: seamless icon inside input (Volt style) */
 .login-split-card .input-group {
     border: var(--bs-border-width) solid var(--bs-border-color);
     border-radius: var(--bs-border-radius);
     overflow: hidden;
-    transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+    transition: border-color .15s ease-in-out, box-shadow .15s ease-in-out;
 }
 
 .login-split-card .input-group .input-group-text {
     background: transparent;
     border: 0;
     padding-left: 1rem;
-    padding-right: 0.75rem;
+    padding-right: .75rem;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -185,57 +135,256 @@ main > .container {
 }
 
 .login-split-card .input-group:focus-within {
-    border-color: var(--yai-light-blue);
-    box-shadow: 0 0 0 0.25rem rgba(74, 144, 226, 0.25);
+    border-color: var(--bs-primary);
+    box-shadow: 0 0 0 .25rem rgba(var(--bs-primary-rgb), .25);
 }
 
-.login-brand-title {
-    font-size: 1.75rem;
-    line-height: 1.3;
+/* validation styles for browsers that support :has() */
+@supports selector(.input-group:has(.is-invalid)) {
+    /* show validation errors below the input-group */
+    .login-split-card .input-group:has(.is-invalid) ~ .invalid-feedback {
+        display: block;
+        margin-top: .35rem;
+        margin-bottom: .5rem;
+    }
+
+    /* red border on input-group when invalid */
+    .login-split-card .input-group:has(.is-invalid) {
+        border-color: var(--bs-danger);
+    }
+
+    .login-split-card .input-group:has(.is-invalid):focus-within {
+        box-shadow: 0 0 0 .25rem rgba(var(--bs-danger-rgb), .25);
+    }
 }
 
-.login-brand-text {
-    font-size: 0.9rem;
+/* fallback validation styles for browsers without :has() support */
+@supports not selector(.input-group:has(.is-invalid)) {
+    .login-split-card .invalid-feedback:not(:empty) {
+        display: block;
+        margin-top: .35rem;
+        margin-bottom: .5rem;
+    }
+
+    .login-split-card .input-group .form-control.is-invalid {
+        border: var(--bs-border-width) solid var(--bs-danger);
+    }
+
+    .login-split-card .input-group .form-control.is-invalid:focus {
+        box-shadow: 0 0 0 .25rem rgba(var(--bs-danger-rgb), .25);
+    }
 }
 
+/* ==============================
+   MODERN CLINIC LOGIN DESIGN
+================================ */
+
+body {
+    background-color: #EEF5FF;
+}
+
+[data-bs-theme="dark"] body {
+    background-color: var(--bs-body-bg);
+    color: var(--bs-body-color);
+}
+
+/* Login Card */
+.login-split-card {
+    border-radius: 18px;
+    background-color: #FFFFFF;
+    width: 100%;
+    max-width: 900px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(23, 105, 170, 0.10);
+    border: 1px solid #E4EDF7;
+}
+
+/* Brand Panel */
 .login-brand-panel {
-    background: linear-gradient(135deg, #2E5C8A 0%, #3a75ad 45%, #4A90E2 100%);
+    background: linear-gradient(
+        145deg,
+        #1769AA 0%,
+        #2587C8 100%
+    );
     position: relative;
-    min-height: 460px;
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
+/* Brand Decoration */
 .login-brand-panel::before {
     content: '';
     position: absolute;
     inset: 0;
     background:
-        radial-gradient(circle at 20% 80%, rgba(255, 255, 255, 0.15) 0%, transparent 50%),
-        radial-gradient(circle at 80% 20%, rgba(74, 144, 226, 0.25) 0%, transparent 40%);
+        radial-gradient(
+            circle at 20% 80%,
+            rgba(255,255,255,.12),
+            transparent 45%
+        ),
+        radial-gradient(
+            circle at 80% 20%,
+            rgba(255,255,255,.10),
+            transparent 40%
+        );
     pointer-events: none;
 }
 
-.login-btn {
-    background: linear-gradient(135deg, #2E5C8A, #4A90E2);
-    border: none;
-    font-weight: 600;
-    letter-spacing: 0.02em;
-    transition: opacity 0.2s, transform 0.1s;
+/* Brand Title */
+.login-brand-title {
+    font-size: 1.8rem;
+    line-height: 1.4;
+    font-weight: 700;
+    color: #FFFFFF;
 }
 
+/* Brand Description */
+.login-brand-text {
+    font-size: .95rem;
+    color: rgba(255,255,255,.85);
+    line-height: 1.7;
+}
+
+/* Login Input */
+.login-split-card .input-group {
+    border: 1px solid #DCE5F0;
+    border-radius: 10px;
+    overflow: hidden;
+    background: #FFFFFF;
+    transition: .2s ease;
+}
+
+/* Input Icon */
+.login-split-card .input-group .input-group-text {
+    background: #FFFFFF;
+    border: none;
+    padding-left: 15px;
+    color: #1769AA;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Input Field */
+.login-split-card .input-group .form-control {
+    border: none;
+    background: #FFFFFF;
+    padding: 12px 10px;
+    font-size: 14px;
+    box-shadow: none;
+}
+
+/* Input Focus */
+.login-split-card .input-group:focus-within {
+    border-color: #1769AA;
+    box-shadow: 0 0 0 3px rgba(23,105,170,.12);
+}
+
+/* Remove Default Focus */
+.login-split-card .input-group .form-control:focus {
+    box-shadow: none;
+}
+
+/* Login Button */
+.login-btn {
+    background: #1769AA;
+    border: none;
+    color: #FFFFFF;
+    width: 100%;
+    padding: 13px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: .3px;
+    transition: all .2s ease;
+}
+
+/* Button Hover */
 .login-btn:hover {
-    opacity: 0.92;
+    background: #0D4F85;
+    color: #FFFFFF;
     transform: translateY(-1px);
 }
 
+/* Button Active */
 .login-btn:active {
     transform: translateY(0);
 }
 
-[data-bs-theme="dark"] .login-split-card {
-    background-color: var(--bs-body-bg);
-    box-shadow: 0 0 0 1px var(--bs-border-color), 0 4px 24px rgba(0, 0, 0, 0.4);
+/* Validation */
+.login-split-card .invalid-feedback:not(:empty) {
+    display: block;
+    font-size: 12px;
+    margin-top: 5px;
 }
 
+.login-split-card .form-control.is-invalid {
+    border-color: #DC3545;
+}
+
+/* Dark Mode */
+[data-bs-theme="dark"] .login-split-card {
+    background-color: #1E293B;
+    border-color: #334155;
+}
+
+[data-bs-theme="dark"] .login-split-card .input-group,
+[data-bs-theme="dark"] .login-split-card .input-group-text,
+[data-bs-theme="dark"] .login-split-card .form-control {
+    background-color: #1E293B;
+    color: #FFFFFF;
+}
+
+/* Mobile Responsive */
+@media (max-width: 767.98px) {
+
+    .login-split-card {
+        max-width: 450px;
+        margin: 15px auto;
+        border-radius: 15px;
+    }
+
+    .login-brand-panel {
+        min-height: 200px;
+        padding: 25px;
+    }
+
+    .login-brand-title {
+        font-size: 1.4rem;
+    }
+
+    .login-brand-text {
+        font-size: .85rem;
+    }
+
+}
+
+/* Footer Logo */
+.footer-logo-dark {
+    display: none;
+}
+
+[data-bs-theme="dark"] .footer-logo-light {
+    display: none;
+}
+
+[data-bs-theme="dark"] .footer-logo-dark {
+    display: inline-block;
+}
+
+/* Dashboard Banner */
+.dashboard-banner {
+    background: linear-gradient(
+        135deg,
+        #1769AA,
+        #2587C8
+    );
+    position: relative;
+}
+
+/* Error Page */
 .site-index,
 .site-error {
     flex: 1;

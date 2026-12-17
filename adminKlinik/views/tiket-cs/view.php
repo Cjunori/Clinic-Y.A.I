@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-use common\adminKlinikModels\TiketCs;
+use common\models\TiketCs;
 use yii\helpers\Html;
 use yii\widgets\DetailView;
 

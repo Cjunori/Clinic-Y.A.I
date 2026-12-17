@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 namespace adminKlinik\controllers;
 
-use common\adminKlinikModels\Dokter;
-use common\adminKlinikModels\User;
+use common\models\Dokter;
+use common\models\User;
 use Yii;
 use yii\filters\AccessControl;
 use yii\filters\VerbFilter;
@@ -81,7 +81,7 @@ class DokterController extends Controller
     }
 
     /**
-     * Menambahkan data dokter baru dengan ID manual dan otomatis membuat akun user dari nama dokter.
+     * Menambahkan data dokter baru dengan ID manual dan otomatis membuat akun user dari username dokter.
      */
     public function actionCreate(): string|Response
     {
@@ -143,7 +143,7 @@ class DokterController extends Controller
                     $model->user->username = $model->nama;
                     $model->user->updated_at = time();
                     if (!$model->user->save(false, ['username', 'updated_at'])) {
-                        throw new \RuntimeException('Gagal memperbarui nama dokter.');
+                        throw new \RuntimeException('Gagal memperbarui username dokter.');
                     }
                 }
 

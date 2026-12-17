@@ -4,9 +4,9 @@ declare(strict_types=1);
 
 namespace adminKlinik\controllers;
 
-use common\adminKlinikModels\PesanCustomerService;
-use common\adminKlinikModels\TiketCs;
-use common\adminKlinikModels\User;
+use common\models\PesanCustomerService;
+use common\models\TiketCs;
+use common\models\User;
 use Yii;
 use yii\filters\AccessControl;
 use yii\filters\VerbFilter;

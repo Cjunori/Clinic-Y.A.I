@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-use common\adminKlinikModels\JadwalDokter;
+use common\models\JadwalDokter;
 use yii\helpers\Html;
 use yii\widgets\ActiveForm;
 

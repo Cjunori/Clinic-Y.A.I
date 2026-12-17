@@ -4,16 +4,16 @@ declare(strict_types=1);
 
 namespace adminKlinik\controllers;
 
-use common\adminKlinikModels\Dokter;
-use common\adminKlinikModels\JadwalDokter;
-use common\adminKlinikModels\LoginForm;
-use common\adminKlinikModels\User;
-use common\adminKlinikModels\TiketCs;
+use common\models\Dokter;
+use common\models\JadwalDokter;
+use common\models\AdminLoginForm;
+use common\models\User;
+use common\models\TiketCs;
 use common\services\LaporanService;
 use Yii;
 use yii\filters\AccessControl;
 use yii\filters\VerbFilter;
-use yii\web\Controller;
+use yii\web\Controller; 
 use yii\web\ErrorAction;
 use yii\web\Response;
 
@@ -109,7 +109,7 @@ class SiteController extends Controller
 
         $this->layout = 'blank';
 
-        $model = new LoginForm();
+        $model = new AdminLoginForm();
         if ($model->load(Yii::$app->request->post()) && $model->login()) {
             return $this->goBack();
         }

@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-use common\adminKlinikModels\JadwalDokter;
+use common\models\JadwalDokter;
 use yii\helpers\Html;
 
 /** @var yii\web\View $this */
 /** @var JadwalDokter[] $data */
-/** @var common\adminKlinikModels\Dokter[] $dokterList */
+/** @var common\models\Dokter[] $dokterList */
 /** @var string $tanggal */
 /** @var string $selectedDokterId */
 

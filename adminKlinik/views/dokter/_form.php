@@ -6,7 +6,7 @@ use yii\helpers\Html;
 use yii\widgets\ActiveForm;
 
 /** @var yii\web\View $this */
-/** @var common\adminKlinikModels\Dokter $model */
+/** @var common\models\Dokter $model */
 /** @var yii\widgets\ActiveForm $form */
 ?>
 

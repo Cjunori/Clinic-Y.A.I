@@ -6,7 +6,6 @@ $params = array_merge(
     require __DIR__ . '/../../common/config/params.php',
     require __DIR__ . '/../../common/config/params-local.php',
     require __DIR__ . '/params.php',
-    require __DIR__ . '/params-local.php'
 );
 
 return [
@@ -17,12 +16,14 @@ return [
     'controllerNamespace' => 'adminKlinik\controllers',
     'bootstrap' => ['log'],
     'modules' => [],
+    
     'components' => [
         'request' => [
-            'csrfParam' => '_csrf-adminKlinik',
+        'cookieValidationKey' => '$2y$13$U2aQCahTJrj9pIMDMg',    
+        'csrfParam' => '_csrf-adminKlinik',
         ],
         'user' => [
-            'identityClass' => \common\adminKlinikModels\User::class,
+            'identityClass' => \common\models\User::class,
             'enableAutoLogin' => true,
             'identityCookie' => ['name' => '_identity-adminKlinik', 'httpOnly' => true],
         ],

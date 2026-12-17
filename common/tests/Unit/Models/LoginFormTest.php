@@ -6,11 +6,11 @@ namespace common\tests\Unit\Models;
 
 use Codeception\Test\Unit;
 use common\fixtures\UserFixture;
-use common\adminKlinikModels\LoginForm;
+use common\models\AdminLoginForm;
 use common\tests\Support\UnitTester;
 use Yii;
 
-final class LoginFormTest extends Unit
+final class AdminLoginFormTest extends Unit
 {
     protected UnitTester $tester;
     public function _fixtures(): array
@@ -25,9 +25,9 @@ final class LoginFormTest extends Unit
 
     public function testLoginNoUser(): void
     {
-        $model = new LoginForm(
+        $model = new AdminLoginForm(
             [
-                'username' => 'not_existing_username',
+                'email' => 'not_existing@example.com',
                 'password' => 'not_existing_password',
             ],
         );
@@ -40,9 +40,9 @@ final class LoginFormTest extends Unit
 
     public function testLoginWrongPassword(): void
     {
-        $model = new LoginForm(
+        $model = new AdminLoginForm(
             [
-                'username' => 'bayer.hudson',
+                'email' => 'nicole.paucek@schultz.info',
                 'password' => 'wrong_password',
             ],
         );
@@ -57,9 +57,9 @@ final class LoginFormTest extends Unit
 
     public function testLoginCorrect(): void
     {
-        $model = new LoginForm(
+        $model = new AdminLoginForm(
             [
-                'username' => 'bayer.hudson',
+                'email' => 'nicole.paucek@schultz.info',
                 'password' => 'password_0',
             ],
         );

@@ -1,0 +1,174 @@
+/* Tema Biru Langit - Petugas Pendaftaran */
+.pendaftaran-page,
+.pendaftaran-login {
+    color: #0f2942;
+}
+
+.pendaftaran-hero {
+    background: linear-gradient(135deg, #e0f2fe 0%, #f0f9ff 100%);
+    border: 1px solid #bae6fd;
+    border-radius: 12px;
+    padding: 28px;
+    margin-bottom: 24px;
+    box-shadow: 0 4px 14px rgba(2, 132, 199, 0.08);
+}
+
+.pendaftaran-hero h1 {
+    margin-top: 0;
+    color: #0369a1;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.pendaftaran-hero p {
+    color: #0c4a6e;
+    line-height: 1.6;
+}
+
+.pendaftaran-badge {
+    display: inline-block;
+    background-color: #0284c7;
+    color: #ffffff;
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.pendaftaran-grid {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.pendaftaran-card {
+    flex: 1 1 260px;
+    background-color: #ffffff;
+    border: 1px solid #bae6fd;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(14, 165, 233, 0.06);
+}
+
+.pendaftaran-card h3 {
+    margin-top: 0;
+    color: #075985;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.pendaftaran-card p {
+    color: #334155;
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+.pendaftaran-btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 16px;
+    background-color: #0ea5e9;
+    color: #ffffff;
+    text-decoration: none;
+    border: 1px solid #0284c7;
+    border-radius: 6px;
+    font-weight: 500;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.pendaftaran-btn:hover {
+    background-color: #0284c7;
+    border-color: #0369a1;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.site-contact .form-group,
+.site-signup .form-group,
+.site-login .form-group,
+.site-request-password-reset .form-group,
+.site-reset-password .form-group,
+.site-resend-verification-email .form-group {
+    margin-bottom: 14px;
+}
+
+.site-contact .form-control,
+.site-signup .form-control,
+.site-login .form-control,
+.site-request-password-reset .form-control,
+.site-reset-password .form-control,
+.site-resend-verification-email .form-control {
+    border-color: #bae6fd;
+    border-radius: 8px;
+}
+
+.site-contact .form-control:focus,
+.site-signup .form-control:focus,
+.site-login .form-control:focus,
+.site-request-password-reset .form-control:focus,
+.site-reset-password .form-control:focus,
+.site-resend-verification-email .form-control:focus {
+    border-color: #0ea5e9;
+    box-shadow: 0 0 0 0.2rem rgba(14, 165, 233, 0.2);
+}
+
+.site-error .pendaftaran-btn + .pendaftaran-btn,
+.site-request-password-reset .pendaftaran-btn + .pendaftaran-btn,
+.site-reset-password .pendaftaran-btn + .pendaftaran-btn,
+.site-resend-verification-email .pendaftaran-btn + .pendaftaran-btn,
+.site-signup .pendaftaran-btn + .pendaftaran-btn {
+    margin-left: 8px;
+}
+
+.site-login a,
+.site-signup a,
+.site-request-password-reset a,
+.site-resend-verification-email a {
+    color: #0284c7;
+}
+
+.site-login a:hover,
+.site-signup a:hover,
+.site-request-password-reset a:hover,
+.site-resend-verification-email a:hover {
+    color: #0369a1;
+}
+
+[data-bs-theme="dark"] .pendaftaran-page,
+[data-bs-theme="dark"] .pendaftaran-login {
+    color: var(--bs-body-color);
+}
+
+[data-bs-theme="dark"] .pendaftaran-hero {
+    background: linear-gradient(135deg, #0c2d48 0%, #162436 100%);
+    border-color: #1e4976;
+}
+
+[data-bs-theme="dark"] .pendaftaran-hero h1 {
+    color: #7dd3fc;
+}
+
+[data-bs-theme="dark"] .pendaftaran-hero p {
+    color: #bae6fd;
+}
+
+[data-bs-theme="dark"] .pendaftaran-card {
+    background-color: var(--bs-body-bg);
+    border-color: var(--bs-border-color);
+}
+
+[data-bs-theme="dark"] .pendaftaran-card h3 {
+    color: #7dd3fc;
+}
+
+[data-bs-theme="dark"] .pendaftaran-card p {
+    color: var(--bs-secondary-color);
+}
+
+[data-bs-theme="dark"] .site-login a,
+[data-bs-theme="dark"] .site-signup a,
+[data-bs-theme="dark"] .site-request-password-reset a,
+[data-bs-theme="dark"] .site-resend-verification-email a {
+    color: #38bdf8;
+}
