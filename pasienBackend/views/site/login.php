@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 /** @var yii\web\View $this */
 /** @var yii\bootstrap5\ActiveForm $form */
-/** @var \PasienBackend\models\PatientLoginForm $model */
+/** @var \pasien\models\PatientLoginForm $model */
 
 use yii\bootstrap5\ActiveForm;
 use yii\bootstrap5\Html;
@@ -47,7 +47,7 @@ $labelOptions = ['class' => 'form-label fw-semibold small'];
             <div class="p-4 p-lg-5">
                 <div class="text-center mb-4">
                     <h1 class="h3 fw-bold mb-1"><?= Html::encode($this->title) ?></h1>
-                    <p class="text-body-secondary small">Masukkan akun PasienBackend Anda untuk melanjutkan</p>
+                    <p class="text-body-secondary small">Masukkan akun pasien Anda untuk melanjutkan</p>
                 </div>
 
                 <?php $form = ActiveForm::begin(['id' => 'login-form']); ?>
@@ -58,7 +58,7 @@ $labelOptions = ['class' => 'form-label fw-semibold small'];
                         'template' => sprintf($htmlIcon, '<i class="fa-regular fa-envelope"></i>'),
                         'inputOptions' => [
                             'class' => 'form-control',
-                            'placeholder' => 'PasienBackend@yaiklinik.id',
+                            'placeholder' => 'pasien@yaiklinik.id',
                             'autofocus' => true,
                         ],
                     ])->input('email')->label('Alamat Email', $labelOptions) ?>
@@ -92,7 +92,7 @@ $labelOptions = ['class' => 'form-label fw-semibold small'];
                 <?php ActiveForm::end(); ?>
 
                 <div class="text-center small text-body-secondary">
-                    Belum punya akun PasienBackend? <?= Html::a('Daftar Pasien Baru', ['/site/signup']) ?>
+                    Belum punya akun pasien? <?= Html::a('Daftar Pasien Baru', ['/site/signup']) ?>
                     <span class="mx-1">·</span>
                     <?= Html::a('Kembali ke Beranda', ['/site/index']) ?>
                 </div>

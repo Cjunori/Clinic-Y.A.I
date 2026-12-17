@@ -35,15 +35,12 @@ composer.lock
 /package-lock.json
 
 # phpunit itself is not needed
-phpunit.phar
+/phpunit.phar
 # local phpunit config
 /phpunit.xml
 
-# vagrant runtime
 
 # ignore generated files
+/dokterBackend/web/index-test.php
+/dokterBackend/web/robots.txt
 
-/pasienBackend/web/index-test.php
-/pasienBackend/web/robots.txt
-/pasienBackend/runtime
-/pasienBackend/runtime

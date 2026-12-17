@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace PasienBackend\controllers;
+namespace pasienBackend\controllers;
 
 use common\models\Pasien;
 use common\models\PesanCustomerService;
 use common\models\TiketCs;
-use PasienBackend\models\TiketCsForm;
+use common\models\TiketCsForm;
 use Yii;
 use yii\filters\AccessControl;
 use yii\filters\VerbFilter;
@@ -17,7 +17,7 @@ use yii\web\NotFoundHttpException;
 use yii\web\Response;
 
 /**
- * CustomerServiceController menyediakan FAQ, kontak klinik, dan tiket CS PasienBackend.
+ * CustomerServiceController menyediakan FAQ, kontak klinik, dan tiket CS pasien.
  */
 class CustomerServiceController extends Controller
 {
@@ -59,12 +59,12 @@ class CustomerServiceController extends Controller
     }
 
     /**
-     * Menampilkan kontak klinik, FAQ, formulir kirim tiket CS, dan riwayat tiket PasienBackend.
+     * Menampilkan kontak klinik, FAQ, formulir kirim tiket CS, dan riwayat tiket pasien.
      */
     public function actionIndex2(): string|Response
     {
         $model = new TiketCsForm();
-        $PasienBackend = !Yii::$app->user->isGuest
+        $pasien = !Yii::$app->user->isGuest
             ? Pasien::findOne(['id_user' => Yii::$app->user->id])
             : null;
 
@@ -73,13 +73,13 @@ class CustomerServiceController extends Controller
                 Yii::$app->session->setFlash('error', 'Silakan masuk terlebih dahulu untuk mengirim tiket Customer Service.');
                 return $this->redirect(['/site/login']);
             }
-            if ($PasienBackend === null) {
-                Yii::$app->session->setFlash('error', 'Lengkapi profil PasienBackend (NIK) terlebih dahulu sebelum mengirim tiket.');
+            if ($pasien === null) {
+                Yii::$app->session->setFlash('error', 'Lengkapi profil pasien (NIK) terlebih dahulu sebelum mengirim tiket.');
                 return $this->redirect(['/portal/profil']);
             }
 
             if ($model->load($this->request->post())) {
-                $tiket = $model->kirim($PasienBackend, (int) Yii::$app->user->id);
+                $tiket = $model->kirim($pasien, (int) Yii::$app->user->id);
                 if ($tiket !== null) {
                     Yii::$app->session->setFlash(
                         'success',
@@ -90,9 +90,9 @@ class CustomerServiceController extends Controller
             }
         }
 
-        $tickets = $PasienBackend !== null
+        $tickets = $pasien !== null
             ? TiketCs::find()
-                ->where(['nik' => $PasienBackend->nik])
+                ->where(['nik' => $pasien->nik])
                 ->with('pesan.user')
                 ->orderBy(['dibuat_pada' => SORT_DESC])
                 ->all()
@@ -100,14 +100,14 @@ class CustomerServiceController extends Controller
 
         return $this->render('index2', [
             'model' => $model,
-            'PasienBackend' => $PasienBackend,
+            'pasien' => $pasien,
             'tickets' => $tickets,
             'faqs' => $this->getFaqs(),
         ]);
     }
 
     /**
-     * Menampilkan detail percakapan satu tiket CS milik PasienBackend.
+     * Menampilkan detail percakapan satu tiket CS milik pasien.
      */
     public function actionView(int $id): string
     {
@@ -119,7 +119,7 @@ class CustomerServiceController extends Controller
     }
 
     /**
-     * Menambahkan pesan lanjutan dari PasienBackend ke tiket CS miliknya.
+     * Menambahkan pesan lanjutan dari pasien ke tiket CS miliknya.
      */
     public function actionBalas(int $id): Response
     {
@@ -157,9 +157,9 @@ class CustomerServiceController extends Controller
             throw new NotFoundHttpException('Tiket Customer Service tidak ditemukan.');
         }
 
-        $PasienBackend = Pasien::findOne(['id_user' => Yii::$app->user->id]);
-        if ($PasienBackend === null || (int) $ticket->nik !== (int) $PasienBackend->nik) {
-            throw new ForbiddenHttpException('Akses ditolak: Anda tidak berhak melihat tiket PasienBackend lain.');
+        $pasien = Pasien::findOne(['id_user' => Yii::$app->user->id]);
+        if ($pasien === null || (int) $ticket->nik !== (int) $pasien->nik) {
+            throw new ForbiddenHttpException('Akses ditolak: Anda tidak berhak melihat tiket pasien lain.');
         }
 
         return $ticket;
@@ -173,11 +173,11 @@ class CustomerServiceController extends Controller
         return [
             [
                 'q' => 'Bagaimana cara melakukan reservasi jadwal dokter secara online?',
-                'a' => 'Masuk atau daftar akun PasienBackend, buka menu Jadwal dan Dokter, pilih dokter dan tanggal, pilih slot jam yang masih tersedia, lalu isi keluhan. Anda langsung mendapatkan kode booking dan nomor antrean.',
+                'a' => 'Masuk atau daftar akun pasien, buka menu Jadwal dan Dokter, pilih dokter dan tanggal, pilih slot jam yang masih tersedia, lalu isi keluhan. Anda langsung mendapatkan kode booking dan nomor antrean.',
             ],
             [
                 'q' => 'Apa yang harus dilakukan jika jam praktik yang diinginkan sudah penuh?',
-                'a' => 'Sistem secara otomatis menolak pendaftaran pada slot yang kuotanya sudah penuh agar PasienBackend tidak menunggu lama. Anda dapat memilih slot jam lain pada hari yang sama atau hari berikutnya.',
+                'a' => 'Sistem secara otomatis menolak pendaftaran pada slot yang kuotanya sudah penuh agar pasien tidak menunggu lama. Anda dapat memilih slot jam lain pada hari yang sama atau hari berikutnya.',
             ],
             [
                 'q' => 'Apakah saya bisa mengubah atau membatalkan reservasi yang sudah dibuat?',

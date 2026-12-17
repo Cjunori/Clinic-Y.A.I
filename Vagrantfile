@@ -18,8 +18,8 @@ if required_plugins_installed
 end
 
 domains = {
-  PasienBackend: 'y2aa-PasienBackend.test',
-  adminKlinik:  'y2aa-adminKlinik.test'
+  frontend: 'y2aa-frontend.test',
+  dokterBackend:  'y2aa-backend.test'
 }
 
 config = {
@@ -84,5 +84,5 @@ Vagrant.configure(2) do |config|
   config.vm.provision 'shell', path: './vagrant/provision/always-as-root.sh', run: 'always'
 
   # post-install message (vagrant console)
-  config.vm.post_up_message = "Frontend URL: http://#{domains[:PasienBackend]}\nAdminKlinik URL: http://#{domains[:adminKlinik]}"
+  config.vm.post_up_message = "Frontend URL: http://#{domains[:frontend]}\nBackend URL: http://#{domains[:backend]}"
 end

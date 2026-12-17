@@ -3,7 +3,7 @@
 declare(strict_types=1);
 
 /** @var yii\web\View $this */
-/** @var common\models\Pasien|null $PasienBackend */
+/** @var common\models\Pasien|null $pasien */
 /** @var common\models\Reservasi[] $visits */
 
 use yii\helpers\Html;
@@ -23,9 +23,9 @@ $this->params['breadcrumbs'][] = 'Riwayat';
         <?= Html::a('Antrean &amp; Reservasi', ['antrean'], ['class' => 'btn btn-outline-primary btn-sm']) ?>
     </div>
 
-    <?php if ($PasienBackend === null): ?>
+    <?php if ($pasien === null): ?>
         <div class="alert alert-warning">
-            Profil PasienBackend Anda belum lengkap. <?= Html::a('Lengkapi Profil Pasien', ['profil'], ['class' => 'alert-link']) ?>.
+            Profil pasien Anda belum lengkap. <?= Html::a('Lengkapi Profil Pasien', ['profil'], ['class' => 'alert-link']) ?>.
         </div>
     <?php elseif ($visits === []): ?>
         <div class="card">

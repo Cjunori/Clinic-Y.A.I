@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace PasienBackend\controllers;
+namespace pasienBackend\controllers;
 
 use common\models\Dokter;
 use common\models\Reservasi;
-use PasienBackend\models\PatientLoginForm;
-use PasienBackend\models\SignupForm;
+use common\models\PatientLoginForm;
+use common\models\SignupForm;
 use Yii;
 use yii\filters\AccessControl;
 use yii\filters\VerbFilter;
@@ -126,7 +126,7 @@ class SiteController extends Controller
     }
 
     /**
-     * Login PasienBackend.
+     * Login pasien.
      */
     public function actionLogin(): string|Response
     {
@@ -149,7 +149,7 @@ class SiteController extends Controller
     }
 
     /**
-     * Pendaftaran akun PasienBackend baru.
+     * Pendaftaran akun pasien baru.
      */
     public function actionSignup(): string|Response
     {
@@ -164,7 +164,7 @@ class SiteController extends Controller
             $user = $model->signup();
             if ($user !== null) {
                 Yii::$app->user->login($user, 3600 * 24 * 30);
-                Yii::$app->session->setFlash('success', 'Pendaftaran akun PasienBackend berhasil. Selamat datang di Y.A.I KLINIK.');
+                Yii::$app->session->setFlash('success', 'Pendaftaran akun pasien berhasil. Selamat datang di Y.A.I KLINIK.');
                 return $this->redirect(['/portal/antrean']);
             }
         }
@@ -178,7 +178,7 @@ class SiteController extends Controller
     }
 
     /**
-     * Logout PasienBackend.
+     * Logout pasien.
      */
     public function actionLogout(): Response
     {

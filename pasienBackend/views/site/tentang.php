@@ -21,7 +21,7 @@ $this->params['breadcrumbs'][] = $this->title;
                     </h1>
                     <p class="text-body-secondary mb-0">
                         Y.A.I KLINIK hadir untuk menjawab empat tantangan klasik fasilitas kesehatan rawat jalan:
-                        PasienBackend tidak perlu datang pagi hanya untuk mendaftar, antrean terkelola otomatis berbasis
+                        pasien tidak perlu datang pagi hanya untuk mendaftar, antrean terkelola otomatis berbasis
                         kuota jam, dokter memantau jadwal harian secara langsung, dan hasil pemeriksaan tersimpan
                         aman di basis data.
                     </p>
@@ -66,7 +66,7 @@ $this->params['breadcrumbs'][] = $this->title;
                 <div class="card-body">
                     <h2 class="h6 fw-bold">Portal Jadwal Dokter</h2>
                     <p class="small text-body-secondary mb-0">
-                        Jadwal praktik dan kuota per slot jam ditampilkan transparan agar PasienBackend tidak menunggu lama.
+                        Jadwal praktik dan kuota per slot jam ditampilkan transparan agar pasien tidak menunggu lama.
                     </p>
                 </div>
             </div>

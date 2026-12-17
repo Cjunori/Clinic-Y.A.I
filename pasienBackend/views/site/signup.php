@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 /** @var yii\web\View $this */
 /** @var yii\bootstrap5\ActiveForm $form */
-/** @var \PasienBackend\models\SignupForm $model */
+/** @var \pasien\models\SignupForm $model */
 
 use yii\bootstrap5\ActiveForm;
 use yii\bootstrap5\Html;
@@ -32,7 +32,7 @@ $this->title = 'Daftar Akun Pasien Baru';
                         Registrasi<br>Pasien Baru
                     </h2>
                     <p class="opacity-75 mb-0 login-brand-text">
-                        Lengkapi data PasienBackend untuk membuat reservasi dokter secara online dan mengakses Portal Pasien.
+                        Lengkapi data pasien untuk membuat reservasi dokter secara online dan mengakses Portal Pasien.
                     </p>
                 </div>
             </div>
@@ -43,7 +43,7 @@ $this->title = 'Daftar Akun Pasien Baru';
             <div class="p-4 p-lg-5">
                 <div class="text-center mb-4">
                     <h1 class="h3 fw-bold mb-1"><?= Html::encode($this->title) ?></h1>
-                    <p class="text-body-secondary small">Buat akun PasienBackend Y.A.I KLINIK</p>
+                    <p class="text-body-secondary small">Buat akun pasien Y.A.I KLINIK</p>
                 </div>
 
                 <?php $form = ActiveForm::begin(['id' => 'signup-form']); ?>

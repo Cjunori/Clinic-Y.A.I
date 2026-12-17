@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 /** @var yii\web\View $this */
 
-use PasienBackend\assets\AppAsset;
+use pasienBackend\assets\AppAsset;
 
 AppAsset::register($this);
 
@@ -30,7 +30,7 @@ if (!empty($this->params['meta_description'])) {
 $this->registerLinkTag(
     [
         'rel' => 'icon',
-        'type' => 'image/x-icon',
-        'href' => Yii::getAlias('@web/favicon.ico'),
+        'type' => 'image/svg+xml',
+        'href' => Yii::getAlias('@web/images/logo-yai-klinik.svg'),
     ],
 );

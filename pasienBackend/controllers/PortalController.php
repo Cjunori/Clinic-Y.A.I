@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace PasienBackend\controllers;
+namespace pasienBackend\controllers;
 
 use common\models\JadwalDokter;
 use common\models\Pasien;
@@ -53,17 +53,17 @@ class PortalController extends Controller
     }
 
     /**
-     * Menampilkan status antrean aktif dan daftar tiket reservasi PasienBackend.
+     * Menampilkan status antrean aktif dan daftar tiket reservasi pasien.
      */
     public function actionAntrean(): string
     {
-        $PasienBackend = $this->findPasien();
+        $pasien = $this->findPasien();
         $reservations = [];
         $activeQueue = null;
 
-        if ($PasienBackend !== null) {
+        if ($pasien !== null) {
             $reservations = Reservasi::find()
-                ->where(['nik' => $PasienBackend->nik])
+                ->where(['nik' => $pasien->nik])
                 ->with(['jadwal.dokter.user', 'jadwal.layanan.poli', 'rekamMedis'])
                 ->orderBy(['id_reservasi' => SORT_DESC])
                 ->all();
@@ -82,23 +82,23 @@ class PortalController extends Controller
         }
 
         return $this->render('antrean', [
-            'PasienBackend' => $PasienBackend,
+            'pasien' => $pasien,
             'activeQueue' => $activeQueue,
             'reservations' => $reservations,
         ]);
     }
 
     /**
-     * Menampilkan riwayat kunjungan dan hasil pemeriksaan dokter milik PasienBackend.
+     * Menampilkan riwayat kunjungan dan hasil pemeriksaan dokter milik pasien.
      */
     public function actionRiwayat(): string
     {
-        $PasienBackend = $this->findPasien();
+        $pasien = $this->findPasien();
         $visits = [];
 
-        if ($PasienBackend !== null) {
+        if ($pasien !== null) {
             $all = Reservasi::find()
-                ->where(['nik' => $PasienBackend->nik])
+                ->where(['nik' => $pasien->nik])
                 ->with(['jadwal.dokter.user', 'jadwal.layanan.poli', 'rekamMedis.dokter.user'])
                 ->orderBy(['id_reservasi' => SORT_DESC])
                 ->all();
@@ -111,13 +111,13 @@ class PortalController extends Controller
         }
 
         return $this->render('riwayat', [
-            'PasienBackend' => $PasienBackend,
+            'pasien' => $pasien,
             'visits' => $visits,
         ]);
     }
 
     /**
-     * Menampilkan detail satu tiket reservasi milik PasienBackend (TC-07 privacy guard).
+     * Menampilkan detail satu tiket reservasi milik pasien (TC-07 privacy guard).
      */
     public function actionView(int $id): string
     {
@@ -129,7 +129,7 @@ class PortalController extends Controller
     }
 
     /**
-     * Mengubah jadwal slot praktik pada reservasi PasienBackend yang masih terjadwal/menunggu.
+     * Mengubah jadwal slot praktik pada reservasi pasien yang masih terjadwal/menunggu.
      */
     public function actionUbahJadwal(int $id, ?string $tanggal = null): string|Response
     {
@@ -208,7 +208,7 @@ class PortalController extends Controller
     }
 
     /**
-     * Membatalkan reservasi PasienBackend.
+     * Membatalkan reservasi pasien.
      */
     public function actionBatalkan(int $id): Response
     {
@@ -230,7 +230,7 @@ class PortalController extends Controller
     }
 
     /**
-     * Melengkapi atau memperbarui profil PasienBackend (NIK, telepon, tanggal lahir, alamat).
+     * Melengkapi atau memperbarui profil pasien (NIK, telepon, tanggal lahir, alamat).
      */
     public function actionProfil(): string|Response
     {
@@ -240,7 +240,7 @@ class PortalController extends Controller
         if ($this->request->isPost && $model->load($this->request->post())) {
             $model->id_user = (int) Yii::$app->user->id;
             if ($model->save()) {
-                Yii::$app->session->setFlash('success', 'Profil PasienBackend berhasil disimpan.');
+                Yii::$app->session->setFlash('success', 'Profil pasien berhasil disimpan.');
                 return $this->redirect(['antrean']);
             }
         }
@@ -259,7 +259,7 @@ class PortalController extends Controller
     private function findOwnedReservasi(int $id): Reservasi
     {
         $model = Reservasi::find()
-            ->with(['jadwal.dokter.user', 'jadwal.layanan.poli', 'PasienBackend.user', 'rekamMedis.dokter.user'])
+            ->with(['jadwal.dokter.user', 'jadwal.layanan.poli', 'pasien.user', 'rekamMedis.dokter.user'])
             ->where(['id_reservasi' => $id])
             ->one();
 
@@ -267,9 +267,9 @@ class PortalController extends Controller
             throw new NotFoundHttpException('Reservasi tidak ditemukan.');
         }
 
-        $PasienBackend = $this->findPasien();
-        if ($PasienBackend === null || (int) $model->nik !== (int) $PasienBackend->nik) {
-            throw new ForbiddenHttpException('Akses ditolak: Anda tidak berhak melihat data PasienBackend lain.');
+        $pasien = $this->findPasien();
+        if ($pasien === null || (int) $model->nik !== (int) $pasien->nik) {
+            throw new ForbiddenHttpException('Akses ditolak: Anda tidak berhak melihat data pasien lain.');
         }
 
         return $model;

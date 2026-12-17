@@ -2,30 +2,22 @@ parameters:
     level: 5
 
     paths:
-        - adminKlinik/assets
-        - adminKlinik/controllers
-        - adminKlinik/models
-        - adminKlinik/views
-        - adminKlinik/tests/Functional
-        - adminKlinik/tests/Unit
+        - dokterBackend/assets
+        - dokterBackend/controllers
+        - dokterBackend/models
+        - dokterBackend/views
+        - dokterBackend/tests/Functional
+        - dokterBackend/tests/Unit
         - common/mail
         - common/models
         - common/widgets
         - common/tests/Unit
         - console/controllers
         - console/models
-        - PasienBackend/assets
-        - PasienBackend/controllers
-        - PasienBackend/models
-        - PasienBackend/views
-        - PasienBackend/tests/Acceptance
-        - PasienBackend/tests/Functional
-        - PasienBackend/tests/Unit
 
     scanDirectories:
-        - adminKlinik/tests/Support
+        - dokterBackend/tests/Support
         - common/tests/Support
-        - PasienBackend/tests/Support
 
     bootstrapFiles:
         - phpstan-bootstrap.php

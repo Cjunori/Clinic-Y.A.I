@@ -2,13 +2,13 @@
 
 declare(strict_types=1);
 
-namespace PasienBackend\controllers;
+namespace pasienBackend\controllers;
 
 use common\models\Dokter;
 use common\models\JadwalDokter;
 use common\models\Layanan;
 use common\models\Pasien;
-use PasienBackend\models\ReservasiForm;
+use pasienBackend\models\ReservasiForm;
 use Yii;
 use yii\filters\AccessControl;
 use yii\web\Controller;
@@ -16,7 +16,7 @@ use yii\web\NotFoundHttpException;
 use yii\web\Response;
 
 /**
- * JadwalDokterController menampilkan jadwal praktik dokter dan pembuatan reservasi PasienBackend.
+ * JadwalDokterController menampilkan jadwal praktik dokter dan pembuatan reservasi pasien.
  */
 class JadwalDokterController extends Controller
 {
@@ -111,7 +111,7 @@ class JadwalDokterController extends Controller
     }
 
     /**
-     * Form konfirmasi reservasi janji temu oleh PasienBackend.
+     * Form konfirmasi reservasi janji temu oleh pasien.
      */
     public function actionReservasi(int $id): string|Response
     {
@@ -131,18 +131,29 @@ class JadwalDokterController extends Controller
             return $this->redirect(['index2', 'tanggal' => $jadwal->tanggal]);
         }
 
-        $PasienBackend = Pasien::findOne(['id_user' => Yii::$app->user->id]);
-        if ($PasienBackend === null) {
-            Yii::$app->session->setFlash('error', 'Lengkapi profil PasienBackend (NIK) terlebih dahulu sebelum membuat reservasi.');
+        $pasien = Pasien::findOne(['id_user' => Yii::$app->user->id]);
+        if ($pasien === null) {
+            Yii::$app->session->setFlash('error', 'Lengkapi profil pasien (NIK) terlebih dahulu sebelum membuat reservasi.');
             return $this->redirect(['/portal/profil']);
         }
 
+        $jadwalList = JadwalDokter::find()
+            ->with(['dokter.user', 'layanan.poli'])
+            ->where(['aktif' => 1])
+            ->andWhere(['>=', 'tanggal', date('Y-m-d')])
+            ->orderBy(['tanggal' => SORT_ASC, 'jam_mulai' => SORT_ASC])
+            ->all();
+
         $model = new ReservasiForm();
         $model->id_jadwal = (int) $jadwal->id_jadwal;
+        $model->tanggal = (string) $jadwal->tanggal;
+        $model->layanan = (string) ($jadwal->layanan->nama_layanan ?? '');
 
         if ($this->request->isPost && $model->load($this->request->post())) {
-            $model->id_jadwal = (int) $jadwal->id_jadwal;
-            $reservasi = $model->simpan($PasienBackend);
+            if ((int) $model->id_jadwal <= 0) {
+                $model->id_jadwal = (int) $jadwal->id_jadwal;
+            }
+            $reservasi = $model->simpan($pasien);
             if ($reservasi !== null) {
                 Yii::$app->session->setFlash(
                     'success',
@@ -155,7 +166,8 @@ class JadwalDokterController extends Controller
 
         return $this->render('reservasi', [
             'jadwal' => $jadwal,
-            'PasienBackend' => $PasienBackend,
+            'jadwalList' => $jadwalList,
+            'pasien' => $pasien,
             'model' => $model,
         ]);
     }

@@ -3,13 +3,13 @@
 declare(strict_types=1);
 
 /** @var yii\web\View $this */
-/** @var PasienBackend\models\TiketCsForm $model */
-/** @var common\models\Pasien|null $PasienBackend */
+/** @var common\models\TiketCsForm $model */
+/** @var common\models\Pasien|null $pasien */
 /** @var common\models\TiketCs[] $tickets */
 /** @var array<int, array{q:string,a:string}> $faqs */
 
 use common\models\TiketCs;
-use PasienBackend\models\TiketCsForm;
+use common\models\TiketCsForm;
 use yii\helpers\Html;
 use yii\widgets\ActiveForm;
 
@@ -93,12 +93,12 @@ $this->params['breadcrumbs'][] = $this->title;
                 <div class="card-body">
                     <?php if (Yii::$app->user->isGuest): ?>
                         <div class="alert alert-info mb-3">
-                            Silakan masuk atau daftar akun PasienBackend untuk mengirim tiket bantuan langsung ke Admin Klinik dan memantau balasannya.
+                            Silakan masuk atau daftar akun pasien untuk mengirim tiket bantuan langsung ke Admin Klinik dan memantau balasannya.
                         </div>
                         <?= Html::a('Masuk / Daftar Pasien', ['/site/login'], ['class' => 'btn btn-primary']) ?>
-                    <?php elseif ($PasienBackend === null): ?>
+                    <?php elseif ($pasien === null): ?>
                         <div class="alert alert-warning mb-3">
-                            Lengkapi profil PasienBackend (NIK) Anda terlebih dahulu sebelum membuat tiket Customer Service.
+                            Lengkapi profil pasien (NIK) Anda terlebih dahulu sebelum membuat tiket Customer Service.
                         </div>
                         <?= Html::a('Lengkapi Profil Pasien', ['/portal/profil'], ['class' => 'btn btn-primary']) ?>
                     <?php else: ?>
@@ -131,7 +131,7 @@ $this->params['breadcrumbs'][] = $this->title;
     </div>
 
     <!-- Riwayat Tiket CS Pasien -->
-    <?php if (!Yii::$app->user->isGuest && $PasienBackend !== null): ?>
+    <?php if (!Yii::$app->user->isGuest && $pasien !== null): ?>
         <h2 class="h5 fw-bold mb-3">Riwayat Tiket Customer Service Saya</h2>
         <div class="table-responsive">
             <table class="table table-hover align-middle">

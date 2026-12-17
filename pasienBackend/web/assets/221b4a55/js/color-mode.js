@@ -5,13 +5,13 @@
 (() => {
     'use strict'
 
-    const getStoredTheme = () => localStorage.getItem('theme')
-    const setStoredTheme = theme => localStorage.setItem('theme', theme)
+    const getStoredTheme = () => localStorage.getItem('yai-theme')
+    const setStoredTheme = theme => localStorage.setItem('yai-theme', theme)
 
     const getPreferredTheme = () => {
         const stored = getStoredTheme()
         if (stored) return stored
-        return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+        return 'light'
     }
 
     const setTheme = theme => {
@@ -38,19 +38,24 @@
         }
     })
 
-    document.addEventListener('DOMContentLoaded', () => {
+    const initToggle = () => {
         updateToggle(getPreferredTheme())
+    }
 
-        const toggle = document.getElementById('theme-toggle')
-        if (toggle) {
-            toggle.addEventListener('click', () => {
-                const newTheme = document.documentElement.getAttribute('data-bs-theme') === 'dark'
-                    ? 'light'
-                    : 'dark'
-                setStoredTheme(newTheme)
-                setTheme(newTheme)
-                updateToggle(newTheme)
-            })
-        }
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initToggle)
+    } else {
+        initToggle()
+    }
+
+    document.addEventListener('click', (e) => {
+        const toggle = e.target.closest('#theme-toggle')
+        if (!toggle) return
+        const newTheme = document.documentElement.getAttribute('data-bs-theme') === 'dark'
+            ? 'light'
+            : 'dark'
+        setStoredTheme(newTheme)
+        setTheme(newTheme)
+        updateToggle(newTheme)
     })
 })()

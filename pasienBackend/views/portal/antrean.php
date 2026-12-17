@@ -3,7 +3,7 @@
 declare(strict_types=1);
 
 /** @var yii\web\View $this */
-/** @var common\models\Pasien|null $PasienBackend */
+/** @var common\models\Pasien|null $pasien */
 /** @var common\models\Reservasi|null $activeQueue */
 /** @var common\models\Reservasi[] $reservations */
 
@@ -28,9 +28,9 @@ $this->params['breadcrumbs'][] = $this->title;
         </div>
     </div>
 
-    <?php if ($PasienBackend === null): ?>
+    <?php if ($pasien === null): ?>
         <div class="alert alert-warning">
-            Profil PasienBackend Anda belum lengkap (NIK belum terdaftar).
+            Profil pasien Anda belum lengkap (NIK belum terdaftar).
             <?= Html::a('Lengkapi Profil Pasien Sekarang', ['profil'], ['class' => 'alert-link']) ?>.
         </div>
     <?php else: ?>

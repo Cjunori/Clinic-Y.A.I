@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace PasienBackend\models;
+namespace pasien\models;
 
 use common\models\Pasien;
 use common\models\User;
@@ -10,7 +10,7 @@ use Yii;
 use yii\base\Model;
 
 /**
- * Form pendaftaran akun PasienBackend baru Y.A.I KLINIK.
+ * Form pendaftaran akun pasien baru Y.A.I KLINIK.
  */
 class SignupForm extends Model
 {
@@ -67,7 +67,7 @@ class SignupForm extends Model
     }
 
     /**
-     * Mendaftarkan akun User (role PasienBackend) beserta profil Pasien.
+     * Mendaftarkan akun User (role pasien) beserta profil Pasien.
      */
     public function signup(): ?User
     {
@@ -93,15 +93,15 @@ class SignupForm extends Model
                 return null;
             }
 
-            $PasienBackend = new Pasien();
-            $PasienBackend->nik = (int) $this->nik;
-            $PasienBackend->id_user = $user->id;
-            $PasienBackend->alamat = $this->alamat !== '' ? $this->alamat : null;
-            $PasienBackend->tgl_lahir = $this->tgl_lahir !== '' ? $this->tgl_lahir : null;
-            $PasienBackend->no_telp = $this->no_telp !== '' ? (int) $this->no_telp : null;
+            $pasien = new Pasien();
+            $pasien->nik = (int) $this->nik;
+            $pasien->id_user = $user->id;
+            $pasien->alamat = $this->alamat !== '' ? $this->alamat : null;
+            $pasien->tgl_lahir = $this->tgl_lahir !== '' ? $this->tgl_lahir : null;
+            $pasien->no_telp = $this->no_telp !== '' ? (int) $this->no_telp : null;
 
-            if (!$PasienBackend->save()) {
-                $this->addErrors($PasienBackend->getErrors());
+            if (!$pasien->save()) {
+                $this->addErrors($pasien->getErrors());
                 $transaction->rollBack();
                 return null;
             }
@@ -111,7 +111,7 @@ class SignupForm extends Model
         } catch (\Throwable $e) {
             $transaction->rollBack();
             Yii::error($e, __METHOD__);
-            $this->addError('email', 'Gagal menyimpan pendaftaran PasienBackend.');
+            $this->addError('email', 'Gagal menyimpan pendaftaran pasien.');
             return null;
         }
     }

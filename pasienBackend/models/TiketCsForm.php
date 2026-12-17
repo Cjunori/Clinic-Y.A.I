@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace PasienBackend\models;
+namespace pasien\models;
 
 use common\models\Pasien;
 use common\models\PesanCustomerService;
@@ -11,7 +11,7 @@ use Yii;
 use yii\base\Model;
 
 /**
- * Form pembuatan tiket Customer Service oleh PasienBackend.
+ * Form pembuatan tiket Customer Service oleh pasien.
  */
 class TiketCsForm extends Model
 {
@@ -64,7 +64,7 @@ class TiketCsForm extends Model
     /**
      * Menyimpan tiket dan pesan awal ke tabel `tiket_customer_service` dan `pesan_customer_service`.
      */
-    public function kirim(Pasien $PasienBackend, int $userId): ?TiketCs
+    public function kirim(Pasien $pasien, int $userId): ?TiketCs
     {
         if (!$this->validate()) {
             return null;
@@ -74,7 +74,7 @@ class TiketCsForm extends Model
         try {
             $tiket = new TiketCs();
             $tiket->kode_tiket = 'CS-' . date('ymd') . '-' . random_int(1000, 9999);
-            $tiket->nik = (int) $PasienBackend->nik;
+            $tiket->nik = (int) $pasien->nik;
             $tiket->kategori = $this->kategori;
             $tiket->subjek = $this->subjek;
             $tiket->status = TiketCs::STATUS_BARU;

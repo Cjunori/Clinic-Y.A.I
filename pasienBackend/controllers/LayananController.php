@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace PasienBackend\controllers;
+namespace pasienBackend\controllers;
 
 use common\models\Layanan;
 use yii\web\Controller;
@@ -139,7 +139,7 @@ class LayananController extends Controller
                         'items' => [
                             'Pencegahan kanker serviks dan infeksi HPV risiko tinggi',
                             'Konsultasi jadwal dosis ke-1, ke-2, dan ke-3',
-                            'Kartu catatan riwayat dosis tersimpan di akun PasienBackend',
+                            'Kartu catatan riwayat dosis tersimpan di akun pasien',
                         ],
                     ],
                     [

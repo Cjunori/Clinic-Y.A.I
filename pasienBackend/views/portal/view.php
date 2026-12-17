@@ -46,7 +46,7 @@ $rekam = $model->rekamMedis[0] ?? null;
             ],
             [
                 'label' => 'Pasien',
-                'value' => ($model->PasienBackend->user->username ?? '-') . ' (NIK: ' . $model->nik . ')',
+                'value' => ($model->pasien->user->username ?? '-') . ' (NIK: ' . $model->nik . ')',
             ],
             [
                 'label' => 'Dokter',

@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace PasienBackend\models;
+namespace pasien\models;
 
 use common\models\User;
 use Yii;
@@ -46,7 +46,7 @@ class PatientLoginForm extends Model
     }
 
     /**
-     * Memvalidasi kata sandi akun PasienBackend.
+     * Memvalidasi kata sandi akun pasien.
      */
     public function validatePassword(string $attribute): void
     {
@@ -60,7 +60,7 @@ class PatientLoginForm extends Model
     }
 
     /**
-     * Melakukan login user PasienBackend.
+     * Melakukan login user pasien.
      */
     public function login(): bool
     {
@@ -75,7 +75,7 @@ class PatientLoginForm extends Model
     }
 
     /**
-     * Mengambil akun PasienBackend berdasarkan [[email]].
+     * Mengambil akun pasien berdasarkan [[email]].
      */
     protected function getUser(): ?User
     {

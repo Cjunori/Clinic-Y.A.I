@@ -37,7 +37,7 @@ class JadwalDokter extends ActiveRecord
             'tanggal' => 'Tanggal praktik',
             'jam_mulai' => 'Jam mulai',
             'jam_selesai' => 'Jam selesai',
-            'kuota' => 'Kuota PasienBackend',
+            'kuota' => 'Kuota pasien',
             'aktif' => 'Status aktif',
         ];
     }

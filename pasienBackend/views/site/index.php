@@ -32,11 +32,6 @@ $isGuest = Yii::$app->user->isGuest;
                 </p>
                 <div class="d-flex flex-wrap gap-2">
                     <?= Html::a(
-                        'Buat Janji Temu',
-                        ['/jadwal-dokter/index2'],
-                        ['class' => 'btn btn-light fw-semibold'],
-                    ) ?>
-                    <?= Html::a(
                         $isGuest ? 'Masuk / Daftar Pasien' : 'Buka Portal Saya',
                         [$isGuest ? '/site/login' : '/portal/antrean'],
                         ['class' => 'btn btn-outline-light fw-semibold'],
@@ -255,7 +250,7 @@ $isGuest = Yii::$app->user->isGuest;
             <div>
                 <h3 class="h6 fw-bold mb-1">Privasi Rekam Medis &amp; Bantuan Pasien</h3>
                 <p class="small text-body-secondary mb-0">
-                    Seluruh kata sandi terenkripsi dan hasil pemeriksaan hanya dapat diakses oleh PasienBackend bersangkutan serta dokter pemeriksa.
+                    Seluruh kata sandi terenkripsi dan hasil pemeriksaan hanya dapat diakses oleh pasien bersangkutan serta dokter pemeriksa.
                 </p>
             </div>
             <?= Html::a('Hubungi Customer Service', ['/customer-service/index2'], ['class' => 'btn btn-primary text-nowrap']) ?>
