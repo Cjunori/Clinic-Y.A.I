@@ -167,7 +167,7 @@ class AntreanController extends Controller
     protected function findModel(int $id): Reservasi
     {
         $model = Reservasi::find()
-            ->with(['pasien.user', 'jadwal.dokter.user', 'jadwal.layanan.poli', 'pembuat'])
+            ->with(['pasien.user', 'jadwal.dokter.user', 'jadwal.layanan.poli', 'dibuatOleh']) // Memuat relasi terkait untuk menghindari N+1 query
             ->where(['id_reservasi' => $id])
             ->one();
 
