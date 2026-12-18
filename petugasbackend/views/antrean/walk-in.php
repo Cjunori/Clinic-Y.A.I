@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-use petugasBackend\models\WalkInForm;
+use petugasbackend\models\WalkInForm;
 use yii\bootstrap5\ActiveForm;
 use yii\helpers\Html;
 

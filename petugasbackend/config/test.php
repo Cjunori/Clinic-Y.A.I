@@ -1,7 +1,7 @@
 <?php
 
 return [
-    'id' => 'app-petugasBackend-tests',
+    'id' => 'app-petugasbackend-tests',
     'components' => [
         'assetManager' => [
             'basePath' => __DIR__ . '/../web/assets',

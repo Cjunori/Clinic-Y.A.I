@@ -5,7 +5,7 @@ declare(strict_types=1);
 /** @var yii\web\View $this */
 /** @var string $content */
 
-use petugasBackend\assets\AppAsset;
+use petugasbackend\assets\AppAsset;
 use yii\helpers\Html;
 
 AppAsset::register($this);

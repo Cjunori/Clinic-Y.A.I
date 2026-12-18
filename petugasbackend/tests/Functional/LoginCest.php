@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace petugasBackend\tests\Functional;
+namespace petugasbackend\tests\Functional;
 
-use petugasBackend\tests\Support\FunctionalTester;
+use petugasbackend\tests\Support\FunctionalTester;
 use common\fixtures\UserFixture;
 
 final class LoginCest

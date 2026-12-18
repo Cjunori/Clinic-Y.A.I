@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace petugasBackend\models;
+namespace petugasbackend\models;
 
 use common\models\JadwalDokter;
 use common\models\Pasien;

@@ -1,4 +1,4 @@
-namespace: petugasBackend\tests
+namespace: petugasbackend\tests
 bootstrap: bootstrap.php
 support_namespace: Support
 paths:

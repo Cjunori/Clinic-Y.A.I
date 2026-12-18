@@ -10,11 +10,11 @@ $params = array_merge(
 );
 
 return [
-    'id' => 'app-petugasBackend',
+    'id' => 'app-petugasbackend',
     'name' => 'Y.A.I KLINIK',
     'language' => 'id',
     'basePath' => dirname(__DIR__),
-    'controllerNamespace' => 'petugasBackend\controllers',
+    'controllerNamespace' => 'petugasbackend\controllers',
     'bootstrap' => ['log'],
     'modules' => [],
     'components' => [
@@ -23,12 +23,12 @@ return [
         ],
         'request' => [
             'cookieValidationKey' => '$2y$13$U2aQCahTJrj9pIMDM.',  
-            'csrfParam' => '_csrf-petugasBackend',
+            'csrfParam' => '_csrf-petugasbackend',
         ],
         'user' => [
             'identityClass' => \common\models\User::class,
             'enableAutoLogin' => true,
-            'identityCookie' => ['name' => '_identity-petugasBackend', 'httpOnly' => true],
+            'identityCookie' => ['name' => '_identity-petugasbackend', 'httpOnly' => true],
         ],
         'session' => [
             'name' => 'yai-petugas-pendaftaran',

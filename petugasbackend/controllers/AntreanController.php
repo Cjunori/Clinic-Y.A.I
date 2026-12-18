@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace petugasBackend\controllers;
+namespace petugasbackend\controllers;
 
 use common\models\JadwalDokter;
 use common\models\Reservasi;
 use common\models\User;
-use petugasBackend\models\WalkInForm;
+use petugasbackend\models\WalkInForm;
 use Yii;
 use yii\filters\AccessControl;
 use yii\filters\VerbFilter;

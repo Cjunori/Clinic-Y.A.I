@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace petugasBackend\controllers;
+namespace petugasbackend\controllers;
 
 use common\models\Dokter;
 use common\models\User;

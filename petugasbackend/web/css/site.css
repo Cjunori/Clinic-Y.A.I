@@ -432,7 +432,7 @@ a.desc:after {
     box-shadow: 0 0 0 1px var(--bs-border-color), 0 8px 24px rgba(0, 0, 0, .4) !important;
 }
 
-/* petugasBackend dashboard & card classes (using petugasfrontend sky-blue palette) */
+/* petugasbackend dashboard & card classes (using petugasfrontend sky-blue palette) */
 .yai-navbar {
     background: linear-gradient(135deg, #0369A1 0%, #0284C7 100%) !important;
     border-bottom: 1px solid rgba(255, 255, 255, 0.14);
